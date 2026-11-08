@@ -1,0 +1,385 @@
+<title>Linear Edge Λογότυπα</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,800;125,700&family=Noto+Sans:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: specimen sheet — each concept on a light and a dark board, plus a usage row (business card, profile label, site header) */
+:root{
+  --paper:#f2f1ee; --board:#ffffff; --ink:#1d2024; --muted:#646a72; --line:#d8d8d4;
+  --alu:#9aa1a8; --alu-hi:#c9ced3; --led:#f2a93b; --led-soft:#f2a93b33;
+  --dark:#16191c; --dark-ink:#eceae6;
+  --display:"Archivo","Noto Sans",system-ui,sans-serif;
+  --body:"Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121416;--board:#1b1e21;--ink:#ecebe7;--muted:#a1a6ad;--line:#2d3236;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#121416;--board:#1b1e21;--ink:#ecebe7;--muted:#a1a6ad;--line:#2d3236;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 56px}
+.wrap{max-width:1040px;margin:0 auto;display:grid;gap:40px}
+header h1{font-family:var(--display);font-stretch:125%;font-weight:700;font-size:clamp(26px,4vw,38px);margin:6px 0 8px;letter-spacing:.01em;text-wrap:balance}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+header p{color:var(--muted);max-width:68ch;margin:0}
+section.concept{display:grid;gap:14px}
+.head{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline}
+.head h2{font-family:var(--display);font-stretch:112%;font-weight:800;font-size:22px;margin:0}
+.head .tag{font-family:var(--mono);font-size:12px;color:var(--led)}
+.idea{color:var(--muted);margin:0;max-width:72ch}
+.boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.board{border:1px solid var(--line);border-radius:4px;display:grid;place-items:center;padding:40px 20px;min-height:220px}
+.board.light{background:#fbfaf8}
+.board.dark{background:var(--dark);border-color:#2a2e32}
+.board svg{width:100%;max-width:400px;height:auto}
+.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.use{border:1px solid var(--line);background:var(--board);border-radius:4px;padding:14px;display:grid;gap:8px}
+.use .lbl{font-family:var(--mono);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.card{aspect-ratio:85/55;max-width:100%;background:var(--dark);border-radius:3px;display:grid;place-items:center;padding:10%}
+.card svg{width:100%;height:auto}
+.labelbar{background:#e9eaeb;border-radius:2px;padding:8px 10px;display:flex;align-items:center;gap:10px;color:#1d2024;font-family:var(--mono);font-size:11px}
+.labelbar svg{height:22px;width:auto;flex:none}
+.siteh{background:#fbfaf8;border-radius:2px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#1d2024;font-size:11px}
+.siteh svg{height:24px;width:auto}
+.siteh nav{display:flex;gap:10px;font-family:var(--body);color:#646a72;flex-wrap:wrap}
+.palette{display:flex;flex-wrap:wrap;gap:10px}
+.sw{display:grid;gap:4px;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.sw i{display:block;width:72px;height:44px;border-radius:3px;border:1px solid var(--line)}
+.board.light{color:#1d2024}.board.dark{color:#eceae6}
+.board .sub{fill:currentColor;opacity:.62}
+.board.sq svg{max-width:260px}
+.board.light .stone{fill:#2a2e33}.board.dark .stone{fill:#3a3f45}
+.icons{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end}
+.icons figure{margin:0;display:grid;gap:6px;justify-items:center;font-family:var(--mono);font-size:11px;color:var(--muted)}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+footer p{max-width:72ch;margin:6px 0}
+</style>
+
+<!-- shared defs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-50" y="-50" width="600" height="300">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9dde1"/><stop offset=".55" stop-color="#9aa1a8"/><stop offset="1" stop-color="#7d848b"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2a93b" stop-opacity=".6"/><stop offset="1" stop-color="#f2a93b" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#8f8a80" stroke-width="1"/>
+    </pattern>
+  </defs>
+</svg>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Προτάσεις λογότυπου · Νοέμβριος 2026</div>
+  <h1>LINEAR EDGE: προτάσεις λογότυπου</h1>
+  <p>Για brand προφίλ αλουμινίου με έξυπνο φωτισμό, για πλακάκι, μάρμαρο, σκαλοπάτι και περβάζι. Κοινό: αρχιτέκτονες, διακοσμητές και κατασκευαστές. Όλα τα σχέδια είναι διανυσματικά, οπότε δουλεύουν σε κάρτα, ετικέτα προφίλ, πινακίδα και χαραγμένα πάνω στο αλουμίνιο.</p>
+</header>
+
+<!-- CONCEPT A -->
+<section class="concept" aria-labelledby="a">
+  <div class="head"><h2 id="a">Α. Η ακμή του σκαλιού</h2><span class="tag">Πρόταση #1 · για κατασκευαστές και αρχιτέκτονες</span></div>
+  <p class="idea">Το σύμβολο είναι η τομή ενός σκαλοπατιού ή μιας πλάκας μαρμάρου: πάνω στην ακμή κάθεται ένα προφίλ αλουμινίου σε σχήμα L, και από κάτω τρέχει μια γραμμή φωτός LED. Αυτό ακριβώς πουλάμε, σχεδιασμένο σαν τεχνική λεπτομέρεια. Ο αρχιτέκτονας το αναγνωρίζει αμέσως.</p>
+  <div class="boards">
+    <div class="board light">
+      <svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE λογότυπο Α, ανοιχτό φόντο">
+        <g transform="translate(14,14)">
+          <path d="M0 26 H74 V92 H60 V40 H0 Z" fill="#2a2e33"/>
+          <path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7" stroke-linejoin="miter"/>
+          <line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/>
+        </g>
+        <text x="122" y="74" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="34" letter-spacing="1" textLength="262" lengthAdjust="spacingAndGlyphs" fill="#1d2024">LINEAR EDGE</text>
+        <text x="124" y="98" font-family="Noto Sans, sans-serif" font-size="12.5" letter-spacing="2.6" fill="#646a72">PROFILE &amp; LIGHT SYSTEMS</text>
+      </svg>
+    </div>
+    <div class="board dark">
+      <svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE λογότυπο Α, σκούρο φόντο">
+        <g transform="translate(14,14)">
+          <path d="M0 26 H74 V92 H60 V40 H0 Z" fill="#3a3f45"/>
+          <path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7" stroke-linejoin="miter"/>
+          <line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/>
+        </g>
+        <text x="122" y="74" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="34" letter-spacing="1" textLength="262" lengthAdjust="spacingAndGlyphs" fill="#eceae6">LINEAR EDGE</text>
+        <text x="124" y="98" font-family="Noto Sans, sans-serif" font-size="12.5" letter-spacing="2.6" fill="#a1a6ad">PROFILE &amp; LIGHT SYSTEMS</text>
+      </svg>
+    </div>
+  </div>
+  <div class="uses">
+    <div class="use"><span class="lbl">Επαγγελματική κάρτα</span>
+      <div class="card"><svg viewBox="0 0 400 120" aria-hidden="true"><g transform="translate(14,14)"><path d="M0 26 H74 V92 H60 V40 H0 Z" fill="#3a3f45"/><path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/></g><text x="122" y="74" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="34" letter-spacing="1" textLength="262" lengthAdjust="spacingAndGlyphs" fill="#eceae6">LINEAR EDGE</text><text x="124" y="98" font-family="Noto Sans, sans-serif" font-size="12.5" letter-spacing="2.6" fill="#a1a6ad">PROFILE &amp; LIGHT SYSTEMS</text></svg></div>
+    </div>
+    <div class="use"><span class="lbl">Ετικέτα προφίλ (βέργα 3 m)</span>
+      <div class="labelbar"><svg viewBox="0 0 96 110" aria-hidden="true"><g transform="translate(8,8)"><path d="M0 26 H74 V92 H60 V40 H0 Z" fill="#2a2e33"/><path d="M44 20 H80 V54" fill="none" stroke="#7d848b" stroke-width="7"/><line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round"/></g></svg><span>LINEAR EDGE · STEP LED 65×27 · 3000 mm · ANOD. MAT</span></div>
+    </div>
+    <div class="use"><span class="lbl">Κεφαλίδα site</span>
+      <div class="siteh"><svg viewBox="0 0 440 120" aria-hidden="true"><g transform="translate(14,14)"><path d="M0 26 H74 V92 H60 V40 H0 Z" fill="#2a2e33"/><path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round"/></g><text x="122" y="80" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="40" letter-spacing="1" textLength="300" lengthAdjust="spacingAndGlyphs" fill="#1d2024">LINEAR EDGE</text></svg><nav><span>Προϊόντα</span><span>Για αρχιτέκτονες</span><span>Επικοινωνία</span></nav></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONCEPT A2 -->
+<section class="concept" aria-labelledby="a2">
+  <div class="head"><h2 id="a2">Α2. Architectural Profiles</h2><span class="tag">Η εξέλιξη της Α</span></div>
+  <p class="idea"><b>Εκδοχή 1:</b> ίδιο σύμβολο, με νέο υπότιτλο ARCHITECTURAL PROFILES.</p>
+  <div class="boards"><div class="board light"><svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE, Α2 εκδοχή 1"><g transform="translate(14,14)"><path class="stone" d="M0 26 H74 V92 H60 V40 H0 Z"/><path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/></g><text x="122" y="74" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="34" letter-spacing="1" textLength="262" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text><text x="124" y="98" class="sub" font-family="Noto Sans, sans-serif" font-size="12.5" textLength="258" lengthAdjust="spacing">ARCHITECTURAL PROFILES</text></svg></div><div class="board dark"><svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE, Α2 εκδοχή 1"><g transform="translate(14,14)"><path class="stone" d="M0 26 H74 V92 H60 V40 H0 Z"/><path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/></g><text x="122" y="74" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="34" letter-spacing="1" textLength="262" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text><text x="124" y="98" class="sub" font-family="Noto Sans, sans-serif" font-size="12.5" textLength="258" lengthAdjust="spacing">ARCHITECTURAL PROFILES</text></svg></div></div>
+  <p class="idea"><b>Εκδοχή 2:</b> το σκούρο σκαλί γίνεται κι αυτό προφίλ αλουμινίου (κοίλη τομή), οπότε το σύμβολο δείχνει μόνο προφίλ και φως, όχι πέτρα.</p>
+  <div class="boards"><div class="board light"><svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE, Α2 εκδοχή 2"><g transform="translate(14,14)"><path d="M0 26 H74 V92 H60 V40 H0 Z" fill="url(#alu)"/><path d="M6 31 H68 V86 H65 V35 H6 Z" fill="currentColor" opacity=".18"/><path d="M0 26 H74 V92 H60 V40 H0 Z" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/></g><text x="122" y="74" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="34" letter-spacing="1" textLength="262" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text><text x="124" y="98" class="sub" font-family="Noto Sans, sans-serif" font-size="12.5" textLength="258" lengthAdjust="spacing">ARCHITECTURAL PROFILES</text></svg></div><div class="board dark"><svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE, Α2 εκδοχή 2"><g transform="translate(14,14)"><path d="M0 26 H74 V92 H60 V40 H0 Z" fill="url(#alu)"/><path d="M6 31 H68 V86 H65 V35 H6 Z" fill="currentColor" opacity=".18"/><path d="M0 26 H74 V92 H60 V40 H0 Z" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/></g><text x="122" y="74" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="34" letter-spacing="1" textLength="262" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text><text x="124" y="98" class="sub" font-family="Noto Sans, sans-serif" font-size="12.5" textLength="258" lengthAdjust="spacing">ARCHITECTURAL PROFILES</text></svg></div></div>
+</section>
+
+<!-- CONCEPT B -->
+<section class="concept" aria-labelledby="b">
+  <div class="head"><h2 id="b">Β. Ο αρμός φωτός</h2><span class="tag">Πρόταση #2 · πιο design</span></div>
+  <p class="idea">Το λογότυπο είναι μόνο η λέξη. Η μεσαία γραμμή του E στο EDGE έχει αντικατασταθεί από μια φωτεινή γραμμή LED, σαν προφίλ σκιάς μέσα σε γυψοσανίδα. Είναι πιο μινιμαλιστικό και κομψό, και ταιριάζει σε διακοσμητές και showroom.</p>
+  <div class="boards">
+    <div class="board light">
+      <svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE λογότυπο Β, ανοιχτό φόντο">
+        <text x="20" y="80" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="40" textLength="176" lengthAdjust="spacingAndGlyphs" fill="#1d2024">LINEAR</text>
+        <g fill="#1d2024"><rect x="212" y="51" width="7" height="29"/><rect x="212" y="51" width="24" height="7"/><rect x="212" y="73" width="24" height="7"/></g>
+        <line x1="222" y1="65.5" x2="236" y2="65.5" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/>
+        <text x="242" y="80" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="40" textLength="96" lengthAdjust="spacingAndGlyphs" fill="#1d2024">DGE</text>
+        <text x="22" y="104" font-family="Noto Sans, sans-serif" font-size="12" letter-spacing="3" fill="#646a72">ARCHITECTURAL PROFILES</text>
+      </svg>
+    </div>
+    <div class="board dark">
+      <svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE λογότυπο Β, σκούρο φόντο">
+        <text x="20" y="80" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="40" textLength="176" lengthAdjust="spacingAndGlyphs" fill="#eceae6">LINEAR</text>
+        <g fill="#eceae6"><rect x="212" y="51" width="7" height="29"/><rect x="212" y="51" width="24" height="7"/><rect x="212" y="73" width="24" height="7"/></g>
+        <line x1="222" y1="65.5" x2="236" y2="65.5" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/>
+        <text x="242" y="80" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="40" textLength="96" lengthAdjust="spacingAndGlyphs" fill="#eceae6">DGE</text>
+        <text x="22" y="104" font-family="Noto Sans, sans-serif" font-size="12" letter-spacing="3" fill="#a1a6ad">ARCHITECTURAL PROFILES</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- CONCEPT C -->
+<section class="concept" aria-labelledby="c">
+  <div class="head"><h2 id="c">Γ. Το πλακάκι με τελείωμα</h2><span class="tag">Πρόταση #3 · σύμβολο-εικονίδιο</span></div>
+  <p class="idea">Ένα τετράγωνο πλακάκι ή πλάκα μαρμάρου με γωνιακό προφίλ αλουμινίου στην ακμή και φως στη βάση. Δουλεύει πολύ καλά μόνο του, ως εικονίδιο στο Instagram, σε σφραγίδα πάνω στο προφίλ ή σε αυτοκόλλητο στο κουτί.</p>
+  <div class="boards">
+    <div class="board light">
+      <svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE λογότυπο Γ, ανοιχτό φόντο">
+        <g transform="translate(18,12)">
+          <rect x="0" y="6" width="84" height="84" rx="3" fill="#e6e3dd" stroke="#c9c5bd"/>
+          <path d="M16 6 L40 30 M44 6 L84 46 M0 30 L22 52" stroke="#d3cec5" stroke-width="1.4"/>
+          <path d="M60 2 H88 V30" fill="none" stroke="url(#alu)" stroke-width="7"/>
+          <line x1="6" y1="96" x2="78" y2="96" stroke="#f2a93b" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
+        </g>
+        <text x="124" y="70" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="34" letter-spacing="1" textLength="262" lengthAdjust="spacingAndGlyphs" fill="#1d2024">LINEAR EDGE</text>
+        <text x="126" y="94" font-family="Noto Sans, sans-serif" font-size="12.5" letter-spacing="2.6" fill="#646a72">TILE · MARBLE · STEP · LIGHT</text>
+      </svg>
+    </div>
+    <div class="board dark">
+      <svg viewBox="0 0 400 120" role="img" aria-label="LINEAR EDGE λογότυπο Γ, σκούρο φόντο">
+        <g transform="translate(18,12)">
+          <rect x="0" y="6" width="84" height="84" rx="3" fill="#2c3035" stroke="#3b4046"/>
+          <path d="M16 6 L40 30 M44 6 L84 46 M0 30 L22 52" stroke="#3a3f45" stroke-width="1.4"/>
+          <path d="M60 2 H88 V30" fill="none" stroke="url(#alu)" stroke-width="7"/>
+          <line x1="6" y1="96" x2="78" y2="96" stroke="#f2a93b" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
+        </g>
+        <text x="124" y="70" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="34" letter-spacing="1" textLength="262" lengthAdjust="spacingAndGlyphs" fill="#eceae6">LINEAR EDGE</text>
+        <text x="126" y="94" font-family="Noto Sans, sans-serif" font-size="12.5" letter-spacing="2.6" fill="#a1a6ad">TILE · MARBLE · STEP · LIGHT</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+
+<section class="concept" aria-labelledby="d">
+  <div class="head"><h2 id="d">Δ. Η τεχνική τομή</h2><span class="tag">Λεπτομερές · για καταλόγους και αφίσες</span></div>
+  <p class="idea">Αναλυτική τομή σκαλοπατιού από μάρμαρο: αντιολισθητικές αυλακώσεις στο προφίλ, κανάλι με ταινία LED, οπάλ διαχυτής και δέσμη φωτός προς τα κάτω. Είναι το «πορτρέτο» του προϊόντος, για εξώφυλλο καταλόγου, αφίσα στο showroom ή τοίχο στην έκθεση.</p>
+  <div class="boards"><div class="board light sq"><svg viewBox="0 0 240 250" role="img" aria-label="LINEAR EDGE, τεχνική τομή">
+  <rect x="18" y="72" width="134" height="34" fill="#e6e3dd"/>
+  <rect x="18" y="72" width="134" height="34" fill="url(#hatch)" opacity=".35"/>
+  <path d="M30 80 C60 76 80 96 120 88 M40 100 C70 92 100 104 140 96" stroke="#c9c2b6" stroke-width="1.2" fill="none"/>
+  <rect x="124" y="106" width="26" height="100" fill="#d8d4cc"/>
+  <rect x="124" y="106" width="26" height="100" fill="url(#hatch)" opacity=".3"/>
+  <polygon points="150,124 176,124 196,206 132,206" fill="url(#beam)"/>
+  <rect x="112" y="64" width="66" height="8" fill="url(#alu)"/>
+  <g fill="currentColor" opacity=".55"><rect x="120" y="64" width="4" height="3"/><rect x="132" y="64" width="4" height="3"/><rect x="144" y="64" width="4" height="3"/><rect x="156" y="64" width="4" height="3"/></g>
+  <rect x="170" y="64" width="8" height="56" fill="url(#alu)"/>
+  <rect x="150" y="112" width="28" height="8" fill="url(#alu)"/>
+  <rect x="153" y="107" width="16" height="4" fill="#3a3f45"/>
+  <g fill="#f2a93b"><circle cx="157" cy="109" r="1.2"/><circle cx="161" cy="109" r="1.2"/><circle cx="165" cy="109" r="1.2"/></g>
+  <rect x="151" y="120" width="26" height="4" rx="2" fill="#fff" opacity=".92"/>
+  <line x1="153" y1="124" x2="175" y2="124" stroke="#f2a93b" stroke-width="2.4" stroke-linecap="round" filter="url(#glow)"/>
+  <text x="120" y="232" text-anchor="middle" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="22" textLength="190" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text>
+</svg></div><div class="board dark sq"><svg viewBox="0 0 240 250" role="img" aria-label="LINEAR EDGE, τεχνική τομή">
+  <rect x="18" y="72" width="134" height="34" fill="#e6e3dd"/>
+  <rect x="18" y="72" width="134" height="34" fill="url(#hatch)" opacity=".35"/>
+  <path d="M30 80 C60 76 80 96 120 88 M40 100 C70 92 100 104 140 96" stroke="#c9c2b6" stroke-width="1.2" fill="none"/>
+  <rect x="124" y="106" width="26" height="100" fill="#d8d4cc"/>
+  <rect x="124" y="106" width="26" height="100" fill="url(#hatch)" opacity=".3"/>
+  <polygon points="150,124 176,124 196,206 132,206" fill="url(#beam)"/>
+  <rect x="112" y="64" width="66" height="8" fill="url(#alu)"/>
+  <g fill="currentColor" opacity=".55"><rect x="120" y="64" width="4" height="3"/><rect x="132" y="64" width="4" height="3"/><rect x="144" y="64" width="4" height="3"/><rect x="156" y="64" width="4" height="3"/></g>
+  <rect x="170" y="64" width="8" height="56" fill="url(#alu)"/>
+  <rect x="150" y="112" width="28" height="8" fill="url(#alu)"/>
+  <rect x="153" y="107" width="16" height="4" fill="#3a3f45"/>
+  <g fill="#f2a93b"><circle cx="157" cy="109" r="1.2"/><circle cx="161" cy="109" r="1.2"/><circle cx="165" cy="109" r="1.2"/></g>
+  <rect x="151" y="120" width="26" height="4" rx="2" fill="#fff" opacity=".92"/>
+  <line x1="153" y1="124" x2="175" y2="124" stroke="#f2a93b" stroke-width="2.4" stroke-linecap="round" filter="url(#glow)"/>
+  <text x="120" y="232" text-anchor="middle" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="22" textLength="190" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text>
+</svg></div></div>
+</section>
+
+<section class="concept" aria-labelledby="e">
+  <div class="head"><h2 id="e">Ε. Μονόγραμμα LE</h2><span class="tag">Κομψό · για συσκευασίες και χάραξη</span></div>
+  <p class="idea">Τα αρχικά L και E μέσα σε σκούρο πλακάκι. Το L είναι γωνιακό προφίλ αλουμινίου με το μικρό του χείλος. Το E έχει φωτεινή μεσαία γραμμή. Η διαγώνια σκιά θυμίζει νερά μαρμάρου.</p>
+  <div class="boards"><div class="board light"><svg viewBox="0 0 400 140" role="img" aria-label="LINEAR EDGE, μονόγραμμα LE">
+  <rect x="14" y="18" width="104" height="104" rx="6" fill="#1d2024" stroke="#3a3f45"/>
+  <path d="M20 112 L112 30" stroke="#2c3035" stroke-width="10"/>
+  <rect x="30" y="38" width="10" height="66" fill="url(#alu)"/>
+  <rect x="30" y="94" width="30" height="10" fill="url(#alu)"/>
+  <rect x="56" y="88" width="4" height="6" fill="url(#alu)"/>
+  <g fill="#eceae6"><rect x="68" y="38" width="10" height="66"/><rect x="68" y="38" width="32" height="10"/><rect x="68" y="94" width="32" height="10"/></g>
+  <line x1="82" y1="71" x2="99" y2="71" stroke="#f2a93b" stroke-width="3.6" stroke-linecap="round" filter="url(#glow)"/>
+  <text x="138" y="74" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="32" textLength="246" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text>
+  <text x="139" y="97" class="sub" font-family="Noto Sans, sans-serif" font-size="10" textLength="244" lengthAdjust="spacing">ARCHITECTURAL PROFILE &amp; LIGHT SYSTEMS</text>
+</svg></div><div class="board dark"><svg viewBox="0 0 400 140" role="img" aria-label="LINEAR EDGE, μονόγραμμα LE">
+  <rect x="14" y="18" width="104" height="104" rx="6" fill="#1d2024" stroke="#3a3f45"/>
+  <path d="M20 112 L112 30" stroke="#2c3035" stroke-width="10"/>
+  <rect x="30" y="38" width="10" height="66" fill="url(#alu)"/>
+  <rect x="30" y="94" width="30" height="10" fill="url(#alu)"/>
+  <rect x="56" y="88" width="4" height="6" fill="url(#alu)"/>
+  <g fill="#eceae6"><rect x="68" y="38" width="10" height="66"/><rect x="68" y="38" width="32" height="10"/><rect x="68" y="94" width="32" height="10"/></g>
+  <line x1="82" y1="71" x2="99" y2="71" stroke="#f2a93b" stroke-width="3.6" stroke-linecap="round" filter="url(#glow)"/>
+  <text x="138" y="74" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="32" textLength="246" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text>
+  <text x="139" y="97" class="sub" font-family="Noto Sans, sans-serif" font-size="10" textLength="244" lengthAdjust="spacing">ARCHITECTURAL PROFILE &amp; LIGHT SYSTEMS</text>
+</svg></div></div>
+</section>
+
+<section class="concept" aria-labelledby="f">
+  <div class="head"><h2 id="f">ΣΤ. Το τεχνικό σχέδιο</h2><span class="tag">Για αρχιτέκτονες · τεχνικά φυλλάδια</span></div>
+  <p class="idea">Λογότυπο σαν λεπτομέρεια σε αρχιτεκτονικό σχέδιο, με κάνναβο, γραμμοσκίαση υλικού, διαστάσεις 65×27 mm και κωδικό «DETAIL 01». Μιλάει τη γλώσσα του αρχιτέκτονα και ταιριάζει σε τεχνικά φυλλάδια, βιβλιοθήκη CAD και προσφορές.</p>
+  <div class="boards"><div class="board light"><svg viewBox="0 0 420 170" role="img" aria-label="LINEAR EDGE, τεχνικό σχέδιο">
+  <g opacity=".12" stroke="currentColor" stroke-width=".6">
+    <path d="M0 20H170M0 45H170M0 70H170M0 95H170M0 120H170M0 145H170M20 0V170M45 0V170M70 0V170M95 0V170M120 0V170M145 0V170"/>
+  </g>
+  <g transform="translate(16,22) scale(1.6)">
+    <rect x="-6" y="26" width="51" height="22" fill="url(#hatch)" opacity=".7"/>
+    <polygon points="45,47 65,47 76,86 34,86" fill="url(#beam)"/>
+    <path d="M0 20 H65 V47 H45 V41 H59 V26 H0 Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+    <rect x="48" y="36" width="8" height="3" fill="#f2a93b"/>
+    <line x1="46" y1="45" x2="58" y2="45" stroke="#f2a93b" stroke-width="1.6" filter="url(#glow)"/>
+    <g stroke="currentColor" stroke-width=".7" fill="none">
+      <path d="M0 10 H65 M0 7 V13 M65 7 V13"/>
+      <path d="M74 20 V47 M71 20 H77 M71 47 H77"/>
+    </g>
+    <text x="32.5" y="7" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="5.5" fill="currentColor">65</text>
+    <text x="80" y="35.5" font-family="JetBrains Mono, monospace" font-size="5.5" fill="currentColor">27</text>
+  </g>
+  <line x1="186" y1="30" x2="186" y2="140" stroke="currentColor" stroke-width="1" opacity=".25"/>
+  <text x="202" y="78" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="30" textLength="204" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text>
+  <text x="203" y="102" class="sub" font-family="JetBrains Mono, monospace" font-size="9.5" textLength="200" lengthAdjust="spacing">DETAIL 01 · STEP LED 65×27 · AL 6063</text>
+</svg></div><div class="board dark"><svg viewBox="0 0 420 170" role="img" aria-label="LINEAR EDGE, τεχνικό σχέδιο">
+  <g opacity=".12" stroke="currentColor" stroke-width=".6">
+    <path d="M0 20H170M0 45H170M0 70H170M0 95H170M0 120H170M0 145H170M20 0V170M45 0V170M70 0V170M95 0V170M120 0V170M145 0V170"/>
+  </g>
+  <g transform="translate(16,22) scale(1.6)">
+    <rect x="-6" y="26" width="51" height="22" fill="url(#hatch)" opacity=".7"/>
+    <polygon points="45,47 65,47 76,86 34,86" fill="url(#beam)"/>
+    <path d="M0 20 H65 V47 H45 V41 H59 V26 H0 Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+    <rect x="48" y="36" width="8" height="3" fill="#f2a93b"/>
+    <line x1="46" y1="45" x2="58" y2="45" stroke="#f2a93b" stroke-width="1.6" filter="url(#glow)"/>
+    <g stroke="currentColor" stroke-width=".7" fill="none">
+      <path d="M0 10 H65 M0 7 V13 M65 7 V13"/>
+      <path d="M74 20 V47 M71 20 H77 M71 47 H77"/>
+    </g>
+    <text x="32.5" y="7" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="5.5" fill="currentColor">65</text>
+    <text x="80" y="35.5" font-family="JetBrains Mono, monospace" font-size="5.5" fill="currentColor">27</text>
+  </g>
+  <line x1="186" y1="30" x2="186" y2="140" stroke="currentColor" stroke-width="1" opacity=".25"/>
+  <text x="202" y="78" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="700" font-size="30" textLength="204" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR EDGE</text>
+  <text x="203" y="102" class="sub" font-family="JetBrains Mono, monospace" font-size="9.5" textLength="200" lengthAdjust="spacing">DETAIL 01 · STEP LED 65×27 · AL 6063</text>
+</svg></div></div>
+</section>
+
+<section class="concept" aria-labelledby="g">
+  <div class="head"><h2 id="g">Ζ. Η σφραγίδα</h2><span class="tag">Για χάραξη στο αλουμίνιο · αυτοκόλλητα</span></div>
+  <p class="idea">Στρογγυλή σφραγίδα με το σύμβολο του σκαλιού στο κέντρο. Μπορεί να χαραχτεί με laser πάνω στο προφίλ, να μπει ως αυτοκόλλητο ποιότητας στο κουτί ή ως σφραγίδα σε έγγραφα και εγγυήσεις.</p>
+  <div class="boards"><div class="board light sq"><svg viewBox="0 0 240 240" role="img" aria-label="LINEAR EDGE, σφραγίδα">
+  <defs>
+    <path id="sealTop" d="M40 120 A80 80 0 0 1 200 120"/>
+    <path id="sealBot" d="M30 120 A90 90 0 0 0 210 120"/>
+  </defs>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="120" cy="120" r="66" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+  <text font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="19" letter-spacing="3" fill="currentColor"><textPath href="#sealTop" startOffset="50%" text-anchor="middle">LINEAR EDGE</textPath></text>
+  <text font-family="Noto Sans, sans-serif" font-size="10.5" letter-spacing="2.4" class="sub"><textPath href="#sealBot" startOffset="50%" text-anchor="middle">PROFILE · LIGHT · STEP · STONE</textPath></text>
+  <circle cx="30" cy="120" r="2.5" fill="#f2a93b"/><circle cx="210" cy="120" r="2.5" fill="#f2a93b"/>
+  <g transform="translate(88,80) scale(.8)">
+    <path d="M0 26 H74 V80 H60 V40 H0 Z" fill="currentColor" opacity=".85"/>
+    <path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/>
+    <line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/>
+  </g>
+  <text x="120" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" class="sub">EST. 2026 · GREECE</text>
+</svg></div><div class="board dark sq"><svg viewBox="0 0 240 240" role="img" aria-label="LINEAR EDGE, σφραγίδα">
+  <defs>
+    <path id="sealTop" d="M40 120 A80 80 0 0 1 200 120"/>
+    <path id="sealBot" d="M30 120 A90 90 0 0 0 210 120"/>
+  </defs>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="120" cy="120" r="66" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+  <text font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="19" letter-spacing="3" fill="currentColor"><textPath href="#sealTop" startOffset="50%" text-anchor="middle">LINEAR EDGE</textPath></text>
+  <text font-family="Noto Sans, sans-serif" font-size="10.5" letter-spacing="2.4" class="sub"><textPath href="#sealBot" startOffset="50%" text-anchor="middle">PROFILE · LIGHT · STEP · STONE</textPath></text>
+  <circle cx="30" cy="120" r="2.5" fill="#f2a93b"/><circle cx="210" cy="120" r="2.5" fill="#f2a93b"/>
+  <g transform="translate(88,80) scale(.8)">
+    <path d="M0 26 H74 V80 H60 V40 H0 Z" fill="currentColor" opacity=".85"/>
+    <path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/>
+    <line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/>
+  </g>
+  <text x="120" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" class="sub">EST. 2026 · GREECE</text>
+</svg></div></div>
+</section>
+
+<section class="concept" aria-labelledby="h">
+  <div class="head"><h2 id="h">Η. Κάθετη διάταξη με αρμό φωτός</h2><span class="tag">Για πινακίδες και οχήματα</span></div>
+  <p class="idea">Σύμβολο και όνομα χωρισμένα με κάθετη γραμμή φωτός, σαν αρμός σκιάς. Το LINEAR είναι έντονο και το EDGE λεπτό. Ταιριάζει σε πινακίδα αποθήκης ή showroom, σε βαν και σε stand εκθέσεων.</p>
+  <div class="boards"><div class="board light"><svg viewBox="0 0 360 150" role="img" aria-label="LINEAR EDGE, κάθετη διάταξη">
+  <g transform="translate(14,22)">
+    <path d="M0 26 H74 V92 H60 V40 H0 Z" fill="currentColor"/>
+    <path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/>
+    <line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/>
+  </g>
+  <line x1="118" y1="30" x2="118" y2="122" stroke="#f2a93b" stroke-width="2.2" stroke-linecap="round" filter="url(#glow)"/>
+  <text x="136" y="72" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="40" textLength="200" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR</text>
+  <text x="136" y="114" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="300" font-size="40" textLength="200" lengthAdjust="spacingAndGlyphs" fill="currentColor">EDGE</text>
+</svg></div><div class="board dark"><svg viewBox="0 0 360 150" role="img" aria-label="LINEAR EDGE, κάθετη διάταξη">
+  <g transform="translate(14,22)">
+    <path d="M0 26 H74 V92 H60 V40 H0 Z" fill="currentColor"/>
+    <path d="M44 20 H80 V54" fill="none" stroke="url(#alu)" stroke-width="7"/>
+    <line x1="62" y1="52" x2="78" y2="52" stroke="#f2a93b" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/>
+  </g>
+  <line x1="118" y1="30" x2="118" y2="122" stroke="#f2a93b" stroke-width="2.2" stroke-linecap="round" filter="url(#glow)"/>
+  <text x="136" y="72" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="800" font-size="40" textLength="200" lengthAdjust="spacingAndGlyphs" fill="currentColor">LINEAR</text>
+  <text x="136" y="114" font-family="Archivo, sans-serif" font-stretch="125%" font-weight="300" font-size="40" textLength="200" lengthAdjust="spacingAndGlyphs" fill="currentColor">EDGE</text>
+</svg></div></div>
+</section>
+
+<section class="concept" aria-labelledby="i">
+  <div class="head"><h2 id="i">Εικονίδια σε μικρά μεγέθη</h2></div>
+  <p class="idea">Το σύμβολο Α διαβάζεται και σε πολύ μικρό μέγεθος: εικονίδιο Instagram, favicon στον browser, σφραγίδα πάνω σε βέργα.</p>
+  <div class="icons"><figure><svg width="120" height="120" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#1d2024"/><g transform="translate(12,10)"><path d="M0 26 H62 V80 H50 V40 H0 Z" fill="#3a3f45"/><path d="M36 20 H68 V50" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="52" y1="48" x2="66" y2="48" stroke="#f2a93b" stroke-width="3.6" stroke-linecap="round" filter="url(#glow)"/></g></svg><figcaption>App / Instagram</figcaption></figure><figure><svg width="64" height="64" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="14" fill="#1d2024"/><g transform="translate(12,10)"><path d="M0 26 H62 V80 H50 V40 H0 Z" fill="#3a3f45"/><path d="M36 20 H68 V50" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="52" y1="48" x2="66" y2="48" stroke="#f2a93b" stroke-width="3.6" stroke-linecap="round" filter="url(#glow)"/></g></svg><figcaption>Social 64px</figcaption></figure><figure><svg width="32" height="32" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="6" fill="#1d2024"/><g transform="translate(12,10)"><path d="M0 26 H62 V80 H50 V40 H0 Z" fill="#3a3f45"/><path d="M36 20 H68 V50" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="52" y1="48" x2="66" y2="48" stroke="#f2a93b" stroke-width="3.6" stroke-linecap="round" filter="url(#glow)"/></g></svg><figcaption>Favicon 32px</figcaption></figure><figure><svg width="16" height="16" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="3" fill="#1d2024"/><g transform="translate(12,10)"><path d="M0 26 H62 V80 H50 V40 H0 Z" fill="#3a3f45"/><path d="M36 20 H68 V50" fill="none" stroke="url(#alu)" stroke-width="7"/><line x1="52" y1="48" x2="66" y2="48" stroke="#f2a93b" stroke-width="3.6" stroke-linecap="round" filter="url(#glow)"/></g></svg><figcaption>16px</figcaption></figure></div>
+</section>
+
+<section class="concept" aria-labelledby="p">
+  <div class="head"><h2 id="p">Χρώματα</h2></div>
+  <p class="idea">Γραφίτης για τη σοβαρότητα που περιμένουν οι κατασκευαστές, αλουμίνιο για το υλικό, και ζεστό φως LED (3000 K) ως μοναδικό χρώμα έμφασης.</p>
+  <div class="palette">
+    <div class="sw"><i style="background:#1d2024"></i>Γραφίτης #1D2024</div>
+    <div class="sw"><i style="background:#9aa1a8"></i>Αλουμίνιο #9AA1A8</div>
+    <div class="sw"><i style="background:#f2a93b"></i>LED 3000K #F2A93B</div>
+    <div class="sw"><i style="background:#e6e3dd"></i>Μάρμαρο #E6E3DD</div>
+    <div class="sw"><i style="background:#fbfaf8"></i>Λευκό #FBFAF8</div>
+  </div>
+</section>
+
+<footer>
+  <p><b>Επιλογή:</b> η πρόταση Α2 (Architectural Profiles) για το κύριο λογότυπο, γιατί δείχνει ακριβώς το προϊόν και πείθει αρχιτέκτονες και κατασκευαστές. Από τη Γ κρατάμε το σύμβολο για εικονίδιο και σφραγίδες.</p>
+  <p>Αυτά είναι σχέδια ιδέας. Πριν από το τελικό λογότυπο: έλεγχος σήματος για το «Linear Edge» σε ΟΒΙ και EUIPO, και τελικό σχέδιο από γραφίστα σε αρχεία SVG, PDF και AI.</p>
+</footer>
+</div>

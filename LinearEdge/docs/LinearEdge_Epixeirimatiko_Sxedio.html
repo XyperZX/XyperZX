@@ -1,0 +1,397 @@
+<title>Σχέδιο Προφίλ Αλουμινίου</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600;700;800&family=Noto+Sans:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: single reading column on brushed-aluminium neutrals; brass accent borrowed from the factory site's CTA; sticky section index on wide screens */
+:root{
+  --bg:#f3f4f5; --surface:#ffffff; --fg:#1b1e22; --muted:#5b636d; --line:#d9dde1;
+  --accent:#b8860b; --accent-soft:#f6ecd3; --good:#2f7d4f; --warn:#a4501b;
+  --display:"Commissioner","Noto Sans",system-ui,sans-serif;
+  --body:"Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#14171a; --surface:#1c2024; --fg:#e8eaed; --muted:#9aa3ad; --line:#2e343a;
+  --accent:#e0b04a; --accent-soft:#2c2617; --good:#6cc18f; --warn:#e3925e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14171a; --surface:#1c2024; --fg:#e8eaed; --muted:#9aa3ad; --line:#2e343a;
+  --accent:#e0b04a; --accent-soft:#2c2617; --good:#6cc18f; --warn:#e3925e; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
+nav.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 24px);align-self:start;padding-top:40px;font-size:13.5px}
+nav.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:6px;counter-reset:s}
+nav.toc a{color:var(--muted);text-decoration:none;display:flex;gap:8px}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--fg)}
+nav.toc .n{font-family:var(--mono);font-size:11px;color:var(--accent);padding-top:3px;min-width:18px}
+main{min-width:0;max-width:760px}
+header.hero{padding:44px 0 28px;border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,46px);line-height:1.08;margin:10px 0 14px;text-wrap:balance;letter-spacing:-.01em}
+h2{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.2;margin:0 0 14px;text-wrap:balance;display:flex;gap:12px;align-items:baseline}
+h2 .n{font-family:var(--mono);font-size:14px;color:var(--accent);font-weight:500}
+h3{font-family:var(--display);font-weight:700;font-size:18px;margin:22px 0 8px}
+p,li{max-width:68ch}
+.lede{font-size:18px;color:var(--muted);margin:0}
+section{padding:36px 0;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+a{color:var(--fg);text-decoration-color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.summary{display:grid;gap:12px;margin:24px 0 0;padding:0;list-style:none}
+.summary li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px 16px;max-width:none}
+.summary b{font-family:var(--display)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.fig{border-top:3px solid var(--accent);padding-top:10px}
+.fig .v{font-family:var(--display);font-weight:800;font-size:26px;font-variant-numeric:tabular-nums}
+.fig .l{font-size:13px;color:var(--muted);line-height:1.4}
+.tbl{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--display);font-weight:600;font-size:13px;color:var(--muted);background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--accent-soft)}
+.process{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;padding:0;list-style:none}
+.process li{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:4px 10px}
+.process li::after{content:" →";color:var(--accent)}
+.process li:last-child::after{content:""}
+.note{background:var(--accent-soft);border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 6px 6px 0;margin:16px 0;font-size:15px}
+.phases{display:grid;gap:14px}
+.phase{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.phase h3{margin-top:0}
+.phase .when{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.questions{counter-reset:q;list-style:none;padding:0;display:grid;gap:10px}
+.questions li{counter-increment:q;display:grid;grid-template-columns:32px 1fr;gap:8px;max-width:none}
+.questions li::before{content:counter(q);font-family:var(--display);font-weight:800;font-size:20px;color:var(--accent)}
+.src{font-size:13.5px;color:var(--muted)}
+.src p{max-width:none;margin:6px 0}
+.tag{font-family:var(--mono);font-size:11px;color:var(--warn)}
+@media (max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}nav.toc{display:none}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Ενότητες">
+  <ol>
+    <li><a href="#synopsi"><span class="n">00</span>Σύνοψη</a></li>
+    <li><a href="#etaireies"><span class="n">01</span>Οι δύο εταιρείες</a></li>
+    <li><a href="#agora"><span class="n">02</span>Ελληνική αγορά</a></li>
+    <li><a href="#antagonismos"><span class="n">03</span>Ανταγωνισμός &amp; τιμές</a></li>
+    <li><a href="#montelo"><span class="n">04</span>Μοντέλο σε 3 φάσεις</a></li>
+    <li><a href="#perithoria"><span class="n">05</span>Τιμές &amp; περιθώρια</a></li>
+    <li><a href="#oikonomika"><span class="n">06</span>Οικονομικό σχέδιο</a></li>
+    <li><a href="#agora-go"><span class="n">07</span>Έξοδος στην αγορά</a></li>
+    <li><a href="#roloi"><span class="n">08</span>Ρόλοι</a></li>
+    <li><a href="#kindynoi"><span class="n">09</span>Κίνδυνοι</a></li>
+    <li><a href="#90"><span class="n">10</span>Πλάνο 90 ημερών</a></li>
+    <li><a href="#erotiseis"><span class="n">11</span>Ερωτήσεις συνάντησης</a></li>
+    <li><a href="#piges"><span class="n">12</span>Πηγές</a></li>
+  </ol>
+</nav>
+
+<main>
+<header class="hero">
+  <div class="eyebrow">Προσχέδιο για την 1η συνάντηση συνεταίρων · Νοέμβριος 2026</div>
+  <h1>Ελληνικό brand αρχιτεκτονικών προφίλ αλουμινίου</h1>
+  <p class="lede">Σοβατεπί LED, προφίλ σκιάς, γωνιακά LED οροφής, μύτες σκαλοπατιών και προφίλ πλακιδίων, για αρχιτέκτονες, εργολάβους και ξενοδοχεία. Όπου βλέπετε <span class="tag">εκτίμηση</span>, ο αριθμός θέλει επιβεβαίωση με πραγματικές προσφορές.</p>
+</header>
+
+<section id="synopsi">
+  <h2><span class="n">00</span>Σύνοψη σε 60 δευτερόλεπτα</h2>
+  <ul class="summary">
+    <li><b>Η ευκαιρία.</b> Το ίδιο αλουμίνιο που στην Τουρκία πουλιέται λίγα ευρώ τη βέργα, η πολωνική FSPRO το πουλάει €17–31 ανά μέτρο ως design προϊόν. Η αξία βρίσκεται στο brand, στην προδιαγραφή από αρχιτέκτονες και στην ταχύτητα, όχι μόνο στο εργοστάσιο.</li>
+    <li><b>Το κενό στην Ελλάδα.</b> Κανένα ελληνικό design brand δεν καλύπτει όλη την οικογένεια προφίλ εσωτερικών χώρων. Οι μεγάλοι (Alumil, ETEM) κάνουν κουφώματα και τα e-shops πουλάνε γενικά κινέζικα προφίλ LED.</li>
+    <li><b>Το πλεονέκτημα.</b> Τα τουρκικά προφίλ μπαίνουν χωρίς δασμό λόγω της Τελωνειακής Ένωσης ΕΕ–Τουρκίας, ενώ τα κινέζικα πληρώνουν 21–32% αντιντάμπινγκ. Η Τουρκία είναι ήδη ο νούμερο 1 προμηθευτής προφίλ αλουμινίου της Ελλάδας.</li>
+    <li><b>Η πρόταση.</b> Όχι εργοστάσιο από την αρχή. Πρώτα δικό μας brand με παραγωγή σε τουρκικό εργοστάσιο, μετά κοπή, kit LED και βαφή σε οποιοδήποτε RAL στην Ελλάδα, και δική μας παραγωγή μόνο αν το δικαιολογεί ο όγκος.</li>
+  </ul>
+  <div class="figs">
+    <div class="fig"><div class="v">€190–315k</div><div class="l">κεφάλαιο εκκίνησης, ≈ €60–100k ο καθένας <span class="tag">εκτίμηση</span></div></div>
+    <div class="fig"><div class="v">15–24 μήνες</div><div class="l">νεκρό σημείο <span class="tag">εκτίμηση</span></div></div>
+    <div class="fig"><div class="v">€1–1,5 εκ.</div><div class="l">στόχος τζίρου, έτος 3 <span class="tag">εκτίμηση</span></div></div>
+    <div class="fig"><div class="v">0%</div><div class="l">δασμός σε τουρκικά προφίλ (με A.TR)</div></div>
+  </div>
+</section>
+
+<section id="etaireies">
+  <h2><span class="n">01</span>Οι δύο εταιρείες που είδαμε</h2>
+  <h3>Yiğit Alüminyum, Τουρκία</h3>
+  <ul>
+    <li>Ιδρύθηκε το 2008 στην Κωνσταντινούπολη. Δουλεύει αλουμίνιο, πλαστικό και ανοξείδωτο και αναφέρει έργα στο εξωτερικό.</li>
+    <li>Το εργοστάσιο είναι στο Velimeşe (Βελίκιοϊ) του Τεκιρντάγ, περίπου 2,5 ώρες από τα σύνορα στους Κήπους.</li>
+    <li>Πλήρης γραμμή παραγωγής μέσα στο εργοστάσιο:</li>
+  </ul>
+  <ol class="process">
+    <li>Κοπή</li><li>Πρέσα εξώθησης</li><li>Κατεργασία</li><li>Έκκεντρη πρέσα διάτρησης</li><li>Ανοδίωση</li><li>Ηλεκτροστατική βαφή</li><li>Μεμβράνη &amp; ταινία</li><li>Συρρικνούμενη συσκευασία</li><li>Αποστολή</li>
+  </ol>
+  <div class="tbl"><table>
+    <thead><tr><th>Ομάδα προϊόντων</th><th>Κωδικοί</th><th>Ομάδα προϊόντων</th><th>Κωδικοί</th></tr></thead>
+    <tbody>
+      <tr><td>Προφίλ LED</td><td class="num">63</td><td>Δαπέδου</td><td class="num">14</td></tr>
+      <tr><td>Πάνελ τοίχου PVC</td><td class="num">8</td><td>Επίπλων</td><td class="num">10</td></tr>
+      <tr><td>Γυψοσανίδας</td><td class="num">12</td><td>Κουρτίνας &amp; ευθυγράμμισης</td><td class="num">7</td></tr>
+      <tr><td>Σοβατεπί</td><td class="num">6</td><td>Ανοξείδωτο</td><td class="num">31</td></tr>
+      <tr><td>Μύτες σκαλοπατιών</td><td class="num">22</td><td>Πλακιδίων</td><td class="num">20</td></tr>
+      <tr class="total"><td>Σύνολο</td><td class="num">≈ 193</td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p>Λιανικές τιμές στην Τουρκία: σοβατεπί LED 175 TL και σκαλοπάτι LED 255 TL, δηλαδή λίγα ευρώ. Τα σοβατεπί LED 80 mm (χωνευτό) και 100 mm έρχονται σε βέργες 3 m, σε μαύρο, ανθρακί, λευκό και γκρι. Το site τους έχει τουρκικά, αγγλικά και ισπανικά. Τα ελληνικά στα screenshots ήταν αυτόματη μετάφραση του Chrome. <b>Δεν βρέθηκε αντιπρόσωπος στην Ελλάδα ή την Κύπρο</b>: πουλάνε στο εξωτερικό απευθείας από το τμήμα εξαγωγών (export@yigitaluminyumprofil.com, +90 533 706 72 80). Είναι μικρομεσαία εταιρεία, χωρίς δημοσιευμένες πιστοποιήσεις ISO ή Qualicoat, οπότε η ποιότητα θέλει έλεγχο από κοντά.</p>
+
+  <h3>Yiğit: τιμές και έλεγχος εταιρείας (έρευνα 8/11/2026)</h3>
+  <p>Τιμές από το online κατάστημά τους, <b>ανά μέτρο, χωρίς ΦΠΑ, χωρίς ταινία LED</b>, με ισοτιμία 1 € = 55,93 TL. Στη χονδρική αναμένονται χαμηλότερες.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Προϊόν</th><th>Yiğit €/m</th><th>Ελλάδα σήμερα</th></tr></thead>
+    <tbody>
+      <tr><td>Σοβατεπί LED 100 mm (Y96)</td><td class="num">4,17</td><td class="num">15–27 /m</td></tr>
+      <tr><td>Σοβατεπί LED 80 mm χωνευτό (Y6367)</td><td class="num">1,98</td><td class="num">—</td></tr>
+      <tr><td>Γωνιακό LED οροφής</td><td class="num">4,56</td><td class="num">—</td></tr>
+      <tr><td>Trimless γυψοσανίδας 2,2–5 cm</td><td class="num">1,82–3,49</td><td class="num">~12,70 /m (Ζαμπέλης)</td></tr>
+      <tr><td>Σκαλοπάτι LED 65×27 (Y6301)</td><td class="num">5,33</td><td class="num">~55 /m</td></tr>
+      <tr><td>Προφίλ σκιάς FSPRO (για σύγκριση)</td><td class="num">—</td><td class="num">17–31 /m</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>Όροι:</b> ελάχιστο 15–30 m ανά κωδικό. Οποιοδήποτε RAL από 300 m, σε 7–10 ημέρες. Κράμα 6463/6461. Δεν πουλάνε ταινίες LED ή τροφοδοτικά, άρα τα kit τα συνθέτουμε εμείς.</li>
+    <li><b>Ιδιοκτησία:</b> Yiğit Alüminyum Profil A.Ş., ιδιοκτήτης ο Mustafa Yiğit (LinkedIn). Καθαρή φήμη: καμία πτώχευση ή δικαστική υπόθεση, 1 παράπονο που λύθηκε.</li>
+    <li><b>Μέγεθος:</b> μικρομεσαία. Η συνδεδεμένη Yiğit Profil Sistemleri δηλώνει 20–30 τόνους τον μήνα. Έχουν ~3.000 followers στο Instagram και καμία πιστοποίηση.</li>
+    <li><b>Εργοστάσιο:</b> το «Βελίκιοϊ» είναι πιθανότατα η βιομηχανική ζώνη Veliköy στο Τσερκέζκιοϊ, αλλά <b>δεν βρέθηκε διεύθυνση της Yiğit εκεί</b>. Μπορεί να είναι εργοστάσιο συνεργάτη (π.χ. Özen Alüminyum ή Ersaş, που έχουν εξώθηση και ανοδίωση εκεί). Θέλει έλεγχο στην επίσκεψη.</li>
+  </ul>
+
+  <h3>FSPRO, Πολωνία (και fspro.ua)</h3>
+  <ul>
+    <li>Κατασκευαστής συστημάτων προφίλ: σοβατεπί, πόρτες, κρυφά συστήματα και προφίλ σκιάς με ή χωρίς κανάλι LED για γυψοσανίδα, πλάτους 10, 13, 16, 20 και 40 mm, σε οποιοδήποτε RAL.</li>
+    <li>Τιμές: €17,36/m (20 mm με κανάλι LED), €21,52/m (20 mm λευκό), €31,05/m (40 mm μαύρο, βέργα 3 m στα €93,15).</li>
+    <li>Online κατάλογος με τιμές και κωδικούς (π.χ. F2.1020W). Είναι το πρότυπο του brand που θέλουμε να χτίσουμε.</li>
+    <li>Εταιρεία FSPRO Sp. z o.o., Βαρσοβία, με ρίζες στην Ουκρανία (περιοχή Κιέβου). Χρόνος παραγωγής περίπου 14 ημέρες. Μεταπωλητές σε Ρουμανία και Γαλλία, και μία αβέβαιη καταχώριση για την Αθήνα που χρειάζεται επιβεβαίωση. Δεν δημοσιεύει όρους για μεταπωλητές, αλλά δηλώνει ανοιχτή σε συνεργασίες. Υπεύθυνος διεθνών πωλήσεων: Slava Papou, slava.p@fspro.pl, +48 733 491 499.</li>
+  </ul>
+  <p class="note">Τα δύο sites δεν άνοιγαν απευθείας από το περιβάλλον έρευνας. Τα στοιχεία προέρχονται από τις σελίδες τους σε μηχανές αναζήτησης και από τα screenshots. Πριν δεσμεύσουμε χρήματα ζητάμε PDF καταλόγους και τιμοκαταλόγους και επισκεπτόμαστε το εργοστάσιο.</p>
+</section>
+
+<section id="agora">
+  <h2><span class="n">02</span>Η ελληνική αγορά</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Παράγοντας</th><th>Στοιχεία</th><th>Τι σημαίνει για εμάς</th></tr></thead>
+    <tbody>
+      <tr><td>Κατασκευές</td><td>Πρόβλεψη 2026 +2% έως +4,5%. Το 2025 +2,5%, μετά από +19,9% το 2024</td><td>Σταθερή βάση, όχι φούσκα</td></tr>
+      <tr><td>Οικοδομικές άδειες</td><td>31.078 άδειες, 7,1 εκ. m² (Απρ-25 έως Μαρ-26). Ιαν-2026 όγκος +107,7% (ΕΛΣΤΑΤ)</td><td>Νέα σπίτια χρειάζονται σοβατεπί, προφίλ πλακιδίων, σκαλοπάτια</td></tr>
+      <tr><td>Ανακαινίζω-Νοικιάζω 2026</td><td>€500 εκ. για 25.000 παλιά σπίτια. Επιδότηση έως 95% (Κατ. Ι) ή 85% (Κατ. ΙΙ), έως €36.000 ανά κατοικία ή €300/m². Βεβαιώσεις από 15/6/2026, αιτήσεις χρηματοδότησης από Σεπτέμβριο 2026</td><td>Κύμα ανακαινίσεων το 2026-27. Οι εργολάβοι θέλουν φθηνά, τυποποιημένα προϊόντα και γρήγορη παράδοση</td></tr>
+      <tr><td>Ενεργειακή αναβάθμιση</td><td>€1,3 δισ. για 110.000+ κατοικίες έως το 2030</td><td>Επιπλέον ανακαινίσεις</td></tr>
+      <tr><td>Ξενοδοχεία &amp; μετατροπές</td><td>Διατηρητέα στην Αθήνα γίνονται boutique hotels. Golden Visa: διαδρομή μετατροπής/ανακαίνισης €250k</td><td>Το premium κομμάτι, όπου μελετητές προδιαγράφουν προφίλ σκιάς και φωτιζόμενα σκαλοπάτια</td></tr>
+      <tr><td>Τάση design</td><td>Χωνευτά σοβατεπί, γραμμές φωτός, αρμοί σκιάς</td><td>Το προφίλ γίνεται αρχιτεκτονικό στοιχείο</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Η Τουρκία κυριαρχεί ήδη στις εισαγωγές</h3>
+  <p>Η Ελλάδα εισάγει ράβδους και προφίλ αλουμινίου κυρίως από Τουρκία (περίπου $11–13 εκ.), Βουλγαρία ($6,3 εκ.), Ιταλία ($5,0 εκ.), Γερμανία ($2,8 εκ.) και Αλβανία ($2,3 εκ.). Η διαδρομή Τουρκία–Ελλάδα είναι δοκιμασμένη. Εμείς προσθέτουμε brand, προδιαγραφή και εξυπηρέτηση.</p>
+
+  <h3>Πελάτες, κατά προτεραιότητα</h3>
+  <ol>
+    <li><b>Αρχιτέκτονες και διακοσμητές.</b> Προδιαγράφουν, και ο εργολάβος αγοράζει.</li>
+    <li><b>Εργολάβοι και συνεργεία ανακαίνισης</b> (Ανακαινίζω, ξενοδοχεία). Θέλουν τιμή, απόθεμα, παράδοση.</li>
+    <li><b>Καταστήματα πλακιδίων, δαπέδων, γυψοσανίδας</b> ως δίκτυο μεταπωλητών.</li>
+    <li><b>Ξενοδοχεία και developers</b> σε Κρήτη, Κυκλάδες, Χαλκιδική, Αθήνα. Τα έργα γίνονται Οκτώβριο έως Απρίλιο.</li>
+    <li><b>Επιπλοποιοί και κουζίνες</b>, με επαναλαμβανόμενες παραγγελίες.</li>
+    <li><b>e-shop και Skroutz</b>, για αναγνωρισιμότητα.</li>
+  </ol>
+
+  <h3>Μέγεθος αγοράς <span class="tag">εκτίμηση</span></h3>
+  <p>Περίπου 30 χιλ. άδειες τον χρόνο, συν 25 χιλ. κατοικίες του Ανακαινίζω, συν ιδιωτικές ανακαινίσεις: 60–80 χιλ. κατοικίες τον χρόνο με εργασίες δαπέδου ή πλακιδίων. Αν το 25% βάλει προφίλ αλουμινίου αξίας €150–400 ανά κατοικία, η αγορά είναι <b>€3–8 εκ. τον χρόνο μόνο στις κατοικίες</b>. Ρεαλιστικό μερίδιο στο έτος 3 είναι 10–15%, δηλαδή €0,6–1,2 εκ., χωρίς ξενοδοχεία και εξαγωγές.</p>
+</section>
+
+<section id="antagonismos">
+  <h2><span class="n">03</span>Ανταγωνισμός και τιμές</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Τύπος</th><th>Ποιοι</th><th>Αδυναμία τους, ευκαιρία μας</th></tr></thead>
+    <tbody>
+      <tr><td>Μεγάλοι Έλληνες εξωθητές</td><td>Alumil, ETEM, Europa Profil, Metaloumin, Sanlev</td><td>Κάνουν κουφώματα και προσόψεις. Είναι πιθανοί προμηθευτές ή συνεργάτες</td></tr>
+      <tr><td>Εισαγωγείς και e-shops LED</td><td>V-TAC Hellas, Globostar, Ledmall, Profil LED, Meidanis, Ledmagonis, Skrekis, Ledokosmos</td><td>Γενικά κινέζικα προφίλ, χωρίς brand, χωρίς τεχνική υποστήριξη, λίγα χρώματα</td></tr>
+      <tr><td>Μεταπωλητές προφίλ πλακιδίων</td><td>Ravenna, profilaccessories.gr, καταστήματα με Profilpas, Schluter, Genesis</td><td>Ακριβά εισαγόμενα brands, αργές ειδικές παραγγελίες</td></tr>
+      <tr><td>Τουρκικό brand ήδη στην Ελλάδα</td><td>SAY (Say Systems): μύτες σκαλοπατιών και ενωτικά, πουλιούνται σε Ravenna και Lazarakis Design</td><td>Ο πιο κοντινός ανταγωνιστής μας. Ο εισαγωγέας του είναι άγνωστος</td></tr>
+      <tr><td>Έλληνες σε προφίλ πλακιδίων και σκάλας</td><td>Profil Accessories / D.P. Profiles (με βαφή), PoliSafety (χονδρική), ACM, Status Design</td><td>Άμεσοι ανταγωνιστές, μικρές εταιρείες χωρίς ισχυρό brand</td></tr>
+      <tr><td>Φωτισμός με προφίλ LED</td><td>Ζαμπέλης (25 κωδικοί προφίλ, trimless, γραμμικά), Polyfot (κατασκευαστής, σκαλοπάτι F44, ~20 RAL)</td><td>Ισχυροί στην οροφή και στα σκαλοπάτια LED. Δεν έχουν σοβατεπί, πλακίδια ή δάπεδα</td></tr>
+      <tr><td>Επίσημοι διανομείς</td><td>Schlüter μέσω Voutsas. Profilpas μέσω Mapei Hellas. Genesis, Dural και Butech χωρίς διανομέα</td><td>Ακριβά. Σε πολλά brands υπάρχει κενό διανομής</td></tr>
+      <tr><td>Online από εξωτερικό</td><td>FSPRO, τουρκικά και κινέζικα sites</td><td>Μεταφορικά, χρόνος, χωρίς δείγματα και τοπική υποστήριξη</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Λιανικές τιμές στην Ελλάδα σήμερα</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Προϊόν</th><th>Τιμή</th></tr></thead>
+    <tbody>
+      <tr><td>Σοβατεπί LED (Optonica, Ledmagonis)</td><td class="num">€8–19 / m</td></tr>
+      <tr><td>Σοβατεπί LED GloboStar 3 m</td><td class="num">€67–80 (≈ €22–27 / m)</td></tr>
+      <tr><td>Απλό χωνευτό προφίλ γυψοσανίδας 2 m (κινέζικο)</td><td class="num">€5–8</td></tr>
+      <tr><td>FSPRO προφίλ σκιάς</td><td class="num">€17–31 / m</td></tr>
+    </tbody>
+  </table></div>
+  <p>Η αγορά δέχεται ήδη €15–30 το μέτρο για καλό σοβατεπί ή προφίλ σκιάς.</p>
+</section>
+
+<section id="montelo">
+  <h2><span class="n">04</span>Επιχειρηματικό μοντέλο σε 3 φάσεις</h2>
+  <div class="phases">
+    <div class="phase">
+      <div class="when">Μήνες 0–12</div>
+      <h3>Φάση 1: Brand και εισαγωγή private label</h3>
+      <ul>
+        <li>40–60 βασικοί κωδικοί, όχι 193: σοβατεπί LED 60/80/100 mm, προφίλ σκιάς 10/20/40 mm, γωνιακό LED οροφής, 10 μύτες σκαλοπατιών, 15 προφίλ πλακιδίων, μεταβατικά δαπέδου.</li>
+        <li>Παραγωγός η Yiğit ή ανταγωνιστής της (Artek, Atılım, Türksan). Ζητάμε τουλάχιστον 3 προσφορές. Το δικό μας brand μπαίνει σε μεμβράνη, ετικέτες και κουτιά.</li>
+        <li>Μηδενικός δασμός με πιστοποιητικό A.TR. Πληρώνουμε μόνο ΦΠΑ εισαγωγής 24%, που συμψηφίζεται.</li>
+        <li>Φορτηγό από Τεκιρντάγ: 1 ημέρα ως Θεσσαλονίκη, 2–3 ως Αθήνα.</li>
+        <li>Αποθήκη, μικρό showroom, B2B e-shop, μεταπωλητές, πωλήσεις έργων.</li>
+        <li>Έτοιμα kit LED: προφίλ, διαχυτής, ταινία, τροφοδοτικό και τάπες, κομμένα στο μήκος.</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <div class="when">Έτη 2–3</div>
+      <h3>Φάση 2: Προστιθέμενη αξία στην Ελλάδα</h3>
+      <ul>
+        <li>Κοπή, διάτρηση, τάπες και προκαλωδίωση LED, για kit έτοιμα προς τοποθέτηση.</li>
+        <li>Θάλαμος ηλεκτροστατικής βαφής ή συνεργάτης βαφέας: οποιοδήποτε RAL σε 3–5 ημέρες. Αυτό ζητούν οι αρχιτέκτονες και δεν το δίνει κανείς εισαγωγέας.</li>
+        <li>Δικές μας μήτρες (περίπου €1–4k η καθεμία <span class="tag">εκτίμηση</span>), που ο Τούρκος συνεργάτης παράγει αποκλειστικά για εμάς.</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <div class="when">Έτος 4 και μετά</div>
+      <h3>Φάση 3: Δική μας παραγωγή, μόνο αν βγαίνουν τα νούμερα</h3>
+      <ul>
+        <li>Μία αυτοματοποιημένη γραμμή εξώθησης κοστίζει περίπου €10 εκ. (Vimetco, Ρουμανία). Μικρές μονάδες χωρίς ανοδίωση και βαφή ξεκινούν από €1,5–2 εκ.</li>
+        <li>Μόνο με σταθερό όγκο 1.500–2.000 τόνους τον χρόνο, ή με Αναπτυξιακό Νόμο 4887/2022 και ΕΣΠΑ (π.χ. «Παράγουμε στην Ελλάδα», έως 55%).</li>
+        <li>Εναλλακτικά, κοινοπραξία ή δέσμευση δυναμικότητας με Έλληνα εξωθητή.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">Το εργοστάσιο στα screenshots είναι εντυπωσιακό, αλλά σε αυτόν τον κλάδο το κέρδος βγαίνει από brand, προδιαγραφή, διανομή και ταχύτητα. Η FSPRO το αποδεικνύει.</p>
+</section>
+
+<section id="perithoria">
+  <h2><span class="n">05</span>Τιμές και περιθώρια <span class="tag">εκτίμηση</span></h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Προϊόν (βέργα 3 m)</th><th>Κόστος στην αποθήκη μας</th><th>Τιμή μεταπωλητή</th><th>Τιμή καταλόγου</th><th>Μικτό περιθώριο</th></tr></thead>
+    <tbody>
+      <tr><td>Προφίλ πλακιδίων</td><td class="num">€3–5</td><td class="num">€7–9</td><td class="num">€10–14</td><td class="num">~60–65%</td></tr>
+      <tr><td>Σοβατεπί LED 80 mm</td><td class="num">€12–18</td><td class="num">€28–35</td><td class="num">€40–55</td><td class="num">~65%</td></tr>
+      <tr><td>Προφίλ σκιάς 20 mm με LED</td><td class="num">€10–15</td><td class="num">€35–45</td><td class="num">€55–65</td><td class="num">~75%</td></tr>
+      <tr><td>Μύτη σκαλοπατιού με LED</td><td class="num">€8–14</td><td class="num">€20–28</td><td class="num">€30–40</td><td class="num">~60%</td></tr>
+      <tr><td>Kit LED (προφίλ, ταινία, τροφοδοτικό)</td><td class="num">€25–40</td><td class="num">€60–80</td><td class="num">€90–130</td><td class="num">~65%</td></tr>
+    </tbody>
+  </table></div>
+  <p>Στόχος μέσου μικτού περιθωρίου 45–55%, μετά από εκπτώσεις μεταπωλητών και τιμές έργων.</p>
+</section>
+
+<section id="oikonomika">
+  <h2><span class="n">06</span>Οικονομικό σχέδιο <span class="tag">εκτίμηση</span></h2>
+  <h3>Αρχική επένδυση (Φάση 1)</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Κατηγορία</th><th>€</th></tr></thead>
+    <tbody>
+      <tr><td>Αρχικό απόθεμα (40–60 κωδικοί, ~1 φορτηγό)</td><td class="num">60.000 – 100.000</td></tr>
+      <tr><td>Αποθήκη και showroom 300–500 m² (μίσθωση), διαμόρφωση</td><td class="num">15.000 – 30.000</td></tr>
+      <tr><td>Ράφια, δισκοπρίονο, εργαλεία, μεταχειρισμένο κλαρκ</td><td class="num">10.000 – 20.000</td></tr>
+      <tr><td>Brand, κατάλογος, κασετίνες δειγμάτων, stands</td><td class="num">15.000 – 25.000</td></tr>
+      <tr><td>Site, B2B e-shop, βιβλιοθήκη CAD/BIM</td><td class="num">8.000 – 15.000</td></tr>
+      <tr><td>Σύσταση εταιρείας, νομικά, πιστοποιήσεις CE/RoHS</td><td class="num">5.000 – 10.000</td></tr>
+      <tr><td>Βαν</td><td class="num">15.000 – 25.000</td></tr>
+      <tr><td>Κεφάλαιο κίνησης 6 μηνών</td><td class="num">60.000 – 90.000</td></tr>
+      <tr class="total"><td>Σύνολο</td><td class="num">≈ 190.000 – 315.000</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Χρηματοδότηση:</b> ίδια κεφάλαια (3 × €60–100k), προγράμματα ΕΣΠΑ για νέες ΜμΕ, δάνεια με εγγύηση της Ελληνικής Αναπτυξιακής Τράπεζας, πίστωση 60–90 ημερών από τον προμηθευτή. Προσοχή: το καθαρό εμπόριο συχνά εξαιρείται από το ΕΣΠΑ, ενώ η μεταποίηση της Φάσης 2 είναι πιο επιλέξιμη.</p>
+  <h3>Σενάριο 3 ετών</h3>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th>Έτος 1</th><th>Έτος 2</th><th>Έτος 3</th></tr></thead>
+    <tbody>
+      <tr><td>Τζίρος</td><td class="num">€250–400k</td><td class="num">€600–900k</td><td class="num">€1,0–1,5 εκ.</td></tr>
+      <tr><td>Μικτό περιθώριο</td><td class="num">45%</td><td class="num">48%</td><td class="num">50%</td></tr>
+      <tr><td>Λειτουργικά έξοδα</td><td class="num">€180–220k</td><td class="num">€280–350k</td><td class="num">€380–480k</td></tr>
+      <tr class="total"><td>EBITDA</td><td class="num">−€70k έως −€40k</td><td class="num">€0 έως +€90k</td><td class="num">+€120k έως +€270k</td></tr>
+    </tbody>
+  </table></div>
+  <p>Νεκρό σημείο στους μήνες 15–24, ανάλογα με το πόσο γρήγορα μεγαλώνει το δίκτυο μεταπωλητών.</p>
+</section>
+
+<section id="agora-go">
+  <h2><span class="n">07</span>Πώς βγαίνουμε στην αγορά</h2>
+  <ul>
+    <li><b>Showroom και κασετίνα δειγμάτων.</b> Ένας τοίχος φωτός και σκιάς με φωτισμένα σοβατεπί, προφίλ σκιάς και σκαλοπάτια. Κάθε αρχιτέκτονας παίρνει κασετίνα.</li>
+    <li><b>Πωλήσεις μέσω προδιαγραφής.</b> Τα 200 πιο ενεργά αρχιτεκτονικά γραφεία σε Αθήνα και Θεσσαλονίκη, και οι μελετητές ξενοδοχείων σε Κρήτη και Κυκλάδες. Λεπτομέρειες CAD/BIM, βίντεο τοποθέτησης, υποστήριξη στο εργοτάξιο.</li>
+    <li><b>Δίκτυο μεταπωλητών.</b> 30–50 καταστήματα έως το έτος 2, με stand και περιοχή αποκλειστικότητας.</li>
+    <li><b>Πρόγραμμα εργολάβων.</b> Kit για το Ανακαινίζω με σταθερές τιμές, παράδοση την επόμενη μέρα και έκπτωση πιστότητας.</li>
+    <li><b>Περιεχόμενο.</b> Πριν/μετά σε Instagram, TikTok, YouTube. Google Ads για «σοβατεπί LED», «προφίλ σκιάς», «σκαλοπάτι LED».</li>
+    <li><b>Εκθέσεις.</b> Xenia, εκθέσεις δομικών υλικών και φωτισμού, και Yapı Fuarı στην Κωνσταντινούπολη για εύρεση προμηθευτών.</li>
+    <li><b>Εξαγωγές.</b> Πρώτα Κύπρος, μετά Βουλγαρία και Βόρεια Μακεδονία.</li>
+  </ul>
+</section>
+
+<section id="roloi">
+  <h2><span class="n">08</span>Ρόλοι συνεταίρων (πρόταση)</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Συνέταιρος</th><th>Ρόλος</th></tr></thead>
+    <tbody>
+      <tr><td>Α</td><td><b>Προμήθειες και λειτουργίες:</b> διαπραγμάτευση με Τουρκία, ποιοτικός έλεγχος, logistics, αποθήκη, αργότερα παραγωγή</td></tr>
+      <tr><td>Β</td><td><b>Πωλήσεις και προδιαγραφή:</b> αρχιτέκτονες, εργολάβοι, ξενοδοχεία, μεταπωλητές</td></tr>
+      <tr><td>Γ</td><td><b>Brand, ψηφιακά, οικονομικά:</b> site και e-shop, marketing, λογιστήριο, επιδοτήσεις</td></tr>
+    </tbody>
+  </table></div>
+  <p>Συμφωνία μετόχων από την αρχή: ποσοστά, κατοχύρωση μεριδίων σε βάθος χρόνου, λύση σε αδιέξοδο, έξοδος συνεταίρου.</p>
+</section>
+
+<section id="kindynoi">
+  <h2><span class="n">09</span>Κίνδυνοι και αντιμετώπιση</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Κίνδυνος</th><th>Αντιμετώπιση</th></tr></thead>
+    <tbody>
+      <tr><td>Εξάρτηση από ένα εργοστάσιο</td><td>2–3 εγκεκριμένοι προμηθευτές, δικές μας μήτρες, αποκλειστικότητα για την Ελλάδα</td></tr>
+      <tr><td>Τιμή αλουμινίου (LME)</td><td>Τιμοκατάλογοι συνδεδεμένοι με το LME, ενημέρωση ανά τρίμηνο</td></tr>
+      <tr><td>Συνάλλαγμα TRY/EUR</td><td>Αγορές σε ευρώ, σύντομοι όροι πληρωμής</td></tr>
+      <tr><td>Ποιότητα (ανοδίωση, απόχρωση, LED)</td><td>Επιτόπια επιθεώρηση, πιστοποιητικά Qualanod/Qualicoat και CE/RoHS, έλεγχος κάθε παραλαβής</td></tr>
+      <tr><td>Ο προμηθευτής πουλάει απευθείας εδώ (η Yiğit έχει ήδη ελληνικό site)</td><td>Σύμβαση αποκλειστικής διανομής ή private label. Διαφοροποίηση με brand, εξυπηρέτηση, kit και RAL</td></tr>
+      <tr><td>Καθυστερήσεις στο Ανακαινίζω</td><td>Το σχέδιο δεν στηρίζεται στην επιδότηση, είναι επιπλέον ευκαιρία</td></tr>
+      <tr><td>Φθηνός κινέζικος ανταγωνισμός</td><td>Το αντιντάμπινγκ προστατεύει. Ανταγωνιζόμαστε σε design, ταχύτητα και υποστήριξη</td></tr>
+      <tr><td>Εποχικότητα ξενοδοχείων (Οκτ–Απρ)</td><td>Ισορροπία με κατοικίες και μεταπωλητές</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="90">
+  <h2><span class="n">10</span>Πλάνο 90 ημερών</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Εβδομάδες</th><th>Ενέργεια</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1–2</td><td>Καταλόγους, τιμές, ελάχιστες ποσότητες και όρους private label από Yiğit και 3 ακόμη Τούρκους (Artek, Atılım, Türksan). Επαφή με FSPRO για διανομή</td></tr>
+      <tr><td class="num">2–4</td><td>20 συνεντεύξεις: 10 αρχιτέκτονες, 5 εργολάβοι, 5 καταστήματα. Τι αγοράζουν, σε τι τιμή, από ποιον, τι τους ενοχλεί</td></tr>
+      <tr><td class="num">3–5</td><td>Επίσκεψη στο εργοστάσιο στο Τεκιρντάγ, δείγματα, έλεγχος ποιότητας</td></tr>
+      <tr><td class="num">4–6</td><td>Όνομα brand, σήμα (ΟΒΙ και EUIPO), domain, σύσταση εταιρείας (ΙΚΕ ή ΑΕ)</td></tr>
+      <tr><td class="num">5–8</td><td>Τελικοί κωδικοί, πρώτη παραγγελία (1 φορτηγό), μίσθωση αποθήκης, αιτήσεις χρηματοδότησης</td></tr>
+      <tr><td class="num">8–12</td><td>Showroom, κασετίνες, site και B2B, πρώτοι 10 μεταπωλητές, πρώτα 3 έργα</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note"><b>Απόφαση την ημέρα 90:</b> συνεχίζουμε αν έχουμε τουλάχιστον 10 δεσμευμένους μεταπωλητές ή μελετητές και προσφορά κόστους που αφήνει τουλάχιστον 45% μικτό περιθώριο.</p>
+</section>
+
+<section id="erotiseis">
+  <h2><span class="n">11</span>Ερωτήσεις για τη σημερινή συζήτηση</h2>
+  <ol class="questions">
+    <li><span><b>Κεφάλαιο:</b> πόσα βάζει ο καθένας; Θέλουμε εξωτερική χρηματοδότηση;</span></li>
+    <li><span><b>Έδρα:</b> Θεσσαλονίκη (κοντά στα σύνορα, φθηνότερη αποθήκη) ή Αθήνα (μεγαλύτερη αγορά, περισσότεροι αρχιτέκτονες);</span></li>
+    <li><span><b>Ρόλοι:</b> ποιος κάνει τι, και ποιος είναι full-time από την αρχή;</span></li>
+    <li><span><b>Θέση:</b> premium design brand ή value brand για εργολάβους; Η πρόταση είναι premium εικόνα με value γκάμα για εργολάβους.</span></li>
+    <li><span><b>Προμηθευτής:</b> ξεκινάμε συζήτηση με την Yiğit για αποκλειστικότητα; Πότε πάμε Τεκιρντάγ;</span></li>
+    <li><span><b>Όνομα και ταυτότητα brand.</b></span></li>
+    <li><span><b>Κριτήριο 90 ημερών:</b> τι πρέπει να ισχύει για να πούμε «προχωράμε» ή «σταματάμε»;</span></li>
+  </ol>
+</section>
+
+<section id="piges" class="src">
+  <h2><span class="n">12</span>Πηγές</h2>
+  <p><b>Yiğit:</b> <a href="https://www.yigitaluminium.com/en">αρχική</a> · <a href="https://www.yigitaluminium.com/en/pages/uretim">παραγωγή</a> · <a href="https://www.yigitaluminium.com/en/collections/tavan-kose-led-profilleri">γωνιακά LED οροφής</a> · <a href="https://www.yigitaluminium.com/products/ledli-supurgelik-profili">σοβατεπί LED 100 mm</a> · <a href="https://www.yigitaluminium.com/products/80mm-siva-alti-ledli-supurgelik-profili">σοβατεπί 80 mm</a></p>
+  <p><b>FSPRO:</b> <a href="https://fspro.pl/en">αρχική</a> · <a href="https://fspro.pl/en/catalog/all">κατάλογος</a> · <a href="https://fspro.pl/en/catalog/aluminium-shadow-gap-profile-20-mm-led-0">σκιάς 20 mm LED</a> · <a href="https://fspro.pl/en/catalog/aluminium-shadowline-profile-40-mm-led-2">40 mm LED</a></p>
+  <p><b>Κατασκευές:</b> <a href="https://www.businesswire.com/news/home/20251224177397/en/">Research&amp;Markets</a> · <a href="https://www.globaldata.com/store/report/greece-construction-market-analysis/">GlobalData</a> · <a href="https://tradingeconomics.com/greece/construction-output">Trading Economics</a> · <a href="https://www.tovima.com/finance/sharp-surge-in-construction-in-greece-in-jan-2026-elstat/">Το Βήμα / ΕΛΣΤΑΤ</a> · <a href="https://athens-times.com/building-permits-surge-40-7-in-march-which-regions-are-building-the-most/">Athens Times</a></p>
+  <p><b>Ανακαινίζω:</b> <a href="https://www.iefimerida.gr/oikonomia/anakainizo-2026-anoixe-platforma-dikaioyhoi">iefimerida</a> · <a href="https://www.protothema.gr/economy/article/1835146/anakainizo-2026-anoixe-i-platforma-gia-tis-vevaioseis-epileximotitas-dikaiouhoi-kai-proupotheseis/">protothema</a> · <a href="https://www.insider.gr/oikonomia/413692/anakainizo-noikiazo-2026-anoigei-i-platforma-gia-tin-epileximotita-pote">insider</a> · <a href="https://www.taxheaven.gr/news/67114/anakainizw-noikiazw-anoixe-h-platforma-sto-govgr">taxheaven</a></p>
+  <p><b>Ακίνητα:</b> <a href="https://www.grekodom.com/news/2026-01-07/greek-real-estate-market-outlook-2026-prices-trends-investment">grekodom</a> · <a href="https://www.ibanet.org/the-greek-golden-visa-after-2024-2026-overhaul">IBA Golden Visa</a></p>
+  <p><b>Εισαγωγές:</b> <a href="https://oec.world/profile/bilateral-product/aluminium-bars/reporter/grc">OEC</a> · <a href="https://tradingeconomics.com/greece/imports/turkey/aluminum">Trading Economics</a> · <a href="https://news.metal.com/newscontent/104086062-eu-alloy-aluminium-profiles-under-cbam-türkiye-dominates-supply-while-china-faces-higher-exposuresmm-analysis">SMM / CBAM</a></p>
+  <p><b>Ανταγωνισμός:</b> <a href="https://en.wikipedia.org/wiki/Alumil">Alumil</a> · <a href="https://en.wikipedia.org/wiki/ETEM">ETEM</a> · <a href="https://metaloumin.gr/en/">Metaloumin</a> · <a href="https://www.sanlev.gr/">Sanlev</a> · <a href="https://www.vtac-hellas.gr/fotismos-v-tac/tainies-led/profil-alouminiou-gia-tainies-led-vtac/">V-TAC</a> · <a href="https://www.globostar.gr/products/led-strips-accessories/aluminum-profiles/">Globostar</a> · <a href="https://profilled.gr/">Profil LED</a> · <a href="https://ledmagonisstore.gr/product-category/tainies-led/profile-alouminiou/profil-sovatepi-profile-alouminiou/">Ledmagonis</a> · <a href="https://ledokosmos.gr/profil-alouminiou/choneeta-profil">Ledokosmos</a> · <a href="https://www.skroutz.gr/c/4972/profil-alouminiou.html">Skroutz</a> · <a href="https://www.ravenna.gr/en/plakakia/kolles-stokoi-axesouar-plakidion/profil-plakidion/">Ravenna</a></p>
+  <p><b>Τούρκοι προμηθευτές:</b> <a href="https://manuzone.com/companies/show/artek-aluminyum-profil-sanayi-ve-ticaret-limited-sirketi_RaX4YWqGWP">Artek</a> · <a href="https://yapifuari.com.tr/en/exhibitor-306915-2026.info">Atılım</a> · <a href="https://turksanaluminyum.com/">Türksan</a></p>
+  <p><b>Δασμοί, επενδύσεις, επιδοτήσεις:</b> <a href="https://eurometal.net/?p=10639">Αντιντάμπινγκ ΕΕ</a> · <a href="https://www.alcircle.com/news/eu-s-china-focused-anti-dumping-measures-to-expire-soon-will-it-extend-past-2026-114591">Επανεξέταση 2026</a> · <a href="https://www.alro.ro/en/news-resources/news/alro-s-downstream-subsidiary-vimetco-extrusion-is-investing-around-eur-10-million-in-an-automatic-extrusion-line-for-aluminium-profiles">Vimetco €10 εκ.</a> · <a href="https://www.vkpremium.gr/category/espa/programmata-espa-2021-2027/">ΕΣΠΑ 2021-27</a></p>
+</section>
+</main>
+</div>
