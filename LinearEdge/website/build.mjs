@@ -26,6 +26,14 @@ function write(p, html, { index = true } = {}) {
 const alt = (fn) => Object.fromEntries(LANGS.map((l) => [l, fn(l)]));
 const catOf = (id) => categories.find((c) => c.id === id);
 const pUrl = (lang, p) => url(lang, 'products', p.code.toLowerCase());
+const PHOTO_DIR = path.join(ROOT, 'static/assets/img/photos');
+// Uses a real photo when static/assets/img/photos/<key>.(webp|jpg|jpeg|png) exists, otherwise the drawn fallback.
+const photo = (key, alt, fallback, eager = false) => {
+  for (const ext of ['webp', 'jpg', 'jpeg', 'png']) {
+    if (fs.existsSync(path.join(PHOTO_DIR, `${key}.${ext}`))) return `<img class="photo" src="/assets/img/photos/${key}.${ext}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  }
+  return fallback;
+};
 const icon = {
   arrow: '<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>',
   file: '<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4z M9 1.5v3h3" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>',
@@ -36,7 +44,7 @@ const finishVars = (k) => `--finish:${finishes[k].css};--edge:${finishes[k].edge
 function productCard(lang, t, p) {
   const f = p.finishes[0];
   return `<a class="pcard" href="${pUrl(lang, p)}" data-led="${p.led ? 1 : 0}" data-cat="${p.cat}">
-    <div class="pcard-img light-stage" style="${finishVars(f)}">${section(p.section, p.name[lang])}</div>
+    <div class="pcard-img light-stage" style="${finishVars(f)}">${photo('product-' + p.code.toLowerCase(), p.name[lang], section(p.section, p.name[lang]))}</div>
     <div class="pcard-body"><span class="code">${p.code}</span><h3>${p.name[lang]}</h3>
     <p>${p.led ? `<span class="chip led">LED</span>` : ''}${p.specs.h ? `<span class="chip">${t.specs.height} ${p.specs.h} mm</span>` : ''}${p.specs.w ? `<span class="chip">${t.specs.width} ${p.specs.w} mm</span>` : ''}<span class="chip">3 m</span></p></div>
   </a>`;
@@ -67,10 +75,10 @@ for (const lang of LANGS) {
       const n = products.filter((p) => p.cat === c.id).length;
       return `<li><a href="${url(lang, 'products', c.slug[lang])}" data-panel="${i}"><span class="num">0${i + 1}</span><span class="cat-name">${c.name[lang]}</span><span class="cat-count">${n} ${t.common.products}</span>${icon.arrow}</a></li>`;
     }).join('');
-    const catPanels = categories.map((c, i) => `<figure class="cat-panel${i === 0 ? ' on' : ''}" data-panel="${i}" style="${finishVars('anod')}"><div class="dark-stage">${section(c.section, c.name[lang])}</div><figcaption>${c.lead[lang]}</figcaption></figure>`).join('');
+    const catPanels = categories.map((c, i) => `<figure class="cat-panel${i === 0 ? ' on' : ''}" data-panel="${i}" style="${finishVars('anod')}"><div class="dark-stage">${photo('cat-' + c.id, c.name[lang], section(c.section, c.name[lang]))}</div><figcaption>${c.lead[lang]}</figcaption></figure>`).join('');
     const why = t.home.why.map(([h, p], i) => `<div class="why"><span class="why-n">0${i + 1}</span><h3>${h}</h3><p>${p}</p></div>`).join('');
     const prod = t.home.production.map((s, i) => `<li><span>${String(i + 1).padStart(2, '0')}</span>${s}</li>`).join('');
-    const apps = t.projects.items.map(([h, p, sc]) => `<figure class="app">${scenes[sc]()}<figcaption><h3>${h}</h3><p>${p}</p></figcaption></figure>`).join('');
+    const apps = t.projects.items.map(([h, p, sc]) => `<figure class="app">${photo('app-' + sc, h, scenes[sc]())}<figcaption><h3>${h}</h3><p>${p}</p></figcaption></figure>`).join('');
     const body = `
 <section class="hero dark">
   <div class="wrap hero-grid">
@@ -80,7 +88,7 @@ for (const lang of LANGS) {
       <p class="lead reveal">${t.home.heroText}</p>
       <div class="cta-row reveal"><a class="btn" href="${url(lang, 'products')}">${t.home.ctaPrimary} ${icon.arrow}</a><a class="btn ghost on-dark" href="${url(lang, 'portal')}#register">${t.home.ctaSecondary}</a></div>
     </div>
-    <div class="hero-art" style="${finishVars('anod')}">${section('stair', 'LED stair nosing section')}</div>
+    <div class="hero-art" style="${finishVars('anod')}">${photo('hero', t.home.heroTitle, section('stair', 'LED stair nosing section'), true)}</div>
   </div>
   <div class="hero-profile" aria-hidden="true"><div class="hp-body"></div><div class="hp-led"></div><div class="hp-wash"></div></div>
   <div class="hero-mark" aria-hidden="true"><span>LINEAR EDGE</span><small>ARCHITECTURAL PROFILES</small></div>
@@ -100,7 +108,7 @@ for (const lang of LANGS) {
 
 <section class="section dark production">
   <div class="wrap"><p class="eyebrow">${t.home.productionEyebrow}</p><h2>${t.home.productionTitle}</h2><p class="lead">${t.home.productionText}</p>
-  <ol class="prod-line">${prod}</ol></div>
+  ${photo('factory', t.home.productionTitle, '') ? `<div class="factory">${photo('factory', t.home.productionTitle, '')}</div>` : ''}<ol class="prod-line">${prod}</ol></div>
 </section>
 
 <section class="section dark apps-sec">
@@ -197,7 +205,7 @@ ${partnerBand(lang, t)}`;
 
   // PROJECTS
   {
-    const items = t.projects.items.map(([h, p, sc], i) => `<article class="proj${i % 2 ? ' rev' : ''}"><div class="proj-img">${scenes[sc]()}</div><div class="proj-copy"><span class="num">0${i + 1}</span><h2>${h}</h2><p class="lead">${p}</p></div></article>`).join('');
+    const items = t.projects.items.map(([h, p, sc], i) => `<article class="proj${i % 2 ? ' rev' : ''}"><div class="proj-img">${photo('app-' + sc, h, scenes[sc]())}</div><div class="proj-copy"><span class="num">0${i + 1}</span><h2>${h}</h2><p class="lead">${p}</p></div></article>`).join('');
     const body = `${pageHead(t.nav.projects, t.projects.title, t.projects.lead, true)}<div class="dark-wrap"><div class="wrap projects">${items}<p class="fine">${t.projects.note}</p></div></div>${partnerBand(lang, t)}`;
     write(url(lang, 'projects'), page({ t, lang, title: t.projects.title, desc: t.projects.lead, alternates: alt((l) => url(l, 'projects')), body, currentKey: 'projects' }));
   }

@@ -351,3 +351,7 @@ svg.xsec{display:block;width:100%;height:auto}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important}}
 .production{padding-bottom:40px}.apps-sec{padding-top:60px}
+/* real photos (drop files in assets/img/photos) */
+img.photo{display:block;width:100%;height:100%;object-fit:cover}
+.app img.photo,.proj-img img.photo{aspect-ratio:16/10;height:auto}
+.factory{margin-top:40px;border-radius:16px;overflow:hidden;aspect-ratio:21/9;border:1px solid var(--line-d)}
