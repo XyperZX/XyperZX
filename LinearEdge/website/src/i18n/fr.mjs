@@ -17,7 +17,7 @@ export default {
     mounts: { surface: 'En applique', recessed: 'Affleurant au mur', plaster: 'Encastré dans le mur ou la plaque de plâtre', tread: 'Sur le nez de marche' },
     verify: 'Les dimensions sont confirmées dans la fiche technique.',
   },
-  files: { title: 'Fichiers', tds: 'Fiche technique (PDF)', cad: 'Plan de coupe (DWG/DXF)', install: 'Notice de pose', ask: 'Demander le fichier', note: 'Si un fichier n’est pas encore en ligne, nous vous l’envoyons par e-mail le jour même.' },
+  files: { download: 'Télécharger le PDF', brochure: 'Brochure de la catégorie (PDF, EN)', catalogue: 'Catalogue complet (PDF, EN)', title: 'Fichiers', tds: 'Fiche technique (PDF, EN)', cad: 'Plan de coupe (DWG/DXF)', install: 'Notice de pose', ask: 'Demander le fichier', note: 'Si un fichier n’est pas encore en ligne, nous vous l’envoyons par e-mail le jour même.' },
   preview: { title: 'Visualisez la finition et la lumière', finish: 'Finition', led: 'Température de couleur LED', off: 'Éteint', note: 'Les couleurs à l’écran sont indicatives. Commandez un échantillon pour votre choix définitif.' },
   home: {
     title: 'Profilés architecturaux en aluminium avec lumière',
@@ -25,7 +25,7 @@ export default {
     heroTitle: 'La lumière commence à l’arête.',
     heroText: 'Profilés en aluminium avec éclairage LED pour plinthes, plafonds et escaliers. Conçus pour les architectes, faits pour le chantier.',
     ctaPrimary: 'Voir les produits', ctaSecondary: 'Devenir partenaire',
-    catsTitle: 'Quatre familles, une ligne',
+    catsTitle: 'Plinthes, plafonds, marches et profilés LED',
     catsText: 'Le même aluminium, les mêmes finitions et la même lumière, du sol au plafond.',
     whyTitle: 'Pourquoi Linear Edge',
     why: [

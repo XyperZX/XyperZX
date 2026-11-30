@@ -103,8 +103,7 @@
    "product-le-c03-2.webp",
    "product-le-c03-3.webp",
    "product-le-c03-4.webp",
-   "product-le-c03-5.webp",
-   "product-le-c03-6.webp"
+   "product-le-c03-5.webp"
   ],
   "existing": false,
   "name": {
@@ -238,8 +237,7 @@
   "photos": [
    "product-le-t01-1.webp",
    "product-le-t01-2.webp",
-   "product-le-t01-3.webp",
-   "product-le-t01-4.webp"
+   "product-le-t01-3.webp"
   ],
   "existing": false,
   "name": {
@@ -341,8 +339,7 @@
   "photos": [
    "product-le-t02-1.webp",
    "product-le-t02-2.webp",
-   "product-le-t02-3.webp",
-   "product-le-t02-4.webp"
+   "product-le-t02-3.webp"
   ],
   "existing": false,
   "name": {
@@ -726,8 +723,7 @@
   "photos": [
    "product-le-t03-1.webp",
    "product-le-t03-2.webp",
-   "product-le-t03-3.webp",
-   "product-le-t03-4.webp"
+   "product-le-t03-3.webp"
   ],
   "existing": false,
   "name": {
@@ -760,8 +756,7 @@
   "photos": [
    "product-le-t04-1.webp",
    "product-le-t04-2.webp",
-   "product-le-t04-3.webp",
-   "product-le-t04-4.webp"
+   "product-le-t04-3.webp"
   ],
   "existing": false,
   "name": {
@@ -794,8 +789,7 @@
   "photos": [
    "product-le-st25-1.webp",
    "product-le-st25-2.webp",
-   "product-le-st25-3.webp",
-   "product-le-st25-4.webp"
+   "product-le-st25-3.webp"
   ],
   "existing": true
  },
@@ -814,8 +808,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-t05-1.webp",
-   "product-le-t05-2.webp"
+   "product-le-t05-1.webp"
   ],
   "existing": false,
   "name": {
@@ -933,8 +926,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-sta-1.webp",
-   "product-le-sta-2.webp"
+   "product-le-sta-1.webp"
   ],
   "existing": true
  },
@@ -953,8 +945,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-t06-1.webp",
-   "product-le-t06-2.webp"
+   "product-le-t06-1.webp"
   ],
   "existing": false,
   "name": {
@@ -985,8 +976,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-t07-1.webp",
-   "product-le-t07-2.webp"
+   "product-le-t07-1.webp"
   ],
   "existing": false,
   "name": {
@@ -1089,9 +1079,7 @@
    "product-le-l14-1.webp",
    "product-le-l14-2.webp",
    "product-le-l14-3.webp",
-   "product-le-l14-4.webp",
-   "product-le-l14-5.webp",
-   "product-le-l14-6.webp"
+   "product-le-l14-4.webp"
   ],
   "existing": false,
   "name": {
@@ -1154,8 +1142,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-t08-1.webp",
-   "product-le-t08-2.webp"
+   "product-le-t08-1.webp"
   ],
   "existing": false,
   "name": {
@@ -1430,8 +1417,7 @@
    "product-le-sk60o-1.webp",
    "product-le-sk60o-2.webp",
    "product-le-sk60o-3.webp",
-   "product-le-sk60o-4.webp",
-   "product-le-sk60o-5.webp"
+   "product-le-sk60o-4.webp"
   ],
   "existing": true
  },
@@ -1451,9 +1437,7 @@
    "product-le-sg10-1.webp",
    "product-le-sg10-2.webp",
    "product-le-sg10-3.webp",
-   "product-le-sg10-4.webp",
-   "product-le-sg10-5.webp",
-   "product-le-sg10-6.webp"
+   "product-le-sg10-4.webp"
   ],
   "existing": true
  },
@@ -1476,8 +1460,7 @@
    "product-le-s01-2.webp",
    "product-le-s01-3.webp",
    "product-le-s01-4.webp",
-   "product-le-s01-5.webp",
-   "product-le-s01-6.webp"
+   "product-le-s01-5.webp"
   ],
   "existing": false,
   "name": {
@@ -1513,8 +1496,7 @@
    "product-le-sk80-2.webp",
    "product-le-sk80-3.webp",
    "product-le-sk80-4.webp",
-   "product-le-sk80-5.webp",
-   "product-le-sk80-6.webp"
+   "product-le-sk80-5.webp"
   ],
   "existing": true
  },
@@ -1567,8 +1549,7 @@
    "product-le-s02-2.webp",
    "product-le-s02-3.webp",
    "product-le-s02-4.webp",
-   "product-le-s02-5.webp",
-   "product-le-s02-6.webp"
+   "product-le-s02-5.webp"
   ],
   "existing": false,
   "name": {
@@ -1628,8 +1609,7 @@
   "photos": [
    "product-le-t11-1.webp",
    "product-le-t11-2.webp",
-   "product-le-t11-3.webp",
-   "product-le-t11-4.webp"
+   "product-le-t11-3.webp"
   ],
   "existing": false,
   "name": {
@@ -1660,8 +1640,7 @@
   "photos": [
    "product-le-t12-1.webp",
    "product-le-t12-2.webp",
-   "product-le-t12-3.webp",
-   "product-le-t12-4.webp"
+   "product-le-t12-3.webp"
   ],
   "existing": false,
   "name": {
@@ -1754,8 +1733,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-c11-1.webp",
-   "product-le-c11-2.webp"
+   "product-le-c11-1.webp"
   ],
   "existing": false,
   "name": {
@@ -1806,8 +1784,7 @@
   "photos": [
    "product-le-t13-1.webp",
    "product-le-t13-2.webp",
-   "product-le-t13-3.webp",
-   "product-le-t13-4.webp"
+   "product-le-t13-3.webp"
   ],
   "existing": false,
   "name": {
@@ -1870,8 +1847,7 @@
   "photos": [
    "product-le-t14-1.webp",
    "product-le-t14-2.webp",
-   "product-le-t14-3.webp",
-   "product-le-t14-4.webp"
+   "product-le-t14-3.webp"
   ],
   "existing": false,
   "name": {
@@ -1902,8 +1878,7 @@
   "photos": [
    "product-le-l24-1.webp",
    "product-le-l24-2.webp",
-   "product-le-l24-3.webp",
-   "product-le-l24-4.webp"
+   "product-le-l24-3.webp"
   ],
   "existing": false,
   "name": {
@@ -1936,8 +1911,7 @@
    "product-le-sg10l-1.webp",
    "product-le-sg10l-2.webp",
    "product-le-sg10l-3.webp",
-   "product-le-sg10l-4.webp",
-   "product-le-sg10l-5.webp"
+   "product-le-sg10l-4.webp"
   ],
   "existing": true
  },
@@ -2022,8 +1996,7 @@
   "photos": [
    "product-le-st65-1.webp",
    "product-le-st65-2.webp",
-   "product-le-st65-3.webp",
-   "product-le-st65-4.webp"
+   "product-le-st65-3.webp"
   ],
   "existing": true
  },
@@ -2045,10 +2018,7 @@
   "photos": [
    "product-le-sk100-1.webp",
    "product-le-sk100-2.webp",
-   "product-le-sk100-3.webp",
-   "product-le-sk100-4.webp",
-   "product-le-sk100-5.webp",
-   "product-le-sk100-6.webp"
+   "product-le-sk100-3.webp"
   ],
   "existing": true
  },
@@ -2067,8 +2037,7 @@
   "photos": [
    "product-le-t16-1.webp",
    "product-le-t16-2.webp",
-   "product-le-t16-3.webp",
-   "product-le-t16-4.webp"
+   "product-le-t16-3.webp"
   ],
   "existing": false,
   "name": {
@@ -2131,8 +2100,7 @@
   "photos": [
    "product-le-t17-1.webp",
    "product-le-t17-2.webp",
-   "product-le-t17-3.webp",
-   "product-le-t17-4.webp"
+   "product-le-t17-3.webp"
   ],
   "existing": false,
   "name": {
@@ -2161,9 +2129,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-t18-1.webp",
-   "product-le-t18-2.webp",
-   "product-le-t18-3.webp"
+   "product-le-t18-1.webp"
   ],
   "existing": false,
   "name": {
@@ -2192,10 +2158,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-s03-1.webp",
-   "product-le-s03-2.webp",
-   "product-le-s03-3.webp",
-   "product-le-s03-4.webp"
+   "product-le-s03-1.webp"
   ],
   "existing": false,
   "name": {
@@ -2225,9 +2188,7 @@
   ],
   "photos": [
    "product-le-t19-1.webp",
-   "product-le-t19-2.webp",
-   "product-le-t19-3.webp",
-   "product-le-t19-4.webp"
+   "product-le-t19-2.webp"
   ],
   "existing": false,
   "name": {
@@ -2256,9 +2217,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-t20-1.webp",
-   "product-le-t20-2.webp",
-   "product-le-t20-3.webp"
+   "product-le-t20-1.webp"
   ],
   "existing": false,
   "name": {
@@ -2287,9 +2246,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-t21-1.webp",
-   "product-le-t21-2.webp",
-   "product-le-t21-3.webp"
+   "product-le-t21-1.webp"
   ],
   "existing": false,
   "name": {
@@ -2318,9 +2275,7 @@
    "anod"
   ],
   "photos": [
-   "product-le-t22-1.webp",
-   "product-le-t22-2.webp",
-   "product-le-t22-3.webp"
+   "product-le-t22-1.webp"
   ],
   "existing": false,
   "name": {
@@ -2350,9 +2305,7 @@
   ],
   "photos": [
    "product-le-s04-1.webp",
-   "product-le-s04-2.webp",
-   "product-le-s04-3.webp",
-   "product-le-s04-4.webp"
+   "product-le-s04-2.webp"
   ],
   "existing": false,
   "name": {
@@ -2512,8 +2465,7 @@
    "product-le-s08-1.webp",
    "product-le-s08-2.webp",
    "product-le-s08-3.webp",
-   "product-le-s08-4.webp",
-   "product-le-s08-5.webp"
+   "product-le-s08-4.webp"
   ],
   "existing": false,
   "name": {
@@ -2551,8 +2503,7 @@
    "product-le-l28-2.webp",
    "product-le-l28-3.webp",
    "product-le-l28-4.webp",
-   "product-le-l28-5.webp",
-   "product-le-l28-6.webp"
+   "product-le-l28-5.webp"
   ],
   "existing": false,
   "name": {
@@ -2833,8 +2784,7 @@
   "photos": [
    "product-le-c20-1.webp",
    "product-le-c20-2.webp",
-   "product-le-c20-3.webp",
-   "product-le-c20-4.webp"
+   "product-le-c20-3.webp"
   ],
   "existing": false,
   "name": {
@@ -2865,9 +2815,7 @@
   ],
   "photos": [
    "product-le-c21-1.webp",
-   "product-le-c21-2.webp",
-   "product-le-c21-3.webp",
-   "product-le-c21-4.webp"
+   "product-le-c21-2.webp"
   ],
   "existing": false,
   "name": {
@@ -2898,8 +2846,7 @@
   "photos": [
    "product-le-t23-1.webp",
    "product-le-t23-2.webp",
-   "product-le-t23-3.webp",
-   "product-le-t23-4.webp"
+   "product-le-t23-3.webp"
   ],
   "existing": false,
   "name": {
@@ -2930,8 +2877,7 @@
   "photos": [
    "product-le-t24-1.webp",
    "product-le-t24-2.webp",
-   "product-le-t24-3.webp",
-   "product-le-t24-4.webp"
+   "product-le-t24-3.webp"
   ],
   "existing": false,
   "name": {
@@ -2964,8 +2910,7 @@
   "photos": [
    "product-le-t25-1.webp",
    "product-le-t25-2.webp",
-   "product-le-t25-3.webp",
-   "product-le-t25-4.webp"
+   "product-le-t25-3.webp"
   ],
   "existing": false,
   "name": {

@@ -17,7 +17,7 @@ export default {
     mounts: { surface: 'Aufputzmontage', recessed: 'Wandbündig', plaster: 'Eingeputzt in Wand oder Gipskarton', tread: 'An der Stufenkante' },
     verify: 'Die Maße werden im technischen Datenblatt bestätigt.',
   },
-  files: { title: 'Dateien', tds: 'Technisches Datenblatt (PDF)', cad: 'Schnittzeichnung (DWG/DXF)', install: 'Montageanleitung', ask: 'Datei anfordern', note: 'Ist eine Datei noch nicht online, senden wir sie Ihnen noch am selben Tag per E-Mail.' },
+  files: { download: 'PDF herunterladen', brochure: 'Kategorie-Broschüre (PDF, EN)', catalogue: 'Gesamtkatalog (PDF, EN)', title: 'Dateien', tds: 'Technisches Datenblatt (PDF, EN)', cad: 'Schnittzeichnung (DWG/DXF)', install: 'Montageanleitung', ask: 'Datei anfordern', note: 'Ist eine Datei noch nicht online, senden wir sie Ihnen noch am selben Tag per E-Mail.' },
   preview: { title: 'Oberfläche und Licht ansehen', finish: 'Oberfläche', led: 'LED-Farbtemperatur', off: 'Aus', note: 'Die Farben am Bildschirm sind unverbindlich. Für die endgültige Auswahl bestellen Sie bitte ein Muster.' },
   home: {
     title: 'Architektonische Aluminiumprofile mit Licht',
@@ -25,8 +25,8 @@ export default {
     heroTitle: 'Licht beginnt an der Kante.',
     heroText: 'Aluminiumprofile mit LED-Beleuchtung für Sockel, Decken und Treppen. Für Architekten entwickelt, für die Baustelle gemacht.',
     ctaPrimary: 'Produkte ansehen', ctaSecondary: 'Partner werden',
-    catsTitle: 'Vier Familien, eine Linie',
-    catsText: 'Dasselbe Aluminium, dieselben Oberflächen und dasselbe Licht – vom Boden bis zur Decke.',
+    catsTitle: 'Sockelleisten, Decken, Treppen und LED-Profile',
+    catsText: 'Dasselbe Aluminium, dieselben Oberflächen und dasselbe Licht, vom Boden bis zur Decke.',
     whyTitle: 'Warum Linear Edge',
     why: [
       ['Technische Dokumentation', 'Schnitte, Maße und CAD-Dateien für jedes Profil, bereit für Ihre Pläne.'],
@@ -36,7 +36,7 @@ export default {
     ],
     productionEyebrow: 'Die Fertigungslinie',
     productionTitle: 'Vom Aluminiumbolzen bis zur Palette',
-    productionText: 'Wir arbeiten mit einem Strangpresswerk, das jeden Schritt auf einer Linie abdeckt – vom Werkzeug bis zur Verpackung.',
+    productionText: 'Wir arbeiten mit einem Strangpresswerk, das jeden Schritt auf einer Linie abdeckt: vom Werkzeug bis zur Verpackung.',
     production: ['Werkzeugbau', 'Strangpresse', 'Mechanische Bearbeitung', 'Stanzen (Exzenterpresse)', 'Eloxieren', 'Pulverbeschichtung', 'Schutzfolie', 'Einzelschrumpfverpackung', 'Verpackung & Versand'],
     archEyebrow: 'Für Architekten',
     archTitle: 'Das Detail, bereit für Ihre Zeichnung',
@@ -53,7 +53,7 @@ export default {
   architects: { colCat: 'Kategorie',
     title: 'Für Architekten', lead: 'Technische Bibliothek: Schnitte, Datenblätter und Muster für jedes Profil.',
     libTitle: 'Technische Bibliothek', libNote: 'Dateien, die noch nicht online sind, senden wir auf Anfrage noch am selben Tag.',
-    samplesTitle: 'Muster und Musterkoffer', samplesText: 'Wir senden Profilabschnitte in allen Oberflächen – für Ihr Büro oder eine Kundenpräsentation.', samplesCta: 'Muster anfordern',
+    samplesTitle: 'Muster und Musterkoffer', samplesText: 'Wir senden Profilabschnitte in allen Oberflächen, für Ihr Büro oder eine Kundenpräsentation.', samplesCta: 'Muster anfordern',
     supportTitle: 'Planungsunterstützung', supportText: 'Wir helfen Ihnen bei der Wahl von Profil, LED-Streifen und Netzteil und berechnen Meter und Stäbe für Ihr Projekt.',
     search: 'Artikelnummer oder Produkt suchen',
   },
@@ -61,7 +61,7 @@ export default {
     title: 'Anwendungen', lead: 'Wo und wie Linear-Edge-Profile eingesetzt werden.', note: 'Illustrationen. Projektfotos folgen in Kürze.',
     items: [
       ['Hotels & Treppenhäuser', 'LED-Treppenkantenprofile auf Marmor: Sicherheit bei Nacht und ein hochwertiger Auftritt in der Lobby.', 'stairs'],
-      ['Wohnungen & Flure', 'LED-Sockelleisten, die den Boden beleuchten. Der Flur wird zur Lichtführung – ganz ohne Deckenleuchten.', 'corridor'],
+      ['Wohnungen & Flure', 'LED-Sockelleisten, die den Boden beleuchten. Der Flur wird zur Lichtführung, ganz ohne Deckenleuchten.', 'corridor'],
       ['Büros & Einzelhandel', 'Trimless-Lichtlinien in der Decke für die Allgemeinbeleuchtung, so klar wie eine Zeichnung.', 'ceiling'],
     ],
   },
@@ -75,7 +75,7 @@ export default {
       ] },
       { slug: 'trimless-montage-gipskarton', title: 'Trimless im Gipskarton: die Arbeitsschritte', mins: 5, body: [
         'Schneiden Sie einen Kanal in der Breite des Profils in die Platte und befestigen Sie das Profil mit seinen Flügeln auf der Platte.',
-        'Bringen Sie Gewebeband und Spachtelmasse über den Flügeln auf – genau wie bei einer Gipskartonfuge. Nach dem Schleifen ist das Profil unsichtbar.',
+        'Bringen Sie Gewebeband und Spachtelmasse über den Flügeln auf, genau wie bei einer Gipskartonfuge. Nach dem Schleifen ist das Profil unsichtbar.',
         'Setzen Sie LED-Streifen und Diffusor erst nach dem Streichen ein. Halten Sie das Netzteil zugänglich.',
       ] },
       { slug: 'farbtemperatur', title: 'Farbtemperatur: 2700, 3000 oder 4000 K?', mins: 3, body: [
@@ -104,8 +104,8 @@ export default {
   about: {
     title: 'Das Unternehmen', lead: 'Ein junges griechisches Unternehmen mit einer Idee: Die Kante jedes Raums verdient Gestaltung.',
     body: [
-      'Linear Edge wurde von drei Partnern gegründet, die erkannten, dass Griechenland ein Lieferant fehlte, der die gesamte Familie architektonischer Profile abdeckt – mit Dokumentation für Architekten und Schnelligkeit für die Baustelle.',
-      'Wir arbeiten mit einem Aluminium-Strangpresswerk, das seit 2008 produziert, auf einer Linie für Strangpressen, Bearbeitung, Eloxieren und Beschichten. Wir bringen das Sortiment nach Griechenland – mit Dokumentation, Lager und Beratung.',
+      'Linear Edge wurde von drei Partnern gegründet, die erkannten, dass Griechenland ein Lieferant fehlte, der die gesamte Familie architektonischer Profile abdeckt, mit Dokumentation für Architekten und Schnelligkeit für die Baustelle.',
+      'Wir arbeiten mit einem Aluminium-Strangpresswerk, das seit 2008 produziert, auf einer Linie für Strangpressen, Bearbeitung, Eloxieren und Beschichten. Wir bringen das Sortiment nach Griechenland, mit Dokumentation, Lager und Beratung.',
       'Von unserem Büro in Palaio Faliro, Athen, aus betreuen wir Architekten, Bauträger und Bauunternehmen in ganz Griechenland und Zypern.',
     ],
     valuesTitle: 'Was uns wichtig ist',

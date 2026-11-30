@@ -19,7 +19,7 @@ for f in sorted(os.listdir(D)):
     if not f.endswith('.webp') or VARIANT.search(f):
         continue
     src = os.path.join(D, f)
-    im = Image.open(src).convert('RGB'); w, h = im.size
+    im = Image.open(src); im = im.convert('RGBA' if im.mode in ('RGBA', 'LA') or 'transparency' in im.info else 'RGB'); w, h = im.size
     variants = {f: w}
     for tw in (400, 800):
         if w <= tw * 1.15:
@@ -27,7 +27,7 @@ for f in sorted(os.listdir(D)):
         out = f[:-5] + f'-{tw}.webp'
         p = os.path.join(D, out)
         if not (os.path.exists(p) and os.path.getmtime(p) >= os.path.getmtime(src)):
-            v = im.copy(); v.thumbnail((tw, tw * 10), Image.LANCZOS); v.save(p, 'WEBP', quality=76, method=6); n += 1
+            v = im.copy(); v.thumbnail((tw, tw * 10), Image.LANCZOS); v.save(p, 'WEBP', quality=80 if v.mode == 'RGBA' else 76, method=4); n += 1
         variants[out] = Image.open(p).size[0]
     manifest[f[:-5]] = {'w': w, 'h': h, 'variants': variants}
 json.dump(manifest, open(os.path.join(SITE, 'tools/data/photo-widths.json'), 'w'), indent=0)

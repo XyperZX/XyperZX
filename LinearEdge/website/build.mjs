@@ -40,8 +40,12 @@ const photo = (key, alt, fallback, eager = false, sizes = '100vw') => {
     return ext ? `<img class="photo" src="/assets/img/photos/${key}.${ext}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : fallback;
   }
   const srcset = Object.entries(m.variants).sort((a, b) => a[1] - b[1]).map(([f, w]) => `/assets/img/photos/${f} ${w}w`).join(', ');
-  return `<img class="photo" src="/assets/img/photos/${key}.webp" srcset="${srcset}" sizes="${sizes}" width="${m.w}" height="${m.h}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  return `<img class="photo${KINDS[key] ? ' ' + KINDS[key] : ''}" src="/assets/img/photos/${key}.webp" srcset="${srcset}" sizes="${sizes}" width="${m.w}" height="${m.h}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 };
+const docLang = (lang) => (lang === 'el' ? 'el' : 'en');
+const tdsUrl = (lang, p) => `/assets/docs/tds/${p.code.toLowerCase()}-${docLang(lang)}.pdf`;
+const hasTds = (p) => fs.existsSync(path.join(ROOT, 'static', tdsUrl('el', p)));
+const KINDS = fs.existsSync(path.join(ROOT, 'tools/data/photo-kinds.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/data/photo-kinds.json'), 'utf8')) : {};
 const small = (f) => { const k = f.replace(/\.webp$/, ''); const v = PHOTO_W[k]?.variants || {}; return Object.keys(v).find((x) => x.endsWith('-400.webp')) || f; };
 const gallFiles = (code) => (fs.existsSync(PHOTO_DIR) ? fs.readdirSync(PHOTO_DIR) : []).filter((f) => f.startsWith(`product-${code.toLowerCase()}-`) && !/-(400|800)\.webp$/.test(f)).sort((a, b) => parseInt(a.split('-').pop()) - parseInt(b.split('-').pop()));
 const icon = {
@@ -64,11 +68,11 @@ function productCard(lang, t, p) {
 function partnerBand(lang, t) {
   return `<section class="band dark partner-band"><div class="wrap band-inner">
     <div><h2>${t.home.partnerTitle}</h2><p>${t.home.partnerText}</p></div>
-    <div class="cta-row"><a class="btn" href="${url(lang, 'portal')}#register">${t.common.becomePartner} ${icon.arrow}</a><a class="btn ghost on-dark" href="${url(lang, 'portal')}">${t.common.partnerLogin}</a></div>
+    <div class="cta-row"><a class="btn" href="${url(lang, 'portal')}#register">${t.common.becomePartner}</a><a class="btn ghost on-dark" href="${url(lang, 'portal')}">${t.common.partnerLogin}</a></div>
   </div><div class="band-line" aria-hidden="true"></div></section>`;
 }
 
-const pageHead = (eyebrow, title, lead, dark = false) => `<section class="page-head${dark ? ' dark' : ''}"><div class="wrap"><p class="eyebrow">${eyebrow}</p><h1>${title}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div><div class="head-line" aria-hidden="true"></div></section>`;
+const pageHead = (eyebrow, title, lead, dark = false) => `<section class="page-head${dark ? ' dark' : ''}"><div class="wrap"><h1>${title}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div><div class="head-line" aria-hidden="true"></div></section>`;
 
 const orgLd = (lang) => ({
   '@context': 'https://schema.org', '@type': 'Organization', name: 'Linear Edge', url: SITE, logo: `${SITE}/assets/img/icon-512.png`,
@@ -84,20 +88,19 @@ for (const lang of LANGS) {
   {
     const catList = categories.map((c, i) => {
       const n = products.filter((p) => p.cat === c.id).length;
-      return `<li><a href="${url(lang, 'products', c.slug[lang])}" data-panel="${i}"><span class="num">0${i + 1}</span><span class="cat-name">${c.name[lang]}</span><span class="cat-count">${n} ${t.common.products}</span>${icon.arrow}</a></li>`;
+      return `<li><a href="${url(lang, 'products', c.slug[lang])}" data-panel="${i}"><span class="cat-name">${c.name[lang]}</span><span class="cat-count">${n} ${t.common.products}</span>${icon.arrow}</a></li>`;
     }).join('');
     const catPanels = categories.map((c, i) => `<figure class="cat-panel${i === 0 ? ' on' : ''}" data-panel="${i}" style="${finishVars('anod')}"><div class="dark-stage">${photo('cat-' + c.id, c.name[lang], section(c.section, c.name[lang]), false, '(max-width: 900px) 100vw, 45vw')}</div><figcaption>${c.lead[lang]}</figcaption></figure>`).join('');
-    const why = t.home.why.map(([h, p], i) => `<div class="why"><span class="why-n">0${i + 1}</span><h3>${h}</h3><p>${p}</p></div>`).join('');
+    const why = t.home.why.map(([h, p], i) => `<div class="why"><h3>${h}</h3><p>${p}</p></div>`).join('');
     const prod = t.home.production.map((s, i) => `<li>${photo('step-' + String(i + 1).padStart(2, '0'), s, '', false, '180px')}<span>${String(i + 1).padStart(2, '0')}</span>${s}</li>`).join('');
     const apps = t.projects.items.map(([h, p, sc]) => `<figure class="app">${photo('app-' + sc, h, scenes[sc](), false, '(max-width: 900px) 100vw, 400px')}<figcaption><h3>${h}</h3><p>${p}</p></figcaption></figure>`).join('');
     const body = `
 <section class="hero dark">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow reveal">${t.home.eyebrow}</p>
       <h1 class="reveal">${t.home.heroTitle}</h1>
       <p class="lead reveal">${t.home.heroText}</p>
-      <div class="cta-row reveal"><a class="btn" href="${url(lang, 'products')}">${t.home.ctaPrimary} ${icon.arrow}</a><a class="btn ghost on-dark" href="${url(lang, 'portal')}#register">${t.home.ctaSecondary}</a></div>
+      <div class="cta-row reveal"><a class="btn" href="${url(lang, 'products')}">${t.home.ctaPrimary}</a><a class="btn ghost on-dark" href="${url(lang, 'portal')}#register">${t.home.ctaSecondary}</a></div>
     </div>
     <div class="hero-art" style="${finishVars('anod')}">${photo('hero', t.home.heroTitle, section('stair', 'LED stair nosing section'), true, '(max-width: 900px) 380px, 40vw')}</div>
   </div>
@@ -107,8 +110,8 @@ for (const lang of LANGS) {
 
 <section class="section light">
   <div class="wrap cats">
-    <div class="cats-copy"><p class="eyebrow">${t.nav.products}</p><h2>${t.home.catsTitle}</h2><p class="lead">${t.home.catsText}</p><ol class="cat-list">${catList}</ol>
-    <a class="btn dark-btn" href="${url(lang, 'products')}">${t.common.allProducts} ${icon.arrow}</a></div>
+    <div class="cats-copy"><h2>${t.home.catsTitle}</h2><p class="lead">${t.home.catsText}</p><ol class="cat-list">${catList}</ol>
+    <a class="btn dark-btn" href="${url(lang, 'products')}">${t.common.allProducts}</a></div>
     <div class="cats-panels">${catPanels}</div>
   </div>
 </section>
@@ -118,20 +121,20 @@ for (const lang of LANGS) {
 </section>
 
 <section class="section dark production">
-  <div class="wrap"><p class="eyebrow">${t.home.productionEyebrow}</p><h2>${t.home.productionTitle}</h2><p class="lead">${t.home.productionText}</p>
-  ${photo('factory', t.home.productionTitle, '') ? `<div class="factory">${photo('factory', t.home.productionTitle, '', false, '(max-width: 1240px) 100vw, 1200px')}</div>` : ''}<div class="prod-scroll" role="region" tabindex="0" aria-label="${t.home.productionEyebrow}"><ol class="prod-line">${prod}</ol></div></div>
+  <div class="wrap"><h2>${t.home.productionTitle}</h2><p class="lead">${t.home.productionText}</p>
+  ${photo('factory', t.home.productionTitle, '') ? `<div class="factory">${photo('factory', t.home.productionTitle, '', false, '(max-width: 1240px) 100vw, 1200px')}</div>` : ''}<section class="prod-scroll" tabindex="0" aria-label="${t.home.productionEyebrow}"><ol class="prod-line">${prod}</ol></section></div>
 </section>
 
-<section class="section dark apps-sec">
-  <div class="wrap"><div class="sec-head"><div><p class="eyebrow">${t.nav.projects}</p><h2>${t.projects.lead}</h2></div><a class="link" href="${url(lang, 'projects')}">${t.common.more} ${icon.arrow}</a></div>
+<section class="section paper apps-sec">
+  <div class="wrap"><div class="sec-head"><div><h2>${t.projects.lead}</h2></div><a class="link" href="${url(lang, 'projects')}">${t.common.more}</a></div>
   <div class="apps">${apps}</div><p class="fine">${t.projects.note}</p></div>
 </section>
 
 <section class="section light arch-band">
   <div class="wrap arch-grid">
     <div class="arch-art" style="${finishVars('anod')}"><div class="drawing">${section('trimless', 'Trimless section')}<span class="dim dim-w">22</span></div></div>
-    <div><p class="eyebrow">${t.home.archEyebrow}</p><h2>${t.home.archTitle}</h2><p class="lead">${t.home.archText}</p>
-    <a class="btn dark-btn" href="${url(lang, 'architects')}">${t.home.archCta} ${icon.arrow}</a></div>
+    <div><h2>${t.home.archTitle}</h2><p class="lead">${t.home.archText}</p>
+    <a class="btn dark-btn" href="${url(lang, 'architects')}">${t.home.archCta}</a></div>
   </div>
 </section>
 ${partnerBand(lang, t)}`;
@@ -169,10 +172,11 @@ ${partnerBand(lang, t)}`;
       row(t.specs.mount, t.specs.mounts[s.mount]),
       row(t.specs.led, p.led ? t.specs.yes : t.specs.no),
       row(t.specs.material, p.material === 'steel' ? t.specs.materialSteel : t.specs.materialVal),
-      row(t.preview.finish, p.finishes.map((f) => finishes[f].name[lang]).join(' · ')),
+      row(t.preview.finish, p.finishes.map((f) => finishes[f].name[lang]).join(', ')),
     ].join('');
-    const contactQ = (what) => `${url(lang, 'contact')}?subject=${encodeURIComponent(`${p.code} – ${what}`)}`;
+    const contactQ = (what) => `${url(lang, 'contact')}?subject=${encodeURIComponent(`${p.code}: ${what}`)}`;
     const fileRow = (label) => `<li>${icon.file}<span>${label}</span><a class="link" href="${contactQ(label)}">${t.files.ask}</a></li>`;
+    const dlRow = (label, href) => `<li>${icon.file}<span>${label}</span><a class="link" href="${href}" download>${t.files.download}</a></li>`;
     const sw = p.finishes.map((f, i) => `<button type="button" class="swatch${i === 0 ? ' on' : ''}" data-finish="${f}" data-css="${finishes[f].css}" data-edge="${finishes[f].edge}" style="--sw:${finishes[f].css}" aria-pressed="${i === 0}"><span></span>${finishes[f].name[lang]}</button>`).join('');
     const temps = p.led ? `<div class="pv-group"><span class="pv-label">${t.preview.led}</span><div class="temps">${ledTemps.map((x, i) => `<button type="button" class="temp${i === 1 ? ' on' : ''}" data-led="${x.css}" aria-pressed="${i === 1}">${x.k} K</button>`).join('')}<button type="button" class="temp" data-led="off" aria-pressed="false">${t.preview.off}</button></div></div>` : '';
     const related = products.filter((x) => x.cat === p.cat && x.code !== p.code).slice(0, 3);
@@ -180,7 +184,7 @@ ${partnerBand(lang, t)}`;
 <div class="wrap crumbs"><a href="${url(lang, 'products')}">${t.nav.products}</a> / <a href="${url(lang, 'products', c.slug[lang])}">${c.name[lang]}</a> / <span>${p.code}</span></div>
 <section class="wrap product">
   <div class="pleft">
-  ${p.photos && p.photos.length ? `<div class="pmedia"><a class="pmain" href="/assets/img/photos/${p.photos[0]}" target="_blank" rel="noopener">${photo(p.photos[0].replace(/\.webp$/, ''), p.name[lang], '', true, '(max-width: 960px) 100vw, 600px').replace('<img class="photo"', '<img id="pmainImg" class="photo"')}</a>${p.photos.length > 1 ? `<div class="pthumbs">${p.photos.map((f, i) => `<button type="button" class="pthumb${i === 0 ? ' on' : ''}" data-src="/assets/img/photos/${f}" aria-label="${esc(p.name[lang])} ${i + 1}" aria-pressed="${i === 0}"><img src="/assets/img/photos/${small(f)}" alt="" width="120" height="120" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}</div>` : ''}
+  ${p.photos && p.photos.length ? `<div class="pmedia"><a class="pmain" href="/assets/img/photos/${p.photos[0]}" target="_blank" rel="noopener">${photo(p.photos[0].replace(/\.webp$/, ''), p.name[lang], '', true, '(max-width: 960px) 100vw, 600px').replace('<img class="photo"', '<img id="pmainImg" class="photo"')}</a>${p.photos.length > 1 ? `<div class="pthumbs">${p.photos.map((f, i) => `<button type="button" class="pthumb${i === 0 ? ' on' : ''}" data-src="/assets/img/photos/${f}" aria-label="${esc(p.name[lang])} ${i + 1}" aria-pressed="${i === 0}"><img class="${KINDS[f.replace(/\.webp$/, '')] || ''}" src="/assets/img/photos/${small(f)}" alt="" width="120" height="120" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}</div>` : ''}
   <div class="pv" style="${finishVars(p.finishes[0])};--led:${ledTemps[1].css}">
     <div class="pv-stage" data-stage>${section(p.section, p.name[lang])}</div>
     <div class="pv-controls"><p class="pv-title">${t.preview.title}</p>
@@ -190,29 +194,28 @@ ${partnerBand(lang, t)}`;
   </div>
   <div class="pinfo">
     <span class="code">${p.code}</span><h1>${p.name[lang]}</h1><p class="lead">${p.desc[lang]}</p>
-    <div class="cta-row"><a class="btn dark-btn" href="${url(lang, 'portal')}?add=${p.code}">${t.products.addToList} ${icon.arrow}</a><a class="btn ghost" href="${contactQ(t.common.requestQuote)}">${t.common.requestQuote}</a></div>
+    <div class="cta-row"><a class="btn dark-btn" href="${url(lang, 'portal')}?add=${p.code}">${t.products.addToList}</a><a class="btn ghost" href="${contactQ(t.common.requestQuote)}">${t.common.requestQuote}</a></div>
     <p class="fine">${icon.lock} ${t.common.pricesForPartners}</p>
     <h2 class="h-xs">${t.specs.title}</h2><table class="specs"><tbody>${specRows}</tbody></table>${p.verify ? `<p class="fine">${t.specs.verify}</p>` : ''}
-    <h2 class="h-xs">${t.files.title}</h2><ul class="files">${fileRow(t.files.tds)}${fileRow(t.files.cad)}${fileRow(t.files.install)}</ul><p class="fine">${t.files.note}</p>
+    <h2 class="h-xs">${t.files.title}</h2><ul class="files">${hasTds(p) ? dlRow(t.files.tds, tdsUrl(lang, p)) : fileRow(t.files.tds)}${dlRow(t.files.brochure, `/assets/docs/brochure-${p.cat}-${docLang(lang)}.pdf`)}${fileRow(t.files.cad)}</ul><p class="fine">${t.files.note}</p>
   </div>
 </section>
-${related.length ? `<section class="wrap related"><h2 class="h-sm">${t.products.related}</h2><div class="pgrid">${related.map((r) => productCard(lang, t, r)).join('')}</div></section>` : ''}
-${partnerBand(lang, t)}`;
+${related.length ? `<section class="wrap related"><h2 class="h-sm">${t.products.related}</h2><div class="pgrid">${related.map((r) => productCard(lang, t, r)).join('')}</div></section>` : ''}`;
     const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `${p.name[lang]} (${p.code})`, sku: p.code, image: (p.photos || []).map((f) => `${SITE}/assets/img/photos/${f}`), brand: { '@type': 'Brand', name: 'Linear Edge' }, description: p.desc[lang], category: c.name[lang], material: 'Aluminium', url: SITE + pUrl(lang, p) };
     write(pUrl(lang, p), page({ t, lang, title: `${p.name[lang]} ${p.code}`, desc: p.desc[lang], alternates: alt((l) => pUrl(l, p)), body, jsonld: ld, currentKey: 'products', scripts: ['/assets/js/preview.js'] }));
   }
 
   // ARCHITECTS
   {
-    const rows = products.map((p) => `<tr data-q="${(p.code + ' ' + p.name[lang]).toLowerCase()}"><td><span class="code">${p.code}</span></td><td><a href="${pUrl(lang, p)}">${p.name[lang]}</a></td><td>${catOf(p.cat).name[lang]}</td><td><a class="link" href="${url(lang, 'contact')}?subject=${encodeURIComponent(p.code + ' – TDS + CAD')}">${t.files.ask}</a></td></tr>`).join('');
+    const rows = products.map((p) => `<tr data-q="${(p.code + ' ' + p.name[lang]).toLowerCase()}"><td><span class="code">${p.code}</span></td><td><a href="${pUrl(lang, p)}">${p.name[lang]}</a></td><td>${catOf(p.cat).name[lang]}</td><td>${hasTds(p) ? `<a class="link" href="${tdsUrl(lang, p)}" download>${t.files.download}</a>` : `<a class="link" href="${url(lang, 'contact')}?subject=${encodeURIComponent(p.code + ': TDS')}">${t.files.ask}</a>`}</td></tr>`).join('');
     const body = `${pageHead(t.nav.architects, t.architects.title, t.architects.lead, true)}
 <section class="wrap section-tight">
   <div class="sec-head"><h2 class="h-sm">${t.architects.libTitle}</h2><input class="search" type="search" id="libsearch" placeholder="${t.architects.search}" aria-label="${t.architects.search}"></div>
-  <div class="table-wrap"><table class="lib"><thead><tr><th scope="col">${t.common.code}</th><th scope="col">${t.nav.products}</th><th scope="col">${t.architects.colCat}</th><th scope="col">${t.files.tds} · ${t.files.cad}</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="table-wrap"><table class="lib"><thead><tr><th scope="col">${t.common.code}</th><th scope="col">${t.nav.products}</th><th scope="col">${t.architects.colCat}</th><th scope="col">${t.files.tds}</th></tr></thead><tbody>${rows}</tbody></table></div>
   <p class="fine">${t.architects.libNote}</p>
 </section>
 <section class="section paper"><div class="wrap two">
-  <div class="card-flat"><h2 class="h-sm">${t.architects.samplesTitle}</h2><p>${t.architects.samplesText}</p><a class="btn dark-btn" href="${url(lang, 'contact')}?subject=${encodeURIComponent(t.architects.samplesTitle)}">${t.architects.samplesCta} ${icon.arrow}</a></div>
+  <div class="card-flat"><h2 class="h-sm">${t.architects.samplesTitle}</h2><p>${t.architects.samplesText}</p><a class="btn dark-btn" href="${url(lang, 'contact')}?subject=${encodeURIComponent(t.architects.samplesTitle)}">${t.architects.samplesCta}</a></div>
   <div class="card-flat"><h2 class="h-sm">${t.architects.supportTitle}</h2><p>${t.architects.supportText}</p><a class="btn ghost" href="${url(lang, 'contact')}">${t.nav.contact}</a></div>
 </div></section>${partnerBand(lang, t)}`;
     write(url(lang, 'architects'), page({ t, lang, title: t.architects.title, desc: t.architects.lead, alternates: alt((l) => url(l, 'architects')), body, currentKey: 'architects' }));
@@ -220,18 +223,18 @@ ${partnerBand(lang, t)}`;
 
   // PROJECTS
   {
-    const items = t.projects.items.map(([h, p, sc], i) => `<article class="proj${i % 2 ? ' rev' : ''}"><div class="proj-img">${photo('app-' + sc, h, scenes[sc](), false, '(max-width: 860px) 100vw, 700px')}</div><div class="proj-copy"><span class="num">0${i + 1}</span><h2>${h}</h2><p class="lead">${p}</p></div></article>`).join('');
+    const items = t.projects.items.map(([h, p, sc], i) => `<article class="proj${i % 2 ? ' rev' : ''}"><div class="proj-img">${photo('app-' + sc, h, scenes[sc](), false, '(max-width: 860px) 100vw, 700px')}</div><div class="proj-copy"><h2>${h}</h2><p class="lead">${p}</p></div></article>`).join('');
     const body = `${pageHead(t.nav.projects, t.projects.title, t.projects.lead, true)}<div class="dark-wrap"><div class="wrap projects">${items}<p class="fine">${t.projects.note}</p></div></div>${partnerBand(lang, t)}`;
     write(url(lang, 'projects'), page({ t, lang, title: t.projects.title, desc: t.projects.lead, alternates: alt((l) => url(l, 'projects')), body, currentKey: 'projects' }));
   }
 
   // GUIDES
   {
-    const cards = t.guides.items.map((g, i) => `<a class="guide-card" href="${url(lang, 'guides', g.slug)}"><span class="num">0${i + 1}</span><h2>${g.title}</h2><p>${g.body[0].slice(0, 140)}…</p><span class="link">${t.common.readGuide} · ${g.mins} ${t.common.minutes} ${icon.arrow}</span></a>`).join('');
+    const cards = t.guides.items.map((g, i) => `<a class="guide-card" href="${url(lang, 'guides', g.slug)}"><h2>${g.title}</h2><p>${g.body[0].slice(0, 140)}…</p><span class="fine">${g.mins} ${t.common.minutes}</span><span class="link">${t.common.readGuide}</span></a>`).join('');
     const body = `${pageHead(t.nav.guides, t.guides.title, t.guides.lead)}<div class="wrap guides">${cards}</div>${partnerBand(lang, t)}`;
     write(url(lang, 'guides'), page({ t, lang, title: t.guides.title, desc: t.guides.lead, alternates: alt((l) => url(l, 'guides')), body, currentKey: 'guides' }));
     t.guides.items.forEach((g, i) => {
-      const gb = `${pageHead(t.nav.guides, g.title, `${g.mins} ${t.common.minutes}`)}<article class="wrap prose">${g.body.map((p) => `<p>${p}</p>`).join('')}<p><a class="btn dark-btn" href="${url(lang, 'products')}">${t.common.viewProducts} ${icon.arrow}</a></p></article>${partnerBand(lang, t)}`;
+      const gb = `${pageHead(t.nav.guides, g.title, `${g.mins} ${t.common.minutes}`)}<article class="wrap prose">${g.body.map((p) => `<p>${p}</p>`).join('')}<p><a class="btn dark-btn" href="${url(lang, 'products')}">${t.common.viewProducts}</a></p></article>`;
       const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: g.title, inLanguage: lang, publisher: { '@type': 'Organization', name: 'Linear Edge' } };
       write(url(lang, 'guides', g.slug), page({ t, lang, title: g.title, desc: g.body[0].slice(0, 155), alternates: alt((l) => url(l, 'guides', T[l].guides.items[i].slug)), body: gb, jsonld: ld, currentKey: 'guides' }));
     });
@@ -239,8 +242,11 @@ ${partnerBand(lang, t)}`;
 
   // RESOURCES
   {
-    const items = t.resources.items.map(([h, p]) => `<li class="res">${icon.file}<div><h3>${h}</h3><p>${p}</p><span class="tag">${t.resources.status}</span></div><a class="link" href="${url(lang, 'contact')}?subject=${encodeURIComponent(h)}">${t.files.ask} ${icon.arrow}</a></li>`).join('');
-    const body = `${pageHead(t.nav.resources, t.resources.title, t.resources.lead)}<div class="wrap section-tight"><ul class="res-list">${items}</ul></div>${partnerBand(lang, t)}`;
+    const docs = [[t.files.catalogue, `/assets/docs/catalogue-${docLang(lang)}.pdf`], ...categories.map((c) => [`${c.name[lang]}`, `/assets/docs/brochure-${c.id}-${docLang(lang)}.pdf`])]
+      .filter(([, h]) => fs.existsSync(path.join(ROOT, 'static', h)))
+      .map(([h, href]) => `<li class="res">${icon.file}<div><h3>${h}</h3><p>${t.files.brochure}</p></div><a class="link" href="${href}" download>${t.files.download}</a></li>`).join('');
+    const items = t.resources.items.map(([h, p]) => `<li class="res">${icon.file}<div><h3>${h}</h3><p>${p}</p><span class="tag">${t.resources.status}</span></div><a class="link" href="${url(lang, 'contact')}?subject=${encodeURIComponent(h)}">${t.files.ask}</a></li>`).join('');
+    const body = `${pageHead(t.nav.resources, t.resources.title, t.resources.lead)}<div class="wrap section-tight"><ul class="res-list">${docs}${items}</ul></div>${partnerBand(lang, t)}`;
     write(url(lang, 'resources'), page({ t, lang, title: t.resources.title, desc: t.resources.lead, alternates: alt((l) => url(l, 'resources')), body, currentKey: 'resources' }));
   }
 
@@ -265,12 +271,12 @@ ${partnerBand(lang, t)}`;
     <label>${c.role}<select name="role">${c.roles.map((r) => `<option>${r}</option>`).join('')}</select></label>
     <label>${c.message}<textarea name="message" rows="6" required id="msg"></textarea></label>
     <label class="check"><input type="checkbox" name="consent" required> <span>${c.consent}</span></label>
-    <button class="btn dark-btn" type="submit">${c.send} ${icon.arrow}</button>
+    <button class="btn dark-btn" type="submit">${c.send}</button>
     <p class="form-ok" hidden>${c.sent}</p><p class="form-err" hidden>${t.portal.error}</p>
   </form>
   <div class="contact-side">
-    <div><h2 class="side-h">${t.common.address}</h2><p>${addr(lang)}</p><a class="link" href="${CONTACT.maps}" rel="noopener">${c.map} ${icon.arrow}</a></div>
-    <div><h2 class="side-h">${t.common.callUs} · ${t.common.viberWhatsapp}</h2><p><a href="tel:${CONTACT.phone.replace(/\s/g, '')}">${CONTACT.phone}</a></p>
+    <div><h2 class="side-h">${t.common.address}</h2><p>${addr(lang)}</p><a class="link" href="${CONTACT.maps}" rel="noopener">${c.map}</a></div>
+    <div><h2 class="side-h">${t.common.callUs}, ${t.common.viberWhatsapp}</h2><p><a href="tel:${CONTACT.phone.replace(/\s/g, '')}">${CONTACT.phone}</a></p>
       <p class="cta-row"><a class="btn sm" href="https://wa.me/${CONTACT.phoneRaw}" rel="noopener">WhatsApp</a><a class="btn sm ghost" href="viber://chat?number=%2B${CONTACT.phoneRaw}">Viber</a></p></div>
     <div><h2 class="side-h">${t.common.email}</h2><p><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></p><p class="fine">${c.hours}</p></div>
   </div>
@@ -304,7 +310,7 @@ ${partnerBand(lang, t)}`;
   </div>
   <div id="statusView" hidden class="card-flat status"></div>
   <div id="appView" hidden>
-    <div class="app-top"><div><p class="eyebrow" id="helloCompany"></p><h2 class="h-sm">${P.hello}</h2></div><button type="button" class="btn ghost sm" id="logoutBtn">${P.logout}</button></div>
+    <div class="app-top"><div><p class="fine" id="helloCompany"></p><h2 class="h-sm">${P.hello}</h2></div><button type="button" class="btn ghost sm" id="logoutBtn">${P.logout}</button></div>
     <div class="tabs" role="tablist"><button type="button" role="tab" class="tab on" data-tab="catalog" aria-selected="true">${P.tabs.catalog}</button><button type="button" role="tab" class="tab" data-tab="list" aria-selected="false">${P.tabs.list} <span class="badge" id="listCount">0</span></button><button type="button" role="tab" class="tab" data-tab="history" aria-selected="false">${P.tabs.history}</button></div>
     <div class="tabpane" data-pane="catalog"></div>
     <div class="tabpane" data-pane="list" hidden></div>

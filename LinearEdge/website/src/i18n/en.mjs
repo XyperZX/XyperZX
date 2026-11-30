@@ -17,7 +17,7 @@ export default {
     mounts: { surface: 'Surface mounted', recessed: 'Flush in the wall', plaster: 'Plastered into wall or plasterboard', tread: 'On the step edge' },
     verify: 'Dimensions are confirmed in the technical data sheet.',
   },
-  files: { title: 'Files', tds: 'Technical data sheet (PDF)', cad: 'Section drawing (DWG/DXF)', install: 'Installation guide', ask: 'Request file', note: 'If a file is not online yet, we email it to you the same day.' },
+  files: { download: 'Download PDF', brochure: 'Category brochure (PDF)', catalogue: 'Full catalogue (PDF)', title: 'Files', tds: 'Technical data sheet (PDF)', cad: 'Section drawing (DWG/DXF)', install: 'Installation guide', ask: 'Request file', note: 'If a file is not online yet, we email it to you the same day.' },
   preview: { title: 'See the finish and the light', finish: 'Finish', led: 'LED colour temperature', off: 'Off', note: 'On-screen colours are indicative. Order a sample for the final choice.' },
   home: {
     title: 'Architectural aluminium profiles with light',
@@ -25,7 +25,7 @@ export default {
     heroTitle: 'Light starts at the edge.',
     heroText: 'Aluminium profiles with LED lighting for skirting, ceilings and stairs. Designed for architects, made for the site.',
     ctaPrimary: 'View products', ctaSecondary: 'Become a partner',
-    catsTitle: 'Four families, one line',
+    catsTitle: 'Skirting, ceilings, stairs and LED profiles',
     catsText: 'The same aluminium, finishes and light, from floor to ceiling.',
     whyTitle: 'Why Linear Edge',
     why: [
