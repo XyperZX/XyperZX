@@ -18,7 +18,7 @@ export default {
     verify: 'Dimensions are confirmed in the technical data sheet.',
   },
   files: { download: 'Download PDF', brochure: 'Category brochure (PDF)', catalogue: 'Full catalogue (PDF)', title: 'Files', tds: 'Technical data sheet (PDF)', cad: 'Section drawing (DWG/DXF)', install: 'Installation guide', ask: 'Request file', note: 'If a file is not online yet, we email it to you the same day.' },
-  preview: { title: 'See the finish and the light', finish: 'Finish', led: 'LED colour temperature', off: 'Off', note: 'On-screen colours are indicative. Order a sample for the final choice.' },
+  preview: { reset: 'Reset view', drag: 'Drag to rotate', title: 'See the finish and the light', finish: 'Finish', led: 'LED colour temperature', off: 'Off', note: 'On-screen colours are indicative. Order a sample for the final choice.' },
   home: {
     title: 'Architectural aluminium profiles with light',
     eyebrow: 'Architectural profiles',

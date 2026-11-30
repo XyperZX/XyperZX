@@ -1,4 +1,5 @@
 // Linear Edge — shared site behaviour
+const SCRIPT_SRC = document.currentScript?.src || location.href;
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -106,4 +107,20 @@
     const step = (now) => { const p = Math.min(1, (now - t0) / dur); window.scrollTo(0, from * (1 - ease(p))); if (p < 1) requestAnimationFrame(step); else done(); };
     requestAnimationFrame(step);
   });
+
+  // 3D profile viewers: load the WebGL bundle only when one comes near the screen (and not on Save-Data)
+  const v3d = $$('[data-3d]');
+  if (v3d.length && !navigator.connection?.saveData) {
+    const src = new URL('viewer3d.js', SCRIPT_SRC).href;
+    let mod = null;
+    // never build the 3D scene while the visitor scrolls: wait for a pause, then idle time
+    let lastScroll = 0; addEventListener('scroll', () => { lastScroll = performance.now(); }, { passive: true });
+    const idle = (fn) => (window.requestIdleCallback ? requestIdleCallback(fn, { timeout: 2500 }) : setTimeout(fn, 200));
+    const whenCalm = (fn) => { const wait = 260 - (performance.now() - lastScroll); if (wait > 0) setTimeout(() => whenCalm(fn), wait); else idle(fn); };
+    const queue = []; let busy = false;
+    const pump = () => { if (busy || !queue.length) return; busy = true; const el = queue.shift();
+      whenCalm(async () => { try { mod = mod || await import(src); await mod.mount(el); } catch (err) { /* SVG section stays */ } busy = false; pump(); }); };
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (!e.isIntersecting) return; io.unobserve(e.target); queue.push(e.target); pump(); }), { rootMargin: '300px' });
+    v3d.forEach((el) => io.observe(el));
+  }
 })();

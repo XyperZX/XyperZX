@@ -18,7 +18,7 @@ export default {
     verify: 'Die Maße werden im technischen Datenblatt bestätigt.',
   },
   files: { download: 'PDF herunterladen', brochure: 'Kategorie-Broschüre (PDF, EN)', catalogue: 'Gesamtkatalog (PDF, EN)', title: 'Dateien', tds: 'Technisches Datenblatt (PDF, EN)', cad: 'Schnittzeichnung (DWG/DXF)', install: 'Montageanleitung', ask: 'Datei anfordern', note: 'Ist eine Datei noch nicht online, senden wir sie Ihnen noch am selben Tag per E-Mail.' },
-  preview: { title: 'Oberfläche und Licht ansehen', finish: 'Oberfläche', led: 'LED-Farbtemperatur', off: 'Aus', note: 'Die Farben am Bildschirm sind unverbindlich. Für die endgültige Auswahl bestellen Sie bitte ein Muster.' },
+  preview: { reset: 'Ansicht zurücksetzen', drag: 'Zum Drehen ziehen', title: 'Oberfläche und Licht ansehen', finish: 'Oberfläche', led: 'LED-Farbtemperatur', off: 'Aus', note: 'Die Farben am Bildschirm sind unverbindlich. Für die endgültige Auswahl bestellen Sie bitte ein Muster.' },
   home: {
     title: 'Architektonische Aluminiumprofile mit Licht',
     eyebrow: 'Architekturprofile',

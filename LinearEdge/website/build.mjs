@@ -4,7 +4,7 @@ import path from 'node:path';
 import { LANGS, SITE, slugs, url } from './src/routes.mjs';
 import { page, esc, CONTACT, addr } from './src/layout.mjs';
 import { categories, products, finishes, ledTemps } from './src/products.mjs';
-import { section, scenes, logoMark } from './src/svg.mjs';
+import { section, scenes, logoMark, models } from './src/svg.mjs';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const DIST = path.join(ROOT, 'dist');
@@ -53,6 +53,8 @@ const icon = {
   arrow: '<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>',
   file: '<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4z M9 1.5v3h3" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>',
 };
+// 3D viewer spec for a section type (same geometry as the SVG section)
+const model3d = (type, o = {}) => esc(JSON.stringify({ ...(models[type] || models.skirting), ...o }));
 const finishVars = (k) => `--finish:${finishes[k].css};--edge:${finishes[k].edge}`;
 
 // ---------- shared blocks ----------
@@ -132,7 +134,7 @@ for (const lang of LANGS) {
 
 <section class="section light arch-band">
   <div class="wrap arch-grid">
-    <div class="arch-art" style="${finishVars('anod')}"><div class="drawing">${section('trimless', 'Trimless section')}<span class="dim dim-w">22</span></div></div>
+    <div class="arch-art" style="${finishVars('anod')}"><div class="drawing" data-3d="${model3d('trimless', { finish: 'anod', ledColor: '#ffcd85', bg: '#14161a' })}" data-label="Trimless, 3D" data-reset="${t.preview.reset}">${section('trimless', 'Trimless section')}<span class="dim dim-w">22</span><p class="v3d-hint">${t.preview.drag}</p></div></div>
     <div><h2>${t.home.archTitle}</h2><p class="lead">${t.home.archText}</p>
     <a class="btn dark-btn" href="${url(lang, 'architects')}">${t.home.archCta}</a></div>
   </div>
@@ -144,7 +146,7 @@ ${partnerBand(lang, t)}`;
   // PRODUCTS LIST
   {
     const count = (f) => products.filter(f).length;
-    const chips = `<div class="filterbar" data-glass data-glass-bezel="16"><div class="filters" role="group" aria-label="${t.nav.products}"><button type="button" class="chip-btn on" data-f="all" aria-pressed="true">${t.products.filterAll} <span>${products.length}</span></button>${categories.map((c) => `<button type="button" class="chip-btn" data-f="cat:${c.id}" aria-pressed="false">${c.name[lang]} <span>${count((p) => p.cat === c.id)}</span></button>`).join('')}<button type="button" class="chip-btn" data-f="led:1" aria-pressed="false">${t.products.withLed} <span>${count((p) => p.led)}</span></button><button type="button" class="chip-btn" data-f="led:0" aria-pressed="false">${t.products.noLed} <span>${count((p) => !p.led)}</span></button></div><input class="search" type="search" id="catsearch" placeholder="${t.products.search}" aria-label="${t.products.search}"></div><p class="fine empty-note" id="catEmpty" hidden>${t.products.empty}</p>`;
+    const chips = `<div class="filterbar" data-glass data-glass-flat><div class="filters" role="group" aria-label="${t.nav.products}"><button type="button" class="chip-btn on" data-f="all" aria-pressed="true">${t.products.filterAll} <span>${products.length}</span></button>${categories.map((c) => `<button type="button" class="chip-btn" data-f="cat:${c.id}" aria-pressed="false">${c.name[lang]} <span>${count((p) => p.cat === c.id)}</span></button>`).join('')}<button type="button" class="chip-btn" data-f="led:1" aria-pressed="false">${t.products.withLed} <span>${count((p) => p.led)}</span></button><button type="button" class="chip-btn" data-f="led:0" aria-pressed="false">${t.products.noLed} <span>${count((p) => !p.led)}</span></button></div><input class="search" type="search" id="catsearch" placeholder="${t.products.search}" aria-label="${t.products.search}"></div><p class="fine empty-note" id="catEmpty" hidden>${t.products.empty}</p>`;
     const groups = categories.map((c) => `<section class="pgroup" data-group="${c.id}"><div class="pgroup-head"><h2><a href="${url(lang, 'products', c.slug[lang])}">${c.name[lang]}</a></h2><p>${c.lead[lang]}</p></div><div class="pgrid">${products.filter((p) => p.cat === c.id).map((p) => productCard(lang, t, p)).join('')}</div></section>`).join('');
     const body = `${pageHead(t.nav.products, t.products.title, t.products.lead)}<div class="wrap catalog">${chips}<p class="fine price-note">${icon.lock} ${t.products.priceNote}</p>${groups}</div>${partnerBand(lang, t)}`;
     write(url(lang, 'products'), page({ t, lang, title: t.products.title, desc: t.products.lead, alternates: alt((l) => url(l, 'products')), body, currentKey: 'products' }));
@@ -186,7 +188,7 @@ ${partnerBand(lang, t)}`;
   <div class="pleft">
   ${p.photos && p.photos.length ? `<div class="pmedia"><a class="pmain" href="/assets/img/photos/${p.photos[0]}" target="_blank" rel="noopener">${photo(p.photos[0].replace(/\.webp$/, ''), p.name[lang], '', true, '(max-width: 960px) 100vw, 600px').replace('<img class="photo"', '<img id="pmainImg" class="photo"')}</a>${p.photos.length > 1 ? `<div class="pthumbs">${p.photos.map((f, i) => `<button type="button" class="pthumb${i === 0 ? ' on' : ''}" data-src="/assets/img/photos/${f}" aria-label="${esc(p.name[lang])} ${i + 1}" aria-pressed="${i === 0}"><img class="${KINDS[f.replace(/\.webp$/, '')] || ''}" src="/assets/img/photos/${small(f)}" alt="" width="120" height="120" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}</div>` : ''}
   <div class="pv" style="${finishVars(p.finishes[0])};--led:${ledTemps[1].css}">
-    <div class="pv-stage" data-stage>${section(p.section, p.name[lang])}</div>
+    <div class="pv-stage" data-stage data-3d="${model3d(p.section, { finish: p.material === 'steel' ? 'steel' : p.finishes[0], ledColor: ledTemps[1].css })}" data-label="${esc(p.name[lang])}, 3D" data-reset="${t.preview.reset}">${section(p.section, p.name[lang])}<p class="v3d-hint">${t.preview.drag}</p></div>
     <div class="pv-controls"><p class="pv-title">${t.preview.title}</p>
       <div class="pv-group"><span class="pv-label">${t.preview.finish}</span><div class="swatches">${sw}</div></div>${temps}
       <p class="fine">${t.preview.note}</p></div>

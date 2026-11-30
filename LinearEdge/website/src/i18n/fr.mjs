@@ -18,7 +18,7 @@ export default {
     verify: 'Les dimensions sont confirmées dans la fiche technique.',
   },
   files: { download: 'Télécharger le PDF', brochure: 'Brochure de la catégorie (PDF, EN)', catalogue: 'Catalogue complet (PDF, EN)', title: 'Fichiers', tds: 'Fiche technique (PDF, EN)', cad: 'Plan de coupe (DWG/DXF)', install: 'Notice de pose', ask: 'Demander le fichier', note: 'Si un fichier n’est pas encore en ligne, nous vous l’envoyons par e-mail le jour même.' },
-  preview: { title: 'Visualisez la finition et la lumière', finish: 'Finition', led: 'Température de couleur LED', off: 'Éteint', note: 'Les couleurs à l’écran sont indicatives. Commandez un échantillon pour votre choix définitif.' },
+  preview: { reset: 'Réinitialiser la vue', drag: 'Faites glisser pour pivoter', title: 'Visualisez la finition et la lumière', finish: 'Finition', led: 'Température de couleur LED', off: 'Éteint', note: 'Les couleurs à l’écran sont indicatives. Commandez un échantillon pour votre choix définitif.' },
   home: {
     title: 'Profilés architecturaux en aluminium avec lumière',
     eyebrow: 'Profilés architecturaux',

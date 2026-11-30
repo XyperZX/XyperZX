@@ -42,7 +42,9 @@
     return c.toDataURL();
   }
 
+  let lite = false;
   function build(el) {
+    if (lite || el.dataset.glassFlat !== undefined) return false;
     const rect = el.getBoundingClientRect();
     const w = Math.round(rect.width), h = Math.round(rect.height);
     if (w < 8 || h < 8) return false;
@@ -80,4 +82,10 @@
   new MutationObserver(() => watch()).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden', 'class'] });
   document.addEventListener('pointerover', (e) => { const g = e.target.closest?.('.has-sub'); if (g) g.querySelectorAll('[data-glass]').forEach(build); }, { passive: true });
   if (reduced) document.documentElement.classList.add('lg-still');
+  // frame-rate guard: if scrolling stays under ~50 fps, keep the frosted glass and drop refraction
+  let last = 0, n = 0, slowN = 0, watching = false;
+  const tick = (now) => { if (last) { n++; if (now - last > 20) slowN++; } last = now;
+    if (n >= 90) { if (slowN / n > 0.25) { lite = true; els.forEach((el) => { el.style.backdropFilter = el.style.webkitBackdropFilter = ''; el.classList.remove('lg-live'); }); document.documentElement.classList.add('lg-lite'); return; } n = slowN = 0; }
+    if (watching) requestAnimationFrame(tick); else last = 0; };
+  let idle = 0; addEventListener('scroll', () => { if (lite) return; if (!watching) { watching = true; requestAnimationFrame(tick); } clearTimeout(idle); idle = setTimeout(() => { watching = false; }, 200); }, { passive: true });
 })();

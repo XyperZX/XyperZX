@@ -42,6 +42,7 @@ ${hreflang}
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
 <link rel="preload" href="/assets/fonts/RobotoFlex-${lang === 'el' ? 'greek' : 'latin'}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
+<script>document.documentElement.classList.add('js-motion')</script>
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
 <script src="/assets/js/config.js" defer></script>
 </head>
@@ -55,6 +56,7 @@ ${footer({ t, lang, alternates })}
 ${cookieBanner(t, lang)}
 <script src="/assets/js/site.js" defer></script>
 <script src="/assets/js/glass.js" defer></script>
+<script src="/assets/js/motion.js" defer></script>
 ${scripts.map((s) => (s.startsWith('<') ? s : `<script src="${s}" defer></script>`)).join('\n')}
 </body>
 </html>`;

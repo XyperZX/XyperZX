@@ -162,3 +162,18 @@ export const scenes = {
     ${lines}</svg>`;
   },
 };
+
+// ---------- 3D MODELS (same geometry as the sections above, for the WebGL viewer) ----------
+// Units = the 200x200 section viewBox (y down). ctx = plaster/stone volumes, profile = aluminium outline(s),
+// led = strip position, diffuser = opal cover, beam = main light direction (x right, y down), insert = rubber.
+export const models = {
+  skirting: { cam: [1, -0.45],  ctx: [[0, 0, 58, 200], [0, 172, 200, 28]], profile: ['M58 60 H72 Q75 60 75 63 V158 H79 V164 H72 V172 H58 Z'], led: [77, 166.5], diffuser: [72, 164, 7, 2.6], beam: [0.25, 1] },
+  'skirting-recessed': { cam: [1, -0.45],  ctx: [[0, 0, 50, 200], [50, 0, 14, 70], [0, 172, 200, 28]], profile: ['M46 70 H66 V74 H56 V158 H66 V164 H56 V172 H52 V74 H46 Z'], led: [62, 166.5], diffuser: [56, 164, 10, 2.6], beam: [0.25, 1] },
+  trimless: { cam: [0.45, 1],  ctx: [[0, 26, 86, 18], [114, 26, 86, 18]], profile: ['M70 44 H90 V8 H110 V44 H130 V48 H106 V12 H94 V48 H70 Z'], led: [100, 41], diffuser: [94, 42, 12, 4], beam: [0, 1] },
+  corner: { cam: [1, 0.75],  ctx: [[0, 0, 40, 200], [40, 0, 160, 34]], profile: ['M40 96 H92 V58 H86 V90 H40 Z', 'M40 96 Q70 96 80 70 L86 70 Q76 102 40 102 Z'], led: [89, 60], diffuser: [86, 57, 6, 2.4], beam: [0.35, -1] },
+  shadow: { cam: [1, 0.8],  ctx: [[0, 0, 58, 200], [58, 0, 142, 40], [58, 56, 10, 144]], profile: ['M54 40 H84 V44 H62 V56 H68 V60 H58 V44 H54 Z'], led: [64, 50], diffuser: [62, 47, 4, 6], beam: [0.3, 1] },
+  stair: { cam: [0.9, -0.75],  ctx: [[0, 80, 146, 24], [118, 104, 24, 96]], profile: ['M96 72 H156 V110 H150 V80 H96 Z'], led: [150.5, 108], diffuser: [144, 106, 13, 4], beam: [0.2, 1], grooves: [[104, 72, 5, 3], [116, 72, 5, 3], [128, 72, 5, 3], [140, 72, 5, 3]] },
+  'stair-antislip': { cam: [0.9, -0.75],  ctx: [[0, 80, 146, 24], [118, 104, 24, 96]], profile: ['M100 72 H154 V108 H146 V80 H100 Z'], insert: [112, 66, 30, 7] },
+  channel: { cam: [0.45, 1],  ctx: [[0, 0, 200, 40]], profile: ['M78 40 H122 V72 H116 V46 H84 V72 H78 Z'], led: [100, 49], diffuser: [83, 66, 34, 7], beam: [0, 1] },
+  'skirting-plain': { cam: [1, -0.45],  ctx: [[0, 0, 58, 200], [0, 172, 200, 28]], profile: ['M58 84 H70 Q73 84 73 87 V172 H58 Z'] },
+};
