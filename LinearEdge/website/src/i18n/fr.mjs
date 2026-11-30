@@ -36,7 +36,7 @@ export default {
     ],
     productionEyebrow: 'La ligne de production',
     productionTitle: 'De la billette d’aluminium à la palette',
-    productionText: 'Nous sommes le partenaire officiel de Yiğit Alüminyum, qui réalise chaque étape sur une seule ligne de production en Turquie.',
+    productionText: 'Nous sommes le distributeur officiel de Yiğit Alüminyum en Grèce, qui réalise chaque étape sur une seule ligne de production en Turquie.',
     production: ['Atelier de filières', 'Presse d’extrusion', 'Usinage', 'Poinçonnage (presse excentrique)', 'Anodisation', 'Thermolaquage', 'Film de protection', 'Filmage individuel', 'Emballage & expédition'],
     archEyebrow: 'Pour les architectes',
     archTitle: 'Le détail, prêt pour votre plan',
@@ -105,7 +105,7 @@ export default {
     title: 'L’entreprise', lead: 'Une jeune entreprise grecque portée par une idée : l’arête de chaque espace mérite d’être dessinée.',
     body: [
       'Linear Edge a été fondée par trois associés qui ont constaté qu’il manquait en Grèce un fournisseur couvrant toute la famille des profilés architecturaux, avec une documentation pour les architectes et la réactivité qu’exige le chantier.',
-      'Nous sommes le partenaire officiel de Yiğit Alüminyum en Grèce. Yiğit produit des profilés en aluminium depuis 2008, sur une ligne qui couvre l’extrusion, l’usinage, l’anodisation et le laquage.',
+      'Nous sommes le distributeur officiel de Yiğit Alüminyum en Grèce. Yiğit produit des profilés en aluminium depuis 2008, sur une ligne qui couvre l’extrusion, l’usinage, l’anodisation et le laquage.',
       'Depuis notre bureau de Palaio Faliro, à Athènes, nous accompagnons architectes, promoteurs et entreprises du bâtiment dans toute la Grèce et à Chypre.',
     ],
     valuesTitle: 'Ce qui compte pour nous',
