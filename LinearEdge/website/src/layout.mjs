@@ -101,7 +101,7 @@ function footer({ t, lang }) {
     <div><h3>${t.nav.contact}</h3><p>${addr(lang)}</p><a href="tel:${CONTACT.phone.replace(/\s/g, '')}">${CONTACT.phone}</a><a href="mailto:${CONTACT.email}">${CONTACT.email}</a>${soc ? `<div class="soc">${soc}</div>` : ''}</div>
   </div>
   <div class="wrap foot-legal">
-    <p>© ${new Date().getFullYear()} Linear Edge. ${t.footer.rights} ${t.footer.legal}</p>
+    <p>© ${new Date().getFullYear()} Linear Edge. ${t.footer.rights} ${t.footer.legal}<br>${t.footer.photos}</p>
     <nav><a href="${url(lang, 'terms')}">${t.footer.terms}</a><a href="${url(lang, 'privacy')}">${t.footer.privacy}</a><a href="${url(lang, 'cookies')}">${t.footer.cookies}</a></nav>
   </div>
   <a class="float-chat" href="https://wa.me/${CONTACT.phoneRaw}" rel="noopener" aria-label="WhatsApp">

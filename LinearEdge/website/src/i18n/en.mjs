@@ -118,7 +118,7 @@ export default {
     sent: 'Thank you. We received your message and will reply shortly.',
     hours: 'Monday–Friday, 09:00–17:00', map: 'Open in maps',
   },
-  footer: {
+  footer: { photos: 'Product and production photos: © Yiğit Alüminyum, used with permission.',
     tagline: 'Architectural aluminium profiles with light.',
     legal: 'The company is being incorporated. Registration and VAT details will be published shortly.',
     terms: 'Terms of use', privacy: 'Privacy', cookies: 'Cookies', rights: 'All rights reserved.',
