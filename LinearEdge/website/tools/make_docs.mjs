@@ -130,7 +130,7 @@ footer strong{color:var(--ink)}
 <div><div class="blk"><h2>${t.specs}</h2><table>${specRows(p, t)}</table></div><div class="blk"><h2>${t.fin}</h2><ul class="f">${finList(p, lang)}</ul></div></div>
 <div><div class="blk"><h2>${t.install}</h2><ol>${howto}</ol></div><div class="blk"><h2>${t.supply}</h2><ul class="n">${t.notes.filter((n, i) => p.led || (i !== 1 && i !== 2 && i !== 4)).map((n) => `<li>${esc(n)}</li>`).join('')}</ul></div></div>
 </div>
-<footer><div><strong>Linear Edge</strong> · ${esc(lang === 'el' ? CONTACT.address.el : CONTACT.address.other)}<br>${CONTACT.email} · ${CONTACT.phone} · linearedge.gr<br>${esc(t.disclaimer)}</div><div class="qr">${code}</div></footer>
+<footer><div><strong>Linear Edge</strong> · ${esc(lang === 'el' ? CONTACT.address.el : CONTACT.address.other)}<br>${CONTACT.email}, ${CONTACT.phones.join(', ')}, linearedge.gr<br>${esc(t.disclaimer)}</div><div class="qr">${code}</div></footer>
 </body></html>`;
 }
 
@@ -178,7 +178,7 @@ article{break-inside:avoid;border-top:1px solid var(--line);padding-top:3mm}
 </style></head><body>
 <section class="cover"><div class="brand">${mark}<div><b>LINEAR EDGE</b><small>ARCHITECTURAL PROFILES</small></div></div>
 <div><h1>${esc(title)}</h1><p>${esc(lead)}</p><div class="ledline"></div></div>
-<footer>${list.length} ${t.products} · ${t.web} linearedge.gr · ${CONTACT.email} · ${CONTACT.phone} · ${rev}</footer></section>
+<footer>${list.length} ${t.products}. ${t.web} linearedge.gr, ${CONTACT.email}, ${CONTACT.phones.join(', ')}, ${rev}</footer></section>
 <div class="grid">${cards}</div></body></html>`;
 }
 

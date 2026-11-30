@@ -119,6 +119,7 @@ export default {
     hours: 'Monday–Friday, 09:00–17:00', map: 'Open in maps',
   },
   footer: {
+    toTop: 'Back to top',
     tagline: 'Architectural aluminium profiles with light.',
     legal: 'The company is being incorporated. Registration and VAT details will be published shortly.',
     terms: 'Terms of use', privacy: 'Privacy', cookies: 'Cookies', rights: 'All rights reserved.',

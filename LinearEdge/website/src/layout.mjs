@@ -5,6 +5,7 @@ import { categories } from './products.mjs';
 export const CONTACT = {
   email: 'info@linearedge.gr',
   phone: '+30 698 770 3367', phoneRaw: '306987703367',
+  phones: ['+30 698 770 3367', '+30 694 940 4000', '+30 697 443 4963'],
   address: { el: 'Ελευθερίου Βενιζέλου 235, 1ος όροφος, 175 63 Παλαιό Φάληρο', other: 'Eleftheriou Venizelou 235, 1st floor, 175 63 Palaio Faliro, Athens' },
   maps: 'https://www.google.com/maps/search/?api=1&query=Eleftheriou+Venizelou+235+Palaio+Faliro+17563',
   social: { instagram: '', linkedin: '', facebook: '', tiktok: '', youtube: '' }, // fill when accounts exist
@@ -53,6 +54,7 @@ ${body}
 ${footer({ t, lang, alternates })}
 ${cookieBanner(t, lang)}
 <script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/glass.js" defer></script>
 ${scripts.map((s) => (s.startsWith('<') ? s : `<script src="${s}" defer></script>`)).join('\n')}
 </body>
 </html>`;
@@ -63,10 +65,10 @@ function header({ t, lang, alternates, currentKey }) {
   const catLinks = categories.map((c) => `<a href="${url(lang, 'products', c.slug[lang])}">${c.name[lang]}</a>`).join('');
   const langs = LANGS.map((l) => `<a href="${alternates[l]}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()}</a>`).join('');
   return `<header class="site-header">
-  <div class="bar">
+  <div class="bar" data-glass data-glass-bezel="20" data-glass-scale="34">
     <a class="brand" href="${url(lang, 'home')}" aria-label="Linear Edge">${logo({ tagline: false })}</a>
     <nav class="primary" aria-label="Main">
-      <div class="has-sub"><a href="${url(lang, 'products')}"${cur('products')}>${t.nav.products}</a><div class="sub">${catLinks}<a class="sub-all" href="${url(lang, 'products')}">${t.common.allProducts}</a></div></div>
+      <div class="has-sub"><a href="${url(lang, 'products')}"${cur('products')}>${t.nav.products}</a><div class="sub" data-glass data-glass-blur="14px" data-glass-bezel="16">${catLinks}<a class="sub-all" href="${url(lang, 'products')}">${t.common.allProducts}</a></div></div>
       <a href="${url(lang, 'architects')}"${cur('architects')}>${t.nav.architects}</a>
       <a href="${url(lang, 'projects')}"${cur('projects')}>${t.nav.projects}</a>
       <a href="${url(lang, 'guides')}"${cur('guides')}>${t.nav.guides}</a>
@@ -79,7 +81,7 @@ function header({ t, lang, alternates, currentKey }) {
       <button class="burger" type="button" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span class="sr">${t.nav.menu}</span></button>
     </div>
   </div>
-  <div class="mnav" id="mnav" hidden>
+  <div class="mnav" id="mnav" data-glass data-glass-blur="14px" data-glass-bezel="22" hidden>
     <a href="${url(lang, 'products')}">${t.nav.products}</a>${categories.map((c) => `<a class="mnav-sub" href="${url(lang, 'products', c.slug[lang])}">${c.name[lang]}</a>`).join('')}
     <a href="${url(lang, 'architects')}">${t.nav.architects}</a><a href="${url(lang, 'projects')}">${t.nav.projects}</a>
     <a href="${url(lang, 'guides')}">${t.nav.guides}</a><a href="${url(lang, 'resources')}">${t.nav.resources}</a>
@@ -97,20 +99,21 @@ function footer({ t, lang }) {
     <div class="foot-brand">${logo()}<p>${t.footer.tagline}</p></div>
     <div><h3>${t.nav.products}</h3>${categories.map((c) => `<a href="${url(lang, 'products', c.slug[lang])}">${c.name[lang]}</a>`).join('')}</div>
     <div><h3>Linear Edge</h3><a href="${url(lang, 'architects')}">${t.nav.architects}</a><a href="${url(lang, 'projects')}">${t.nav.projects}</a><a href="${url(lang, 'guides')}">${t.nav.guides}</a><a href="${url(lang, 'resources')}">${t.nav.resources}</a><a href="${url(lang, 'about')}">${t.nav.about}</a><a href="${url(lang, 'portal')}">${t.nav.portal}</a></div>
-    <div><h3>${t.nav.contact}</h3><p>${addr(lang)}</p><a href="tel:${CONTACT.phone.replace(/\s/g, '')}">${CONTACT.phone}</a><a href="mailto:${CONTACT.email}">${CONTACT.email}</a>${soc ? `<div class="soc">${soc}</div>` : ''}</div>
+    <div><h3>${t.nav.contact}</h3><p>${addr(lang)}</p>${CONTACT.phones.map((ph) => `<a href="tel:${ph.replace(/\s/g, '')}">${ph}</a>`).join('')}<a href="mailto:${CONTACT.email}">${CONTACT.email}</a>${soc ? `<div class="soc">${soc}</div>` : ''}</div>
   </div>
   <div class="wrap foot-legal">
     <p>© ${new Date().getFullYear()} Linear Edge. ${t.footer.rights} ${t.footer.legal}</p>
+    <button type="button" class="to-top" data-glass data-glass-bezel="14" aria-label="${t.footer.toTop}"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 13V3.5M3.8 7.5 8 3.3l4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${t.footer.toTop}</span></button>
     <nav aria-label="${t.footer.terms}, ${t.footer.privacy}"><a href="${url(lang, 'terms')}">${t.footer.terms}</a><a href="${url(lang, 'privacy')}">${t.footer.privacy}</a><a href="${url(lang, 'cookies')}">${t.footer.cookies}</a></nav>
   </div>
-  <a class="float-chat" href="https://wa.me/${CONTACT.phoneRaw}" rel="noopener" aria-label="WhatsApp">
+  <a class="float-chat" data-glass data-glass-bezel="16" href="https://wa.me/${CONTACT.phoneRaw}" rel="noopener" aria-label="WhatsApp">
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3Z"/></svg>
   </a>
 </footer>`;
 }
 
 function cookieBanner(t, lang) {
-  return `<div class="cookie" id="cookie" hidden><p>${t.cookies.text} <a href="${url(lang, 'cookies')}">${t.cookies.more}</a></p><div><button type="button" class="btn ghost sm" data-consent="no">${t.cookies.reject}</button><button type="button" class="btn sm" data-consent="yes">${t.cookies.accept}</button></div></div>`;
+  return `<div class="cookie" id="cookie" data-glass data-glass-blur="14px" data-glass-bezel="18" hidden><p>${t.cookies.text} <a href="${url(lang, 'cookies')}">${t.cookies.more}</a></p><div><button type="button" class="btn ghost sm" data-consent="no">${t.cookies.reject}</button><button type="button" class="btn sm" data-consent="yes">${t.cookies.accept}</button></div></div>`;
 }
 
 export { logoMark };

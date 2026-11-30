@@ -76,7 +76,7 @@ const pageHead = (eyebrow, title, lead, dark = false) => `<section class="page-h
 
 const orgLd = (lang) => ({
   '@context': 'https://schema.org', '@type': 'Organization', name: 'Linear Edge', url: SITE, logo: `${SITE}/assets/img/icon-512.png`,
-  email: CONTACT.email, telephone: CONTACT.phone,
+  email: CONTACT.email, telephone: CONTACT.phone, contactPoint: CONTACT.phones.map((ph) => ({ '@type': 'ContactPoint', telephone: ph.replace(/\s/g, ''), contactType: 'sales', areaServed: 'GR' })),
   address: { '@type': 'PostalAddress', streetAddress: 'Eleftheriou Venizelou 235', postalCode: '17563', addressLocality: 'Palaio Faliro', addressCountry: 'GR' },
 });
 
@@ -100,7 +100,7 @@ for (const lang of LANGS) {
     <div class="hero-copy">
       <h1 class="reveal">${t.home.heroTitle}</h1>
       <p class="lead reveal">${t.home.heroText}</p>
-      <div class="cta-row reveal"><a class="btn" href="${url(lang, 'products')}">${t.home.ctaPrimary}</a><a class="btn ghost on-dark" href="${url(lang, 'portal')}#register">${t.home.ctaSecondary}</a></div>
+      <div class="cta-row reveal"><a class="btn" href="${url(lang, 'products')}">${t.home.ctaPrimary}</a><a class="btn ghost on-dark" data-glass data-glass-bezel="14" href="${url(lang, 'portal')}#register">${t.home.ctaSecondary}</a></div>
     </div>
     <div class="hero-art" style="${finishVars('anod')}">${photo('hero', t.home.heroTitle, section('stair', 'LED stair nosing section'), true, '(max-width: 900px) 380px, 40vw')}</div>
   </div>
@@ -144,7 +144,7 @@ ${partnerBand(lang, t)}`;
   // PRODUCTS LIST
   {
     const count = (f) => products.filter(f).length;
-    const chips = `<div class="filterbar"><div class="filters" role="group" aria-label="${t.nav.products}"><button type="button" class="chip-btn on" data-f="all" aria-pressed="true">${t.products.filterAll} <span>${products.length}</span></button>${categories.map((c) => `<button type="button" class="chip-btn" data-f="cat:${c.id}" aria-pressed="false">${c.name[lang]} <span>${count((p) => p.cat === c.id)}</span></button>`).join('')}<button type="button" class="chip-btn" data-f="led:1" aria-pressed="false">${t.products.withLed} <span>${count((p) => p.led)}</span></button><button type="button" class="chip-btn" data-f="led:0" aria-pressed="false">${t.products.noLed} <span>${count((p) => !p.led)}</span></button></div><input class="search" type="search" id="catsearch" placeholder="${t.products.search}" aria-label="${t.products.search}"></div><p class="fine empty-note" id="catEmpty" hidden>${t.products.empty}</p>`;
+    const chips = `<div class="filterbar" data-glass data-glass-bezel="16"><div class="filters" role="group" aria-label="${t.nav.products}"><button type="button" class="chip-btn on" data-f="all" aria-pressed="true">${t.products.filterAll} <span>${products.length}</span></button>${categories.map((c) => `<button type="button" class="chip-btn" data-f="cat:${c.id}" aria-pressed="false">${c.name[lang]} <span>${count((p) => p.cat === c.id)}</span></button>`).join('')}<button type="button" class="chip-btn" data-f="led:1" aria-pressed="false">${t.products.withLed} <span>${count((p) => p.led)}</span></button><button type="button" class="chip-btn" data-f="led:0" aria-pressed="false">${t.products.noLed} <span>${count((p) => !p.led)}</span></button></div><input class="search" type="search" id="catsearch" placeholder="${t.products.search}" aria-label="${t.products.search}"></div><p class="fine empty-note" id="catEmpty" hidden>${t.products.empty}</p>`;
     const groups = categories.map((c) => `<section class="pgroup" data-group="${c.id}"><div class="pgroup-head"><h2><a href="${url(lang, 'products', c.slug[lang])}">${c.name[lang]}</a></h2><p>${c.lead[lang]}</p></div><div class="pgrid">${products.filter((p) => p.cat === c.id).map((p) => productCard(lang, t, p)).join('')}</div></section>`).join('');
     const body = `${pageHead(t.nav.products, t.products.title, t.products.lead)}<div class="wrap catalog">${chips}<p class="fine price-note">${icon.lock} ${t.products.priceNote}</p>${groups}</div>${partnerBand(lang, t)}`;
     write(url(lang, 'products'), page({ t, lang, title: t.products.title, desc: t.products.lead, alternates: alt((l) => url(l, 'products')), body, currentKey: 'products' }));
@@ -276,7 +276,7 @@ ${related.length ? `<section class="wrap related"><h2 class="h-sm">${t.products.
   </form>
   <div class="contact-side">
     <div><h2 class="side-h">${t.common.address}</h2><p>${addr(lang)}</p><a class="link" href="${CONTACT.maps}" rel="noopener">${c.map}</a></div>
-    <div><h2 class="side-h">${t.common.callUs}, ${t.common.viberWhatsapp}</h2><p><a href="tel:${CONTACT.phone.replace(/\s/g, '')}">${CONTACT.phone}</a></p>
+    <div><h2 class="side-h">${t.common.callUs}</h2><p>${CONTACT.phones.map((ph) => `<a href="tel:${ph.replace(/\s/g, '')}">${ph}</a>`).join('<br>')}</p>
       <p class="cta-row"><a class="btn sm" href="https://wa.me/${CONTACT.phoneRaw}" rel="noopener">WhatsApp</a><a class="btn sm ghost" href="viber://chat?number=%2B${CONTACT.phoneRaw}">Viber</a></p></div>
     <div><h2 class="side-h">${t.common.email}</h2><p><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></p><p class="fine">${c.hours}</p></div>
   </div>

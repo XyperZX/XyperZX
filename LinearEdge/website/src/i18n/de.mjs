@@ -119,6 +119,7 @@ export default {
     hours: 'Montag–Freitag, 09:00–17:00 Uhr', map: 'In Karten öffnen',
   },
   footer: {
+    toTop: 'Nach oben',
     tagline: 'Architektonische Aluminiumprofile mit Licht.',
     legal: 'Das Unternehmen befindet sich in Gründung. Handelsregister- und USt-Angaben werden in Kürze veröffentlicht.',
     terms: 'Nutzungsbedingungen', privacy: 'Datenschutz', cookies: 'Cookies', rights: 'Alle Rechte vorbehalten.',

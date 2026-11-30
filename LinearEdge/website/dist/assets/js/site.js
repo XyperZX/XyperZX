@@ -93,4 +93,17 @@
 
   // Remember language choice
   store.set('le-lang', document.body.dataset.lang);
+
+  // Back to top: eased scroll with Apple-like deceleration; instant when the visitor prefers less motion
+  const top = $('.to-top');
+  if (top) top.addEventListener('click', () => {
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const from = window.scrollY, dur = Math.min(1400, 500 + from / 6), t0 = performance.now();
+    const ease = (x) => 1 - Math.pow(1 - x, 4);
+    top.classList.remove('go'); void top.offsetWidth; top.classList.add('go');
+    const done = () => { const b = $('.site-header .brand'); if (b) b.focus({ preventScroll: true }); };
+    if (still || from < 2) { window.scrollTo(0, 0); done(); return; }
+    const step = (now) => { const p = Math.min(1, (now - t0) / dur); window.scrollTo(0, from * (1 - ease(p))); if (p < 1) requestAnimationFrame(step); else done(); };
+    requestAnimationFrame(step);
+  });
 })();
