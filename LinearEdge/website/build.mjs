@@ -34,6 +34,7 @@ const photo = (key, alt, fallback, eager = false) => {
   }
   return fallback;
 };
+const gallFiles = (code) => (fs.existsSync(PHOTO_DIR) ? fs.readdirSync(PHOTO_DIR) : []).filter((f) => f.startsWith(`product-${code.toLowerCase()}-`)).sort((a, b) => parseInt(a.split('-').pop()) - parseInt(b.split('-').pop()));
 const icon = {
   arrow: '<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>',
   file: '<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4z M9 1.5v3h3" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>',
@@ -44,7 +45,7 @@ const finishVars = (k) => `--finish:${finishes[k].css};--edge:${finishes[k].edge
 function productCard(lang, t, p) {
   const f = p.finishes[0];
   return `<a class="pcard" href="${pUrl(lang, p)}" data-led="${p.led ? 1 : 0}" data-cat="${p.cat}">
-    <div class="pcard-img light-stage" style="${finishVars(f)}">${photo('product-' + p.code.toLowerCase(), p.name[lang], section(p.section, p.name[lang]))}</div>
+    <div class="pcard-img light-stage" style="${finishVars(f)}">${photo('product-' + p.code.toLowerCase() + '-1', p.name[lang], section(p.section, p.name[lang]))}</div>
     <div class="pcard-body"><span class="code">${p.code}</span><h3>${p.name[lang]}</h3>
     <p>${p.led ? `<span class="chip led">LED</span>` : ''}${p.specs.h ? `<span class="chip">${t.specs.height} ${p.specs.h} mm</span>` : ''}${p.specs.w ? `<span class="chip">${t.specs.width} ${p.specs.w} mm</span>` : ''}<span class="chip">3 m</span></p></div>
   </a>`;
@@ -77,7 +78,7 @@ for (const lang of LANGS) {
     }).join('');
     const catPanels = categories.map((c, i) => `<figure class="cat-panel${i === 0 ? ' on' : ''}" data-panel="${i}" style="${finishVars('anod')}"><div class="dark-stage">${photo('cat-' + c.id, c.name[lang], section(c.section, c.name[lang]))}</div><figcaption>${c.lead[lang]}</figcaption></figure>`).join('');
     const why = t.home.why.map(([h, p], i) => `<div class="why"><span class="why-n">0${i + 1}</span><h3>${h}</h3><p>${p}</p></div>`).join('');
-    const prod = t.home.production.map((s, i) => `<li><span>${String(i + 1).padStart(2, '0')}</span>${s}</li>`).join('');
+    const prod = t.home.production.map((s, i) => `<li>${photo('step-' + String(i + 1).padStart(2, '0'), s, '')}<span>${String(i + 1).padStart(2, '0')}</span>${s}</li>`).join('');
     const apps = t.projects.items.map(([h, p, sc]) => `<figure class="app">${photo('app-' + sc, h, scenes[sc]())}<figcaption><h3>${h}</h3><p>${p}</p></figcaption></figure>`).join('');
     const body = `
 <section class="hero dark">
@@ -163,6 +164,7 @@ ${partnerBand(lang, t)}`;
     const fileRow = (label) => `<li>${icon.file}<span>${label}</span><a class="link" href="${contactQ(label)}">${t.files.ask}</a></li>`;
     const sw = p.finishes.map((f, i) => `<button type="button" class="swatch${i === 0 ? ' on' : ''}" data-finish="${f}" data-css="${finishes[f].css}" data-edge="${finishes[f].edge}" style="--sw:${finishes[f].css}" aria-pressed="${i === 0}"><span></span>${finishes[f].name[lang]}</button>`).join('');
     const temps = p.led ? `<div class="pv-group"><span class="pv-label">${t.preview.led}</span><div class="temps">${ledTemps.map((x, i) => `<button type="button" class="temp${i === 1 ? ' on' : ''}" data-led="${x.css}" aria-pressed="${i === 1}">${x.k} K</button>`).join('')}<button type="button" class="temp" data-led="off" aria-pressed="false">${t.preview.off}</button></div></div>` : '';
+    const gallery = gallFiles(p.code).map((f, i) => `<a class="g-item" href="/assets/img/photos/${f}" target="_blank" rel="noopener"><img src="/assets/img/photos/${f}" alt="${esc(p.name[lang])} ${i + 1}" loading="lazy" decoding="async"></a>`).join('');
     const related = products.filter((x) => x.cat === p.cat && x.code !== p.code).slice(0, 3);
     const body = `
 <div class="wrap crumbs"><a href="${url(lang, 'products')}">${t.nav.products}</a> / <a href="${url(lang, 'products', c.slug[lang])}">${c.name[lang]}</a> / <span>${p.code}</span></div>
@@ -181,6 +183,7 @@ ${partnerBand(lang, t)}`;
     <h2 class="h-xs">${t.files.title}</h2><ul class="files">${fileRow(t.files.tds)}${fileRow(t.files.cad)}${fileRow(t.files.install)}</ul><p class="fine">${t.files.note}</p>
   </div>
 </section>
+${gallery ? `<section class="wrap gallery"><h2 class="h-sm">${t.products.gallery}</h2><div class="g-grid">${gallery}</div></section>` : ''}
 ${related.length ? `<section class="wrap related"><h2 class="h-sm">${t.products.related}</h2><div class="pgrid">${related.map((r) => productCard(lang, t, r)).join('')}</div></section>` : ''}
 ${partnerBand(lang, t)}`;
     const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `${p.name[lang]} (${p.code})`, sku: p.code, brand: { '@type': 'Brand', name: 'Linear Edge' }, description: p.desc[lang], category: c.name[lang], material: 'Aluminium', url: SITE + pUrl(lang, p) };

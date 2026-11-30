@@ -37,7 +37,7 @@ export default {
     productionEyebrow: 'The production line',
     productionTitle: 'From aluminium billet to pallet',
     productionText: 'We are the official partner of Yiğit Alüminyum, which runs every stage on one production line in Türkiye.',
-    production: ['Cutting', 'Extrusion press', 'Machining', 'Punching', 'Anodising', 'Powder coating', 'Protective film', 'Single-bar packing', 'Shipping'],
+    production: ['Die shop', 'Extrusion press', 'Machining', 'Eccentric press punching', 'Anodising', 'Powder coating', 'Protective taping', 'Single-bar shrink wrap', 'Packing & shipping'],
     archEyebrow: 'For architects',
     archTitle: 'The detail, ready for your drawing',
     archText: 'Download sections and data sheets, and request samples and a sample case for your studio.',
@@ -45,8 +45,7 @@ export default {
     partnerTitle: 'Are you a contractor or builder?',
     partnerText: 'Become a partner to see trade prices, request quotes and order online.',
   },
-  products: {
-    title: 'Products', lead: 'Architectural aluminium profiles with and without LED, in 3-metre bars.',
+  products: { gallery: 'Photos', title: 'Products', lead: 'Architectural aluminium profiles with and without LED, in 3-metre bars.',
     withLed: 'With LED', noLed: 'Without LED', filterAll: 'All',
     priceNote: 'Prices are shown after logging in to the partner portal.',
     related: 'In the same category', addToList: 'Add to quote list',

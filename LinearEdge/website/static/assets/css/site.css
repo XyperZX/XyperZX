@@ -355,3 +355,13 @@ svg.xsec{display:block;width:100%;height:auto}
 img.photo{display:block;width:100%;height:100%;object-fit:cover}
 .app img.photo,.proj-img img.photo{aspect-ratio:16/10;height:auto}
 .factory{margin-top:40px;border-radius:16px;overflow:hidden;aspect-ratio:21/9;border:1px solid var(--line-d)}
+.prod-line li img.photo{width:100%;height:auto;aspect-ratio:16/10;border-radius:10px;margin:14px 0 10px;border:1px solid var(--line-d);filter:saturate(.9)}
+.prod-line{grid-template-columns:repeat(9,minmax(170px,1fr));gap:0 14px}
+.prod-line li{padding-right:0}
+.gallery{padding-bottom:40px}
+.g-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.g-item{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1;background:var(--white)}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.g-item:hover img{transform:scale(1.04)}
+.cats-panels .cat-panel .dark-stage img.photo{height:100%}
+.hero-art img.photo{height:100%}

@@ -37,7 +37,7 @@ export default {
     productionEyebrow: 'Die Fertigungslinie',
     productionTitle: 'Vom Aluminiumbolzen bis zur Palette',
     productionText: 'Wir sind offizieller Partner von Yiğit Alüminyum, das jeden Fertigungsschritt auf einer einzigen Produktionslinie in der Türkei durchführt.',
-    production: ['Zuschnitt', 'Strangpresse', 'Mechanische Bearbeitung', 'Stanzen', 'Eloxieren', 'Pulverbeschichtung', 'Schutzfolie', 'Einzelstabverpackung', 'Versand'],
+    production: ['Werkzeugbau', 'Strangpresse', 'Mechanische Bearbeitung', 'Stanzen (Exzenterpresse)', 'Eloxieren', 'Pulverbeschichtung', 'Schutzfolie', 'Einzelschrumpfverpackung', 'Verpackung & Versand'],
     archEyebrow: 'Für Architekten',
     archTitle: 'Das Detail, bereit für Ihre Zeichnung',
     archText: 'Laden Sie Schnitte und Datenblätter herunter und fordern Sie Muster sowie einen Musterkoffer für Ihr Büro an.',
@@ -45,8 +45,7 @@ export default {
     partnerTitle: 'Sie sind Bauunternehmer oder Handwerksbetrieb?',
     partnerText: 'Werden Sie Partner, um Händlerpreise zu sehen, Angebote anzufordern und online zu bestellen.',
   },
-  products: {
-    title: 'Produkte', lead: 'Architektonische Aluminiumprofile mit und ohne LED, in Stäben zu 3 Metern.',
+  products: { gallery: 'Fotos', title: 'Produkte', lead: 'Architektonische Aluminiumprofile mit und ohne LED, in Stäben zu 3 Metern.',
     withLed: 'Mit LED', noLed: 'Ohne LED', filterAll: 'Alle',
     priceNote: 'Preise werden nach der Anmeldung im Partnerportal angezeigt.',
     related: 'In derselben Kategorie', addToList: 'Zur Angebotsliste hinzufügen',

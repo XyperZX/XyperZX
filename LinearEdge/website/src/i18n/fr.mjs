@@ -37,7 +37,7 @@ export default {
     productionEyebrow: 'La ligne de production',
     productionTitle: 'De la billette d’aluminium à la palette',
     productionText: 'Nous sommes le partenaire officiel de Yiğit Alüminyum, qui réalise chaque étape sur une seule ligne de production en Turquie.',
-    production: ['Découpe', 'Presse d’extrusion', 'Usinage', 'Poinçonnage', 'Anodisation', 'Thermolaquage', 'Film de protection', 'Emballage à la barre', 'Expédition'],
+    production: ['Atelier de filières', 'Presse d’extrusion', 'Usinage', 'Poinçonnage (presse excentrique)', 'Anodisation', 'Thermolaquage', 'Film de protection', 'Filmage individuel', 'Emballage & expédition'],
     archEyebrow: 'Pour les architectes',
     archTitle: 'Le détail, prêt pour votre plan',
     archText: 'Téléchargez coupes et fiches techniques, et demandez des échantillons ainsi qu’une mallette d’échantillons pour votre agence.',
@@ -45,8 +45,7 @@ export default {
     partnerTitle: 'Vous êtes entrepreneur ou constructeur ?',
     partnerText: 'Devenez partenaire pour consulter les prix professionnels, demander des devis et commander en ligne.',
   },
-  products: {
-    title: 'Produits', lead: 'Profilés architecturaux en aluminium avec ou sans LED, en barres de 3 mètres.',
+  products: { gallery: 'Photos', title: 'Produits', lead: 'Profilés architecturaux en aluminium avec ou sans LED, en barres de 3 mètres.',
     withLed: 'Avec LED', noLed: 'Sans LED', filterAll: 'Tous',
     priceNote: 'Les prix s’affichent après connexion à l’espace partenaires.',
     related: 'Dans la même catégorie', addToList: 'Ajouter à la liste de devis',

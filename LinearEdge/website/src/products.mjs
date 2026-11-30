@@ -62,7 +62,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SK60O', ref: 'ALTI-OVAL', cat: 'skirting', section: 'skirting', led: true, verify: true,
+    code: 'LE-SK60O', ref: 'Y6231', cat: 'skirting', section: 'skirting', led: true, verify: true,
     specs: { h: null, d: null, len: 3000, mount: 'surface' }, finishes: [F.anod, F.black, F.ral],
     name: { el: 'Σοβατεπί LED Oval', en: 'Oval LED skirting', de: 'LED-Sockelleiste Oval', fr: 'Plinthe LED Ovale' },
     desc: {
@@ -73,7 +73,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SK80', ref: 'SUPURGELIK-80', cat: 'skirting', section: 'skirting-plain', led: false,
+    code: 'LE-SK80', ref: 'ALU-SUPURGELIK 80/100', cat: 'skirting', section: 'skirting-plain', led: false,
     specs: { h: 80, d: null, len: 3000, mount: 'surface' }, finishes: [F.anod, F.black, F.white, F.ral],
     name: { el: 'Σοβατεπί αλουμινίου 80', en: 'Aluminium skirting 80', de: 'Alu-Sockelleiste 80', fr: 'Plinthe aluminium 80' },
     desc: {
@@ -85,7 +85,7 @@ export const products = [
   },
   // ---------- CEILING / SHADOW GAP ----------
   {
-    code: 'LE-TL22', ref: 'TRIMLESS-2.2', cat: 'ceiling', section: 'trimless', led: true,
+    code: 'LE-TL22', ref: 'Y6279', cat: 'ceiling', section: 'trimless', led: true,
     specs: { w: 22, len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white, F.black],
     name: { el: 'Trimless 22', en: 'Trimless 22', de: 'Trimless 22', fr: 'Trimless 22' },
     desc: {
@@ -96,7 +96,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-TL32', ref: 'TRIMLESS-3.2', cat: 'ceiling', section: 'trimless', led: true,
+    code: 'LE-TL32', ref: 'Y6211', cat: 'ceiling', section: 'trimless', led: true,
     specs: { w: 32, len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white, F.black],
     name: { el: 'Trimless 32', en: 'Trimless 32', de: 'Trimless 32', fr: 'Trimless 32' },
     desc: {
@@ -107,7 +107,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-TL50', ref: 'T62', cat: 'ceiling', section: 'trimless', led: true,
+    code: 'LE-TL50', ref: 'Y6280', cat: 'ceiling', section: 'trimless', led: true,
     specs: { w: 50, len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white, F.black],
     name: { el: 'Trimless 50', en: 'Trimless 50', de: 'Trimless 50', fr: 'Trimless 50' },
     desc: {
@@ -118,7 +118,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SL15', ref: 'SLIM-1.5', cat: 'ceiling', section: 'trimless', led: true,
+    code: 'LE-SL15', ref: 'Y31', cat: 'ceiling', section: 'trimless', led: true,
     specs: { w: 15, len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white, F.black],
     name: { el: 'Slim 15', en: 'Slim 15', de: 'Slim 15', fr: 'Slim 15' },
     desc: {
@@ -129,7 +129,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-CC', ref: 'TAVAN-KOSE', cat: 'ceiling', section: 'corner', led: true, verify: true,
+    code: 'LE-CC', ref: 'Y6337', cat: 'ceiling', section: 'corner', led: true, verify: true,
     specs: { len: 3000, mount: 'surface' }, finishes: [F.white, F.black],
     name: { el: 'Γωνιακό LED οροφής', en: 'Ceiling-corner LED', de: 'Deckenecken-LED', fr: 'Corniche LED' },
     desc: {
@@ -140,7 +140,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-HC', ref: 'ALCIPAN-GIZLI-KOSE', cat: 'ceiling', section: 'corner', led: true, verify: true,
+    code: 'LE-HC', ref: 'Y7055', cat: 'ceiling', section: 'corner', led: true, verify: true,
     specs: { len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white],
     name: { el: 'Κρυφή γωνία LED γυψοσανίδας', en: 'Hidden plasterboard corner LED', de: 'Verdeckte Trockenbau-Ecke LED', fr: 'Angle LED caché pour placo' },
     desc: {
@@ -151,7 +151,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SG10', ref: 'ALCIPAN-Z-10', cat: 'ceiling', section: 'shadow', led: false,
+    code: 'LE-SG10', ref: 'ALCIPAN-Z 10/12/15/20', cat: 'ceiling', section: 'shadow', led: false,
     specs: { w: 10, len: 3000, mount: 'plaster' }, finishes: [F.white, F.black],
     name: { el: 'Αρμός σκιάς 10', en: 'Shadow gap 10', de: 'Schattenfuge 10', fr: 'Joint creux 10' },
     desc: {
@@ -162,7 +162,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SG10L', ref: 'LEDLI-ALCIPAN-Z', cat: 'ceiling', section: 'shadow', led: true, verify: true,
+    code: 'LE-SG10L', ref: 'Y6273', cat: 'ceiling', section: 'shadow', led: true, verify: true,
     specs: { len: 3000, mount: 'plaster' }, finishes: [F.white, F.black, F.anod],
     name: { el: 'Αρμός σκιάς LED', en: 'LED shadow gap', de: 'LED-Schattenfuge', fr: 'Joint creux LED' },
     desc: {
@@ -185,7 +185,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-ST25', ref: '5151', cat: 'stairs', section: 'stair-antislip', led: false,
+    code: 'LE-ST25', ref: '25X25 IKI CIZGILI L', cat: 'stairs', section: 'stair-antislip', led: false,
     specs: { w: 25, h: 25, len: 3000, mount: 'tread' }, finishes: [F.anod, F.black, F.bronze],
     name: { el: 'Γωνία σκαλοπατιού L 25×25', en: 'L stair nosing 25×25', de: 'L-Treppenkante 25×25', fr: 'Nez de marche L 25×25' },
     desc: {
@@ -196,7 +196,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-STA', ref: 'KAYDIRMAZ-L', cat: 'stairs', section: 'stair-antislip', led: false, verify: true,
+    code: 'LE-STA', ref: '30X40 LASTIKLI L', cat: 'stairs', section: 'stair-antislip', led: false, verify: true,
     specs: { len: 3000, mount: 'tread' }, finishes: [F.anod, F.black],
     name: { el: 'Αντιολισθητική μύτη με ένθετο', en: 'Anti-slip nosing with insert', de: 'Rutschfeste Kante mit Einlage', fr: 'Nez antidérapant à insert' },
     desc: {
