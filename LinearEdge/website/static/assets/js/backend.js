@@ -45,7 +45,11 @@ window.LE_BACKEND = (() => {
   }
 
   // ---------------- DEMO (localStorage) ----------------
-  const KEY = 'le-demo-db';
+  const KEY = 'le-demo-db-v2';
+  // Illustrative demo prices for codes without a hand-set demo price (by family; NOT derived from real costs).
+  const FAMILY = { 'LE-L': 4.9, 'LE-C': 6.9, 'LE-S': 7.9, 'LE-T': 6.5 };
+  const allCodes = (window.LE_PORTAL?.products || window.LE_ADMIN?.products || []).map((p) => p.code);
+  for (const c of allCodes) if (!(c in DEMO_BASE)) DEMO_BASE[c] = FAMILY[c.slice(0, 4)] ?? 5.9;
   const read = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } };
   const write = (db) => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch { /* ignore */ } };
   let db = read();

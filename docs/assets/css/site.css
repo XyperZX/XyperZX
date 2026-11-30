@@ -1,3 +1,143 @@
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500 800;
+  font-stretch: 100% 125%;
+  font-display: swap;
+  src: url(../fonts/Archivo-latin-ext-0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500 800;
+  font-stretch: 100% 125%;
+  font-display: swap;
+  src: url(../fonts/Archivo-latin-1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/NotoSans-greek-5.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/NotoSans-latin-ext-6.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/NotoSans-latin-7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/NotoSans-greek-8.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/NotoSans-latin-ext-9.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/NotoSans-latin-10.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/NotoSans-greek-11.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/NotoSans-latin-ext-12.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/NotoSans-latin-13.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto Flex';
+  font-style: normal;
+  font-weight: 400 900;
+  font-stretch: 100% 151%;
+  font-display: swap;
+  src: url(../fonts/RobotoFlex-greek.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto Flex';
+  font-style: normal;
+  font-weight: 400 900;
+  font-stretch: 100% 151%;
+  font-display: swap;
+  src: url(../fonts/RobotoFlex-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto Flex';
+  font-style: normal;
+  font-weight: 400 900;
+  font-stretch: 100% 151%;
+  font-display: swap;
+  src: url(../fonts/RobotoFlex-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 /* Linear Edge — site styles
    Concept: dark "stage" sections where light happens; paper/marble sections where information lives.
    One accent only: LED amber. Aluminium greys carry the material. */
@@ -5,10 +145,10 @@
   --ink:#0d0f11; --char:#14171a; --graphite:#1d2024; --line-d:#2a2f34; --text-d:#ecebe7; --muted-d:#9aa1a8;
   --paper:#f4f3f0; --marble:#ebe8e2; --white:#fbfaf8; --text:#16181b; --muted:#5d646b; --line:#dcd8d1;
   --alu-1:#e2e6ea; --alu-2:#9aa1a8; --alu-3:#71787f;
-  --led:#f2a93b; --led-hi:#ffd28a; --led-soft:rgba(242,169,59,.14);
+  --led:#f2a93b; --led-ink:#8f5a07; --led-hi:#ffd28a; --led-soft:rgba(242,169,59,.14);
   --display:"Roboto Flex","Noto Sans",system-ui,sans-serif;
   --body:"Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono","Roboto Mono",Menlo,Consolas,"Liberation Mono",monospace;
   --wrap:1240px; --gut:max(20px,env(safe-area-inset-left,0px)); --gut-r:max(20px,env(safe-area-inset-right,0px));
   --r:6px; --ease:cubic-bezier(.2,.7,.2,1);
   color-scheme:light;
@@ -129,7 +269,7 @@ svg.xsec{display:block;width:100%;height:auto}
 @keyframes ledOn{from{opacity:0}to{opacity:1}}
 @keyframes beamOn{from{opacity:0}to{opacity:1}}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes rise{from{transform:translateY(14px)}to{transform:none}}
 @media (max-width:900px){.hero{padding:120px 0 150px;min-height:0}.hero-grid{grid-template-columns:1fr}.hero-art{max-width:380px;aspect-ratio:4/3}.hero-profile{bottom:60px}.hero-mark{display:none}}
 
 /* ---------- categories (home) ---------- */
@@ -365,3 +505,35 @@ img.photo{display:block;width:100%;height:100%;object-fit:cover}
 .g-item:hover img{transform:scale(1.04)}
 .cats-panels .cat-panel .dark-stage img.photo{height:100%}
 .hero-art img.photo{height:100%}
+
+/* catalog filter bar */
+.filterbar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 86px);z-index:20;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:space-between;padding:12px 0;margin:0 0 8px;background:linear-gradient(var(--paper) 80%,rgba(244,243,240,0))}
+.filterbar .filters{margin:0}
+.chip-btn span{font:11px var(--mono);opacity:.6;margin-left:4px}
+.filterbar .search{flex:0 1 300px}
+.empty-note{padding:30px 0}
+/* product media */
+.pleft{display:grid;gap:16px;align-content:start}
+.pmedia{display:grid;gap:10px}
+.pmain{display:block;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--white);aspect-ratio:1}
+.pmain img{width:100%;height:100%;object-fit:cover;display:block}
+.pthumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.pthumb{padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--white);cursor:pointer;aspect-ratio:1}
+.pthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.pthumb.on{border-color:var(--led);box-shadow:0 0 0 2px var(--led-soft)}
+.pleft .pv{position:relative;top:0}
+.pleft .pv-stage{aspect-ratio:16/10}
+@media (max-width:640px){.filterbar{top:calc(env(safe-area-inset-top,0px) + 80px)}.filterbar .search{flex:1 1 100%}.pthumbs{grid-template-columns:repeat(4,1fr)}}
+
+/* a11y: amber text on light surfaces uses the darker ink tone; brighter muted greys on the dark bar */
+.light .num,.paper .num,.catalog .num,.cat-list .num,.why-n,.guide-card .num{color:var(--led-ink)}
+.lang a{color:#c3c8cd}
+.contact-side .side-h{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.prod-line:focus-visible{outline:2px solid var(--led);outline-offset:6px}
+
+/* long compound words (DE) must not overflow narrow screens */
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+
+.prod-scroll{overflow-x:auto;scrollbar-width:thin;margin-top:50px}
+.prod-scroll .prod-line{overflow:visible;margin-top:0}
+.prod-scroll:focus-visible{outline:2px solid var(--led);outline-offset:6px}

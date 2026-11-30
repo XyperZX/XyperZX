@@ -40,7 +40,7 @@ Netlify → **Forms → contact → Form notifications → Email** → `info@lin
 
 Για την πραγματική πύλη:
 1. Ανοίξτε δωρεάν λογαριασμό στο **supabase.com → New project** (region: Frankfurt).
-2. **SQL Editor** → επικολλήστε όλο το `supabase/schema.sql` → **Run**.
+2. **SQL Editor** → επικολλήστε όλο το `supabase/schema.sql` → **Run**. Μετά το `supabase/seed-prices.sql` → **Run** (αρχικές τιμές για όλους τους κωδικούς, τις αλλάζετε από το admin).
 3. **Authentication → URL Configuration** → Site URL: `https://linearedge.gr`.
 4. **Project Settings → API**: αντιγράψτε το **Project URL** και το **anon public key** στο `static/assets/js/config.js`. Το anon key είναι σχεδιασμένο να είναι δημόσιο και η ασφάλεια εξασφαλίζεται από τους κανόνες RLS.
 5. Ξαναχτίστε (`node build.mjs`) και ανεβάστε.
@@ -48,7 +48,7 @@ Netlify → **Forms → contact → Form notifications → Email** → `info@lin
    `update public.profiles set is_admin = true, status = 'approved', tier = 'dealer' where email = 'info@linearedge.gr';`
 7. Από το `/admin/`: εγκρίνετε συνεργάτες, ορίζετε κλίμακα τιμών (Standard / Pro −8% / Dealer −15%), αλλάζετε τιμές και διαχειρίζεστε αιτήματα και παραγγελίες.
 
-**Ασφάλεια:** κάθε συνεργάτης βλέπει μόνο τις δικές του τιμές και παραγγελίες. Μόνο ο admin εγκρίνει, αλλάζει τιμές και βλέπει όλους.
+**Ασφάλεια (δοκιμασμένη με `supabase/test-rls.sql`):** κάθε συνεργάτης βλέπει μόνο τις δικές του τιμές και παραγγελίες· τιμές, σύνολα και κατάσταση κάθε αιτήματος **ξαναϋπολογίζονται στον server**, ώστε να μην μπορεί κανείς να τα αλλοιώσει από τον browser. Μόνο ο admin εγκρίνει, αλλάζει τιμές και βλέπει όλους.
 Οι κωδικοί του προμηθευτή (ref) φαίνονται **μόνο** στο admin.
 
 ## 5. Google Analytics
@@ -65,3 +65,16 @@ Search Console: προσθέστε το `linearedge.gr` και υποβάλετ�
 - [ ] Νομικός έλεγχος όρων και πολιτικής απορρήτου (είναι προσχέδια)
 - [ ] Links social media στο `src/layout.mjs`
 - [ ] Ανάγνωση των κειμένων DE/FR από native speaker (προαιρετικά)
+
+## Εργαλεία (για όποιον συντηρεί το site)
+| Εντολή | Τι κάνει |
+|---|---|
+| `node build.mjs` | Build στο `dist/` (ενημερώνει αυτόματα και τις μικρές εκδόσεις των φωτογραφιών) |
+| `node build-preview.mjs` | Build + αντίγραφο για GitHub Pages στο `/docs` |
+| `python3 -I tools/build_catalog.py <φάκελος>` | Ξαναφτιάχνει τον κατάλογο (`src/catalog.json`) και τις φωτογραφίες προϊόντων |
+| `python3 -I tools/dewatermark.py <in> <out>` | Αφαιρεί το αχνό υδατογράφημα από φωτογραφίες |
+| `node tools/audit/no-supplier.mjs dist` | Ελέγχει ότι το όνομα του προμηθευτή δεν εμφανίζεται πουθενά |
+| `node tools/audit/links.cjs dist` | Ελέγχει ότι δεν υπάρχουν σπασμένα links/εικόνες |
+| `node tools/audit/axe.cjs <url> all` | Προσβασιμότητα (axe) + έλεγχος πλάτους σε κινητό |
+| `node tools/serve.cjs dist 8770` | Τοπικός server με συμπίεση, όπως το Netlify |
+| `psql … -f supabase/test-stub.sql -f supabase/schema.sql -f supabase/seed-prices.sql -f supabase/test-rls.sql` | Τεστ ασφαλείας της βάσης (11 έλεγχοι) |

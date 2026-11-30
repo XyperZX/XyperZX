@@ -19,7 +19,7 @@ export function page({ t, lang, title, desc, alternates, body, bodyClass = '', j
   const canonical = SITE + alternates[lang];
   const hreflang = LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}${alternates[l]}">`).join('\n') +
     `\n<link rel="alternate" hreflang="x-default" href="${SITE}${alternates.el}">`;
-  return `<!doctype html>
+  return `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
 <meta charset="utf-8">
@@ -39,11 +39,10 @@ ${hreflang}
 <meta name="theme-color" content="#0f1113">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="preload" href="/assets/fonts/RobotoFlex-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="preload" href="/assets/fonts/RobotoFlex-${lang === 'el' ? 'greek' : 'latin'}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
-<script src="/assets/js/config.js"></script>
+<script src="/assets/js/config.js" defer></script>
 </head>
 <body class="${bodyClass}" data-lang="${lang}">
 <a class="skip" href="#main">${t.nav.skip}</a>
@@ -75,7 +74,7 @@ function header({ t, lang, alternates, currentKey }) {
       <a href="${url(lang, 'contact')}"${cur('contact')}>${t.nav.contact}</a>
     </nav>
     <div class="actions">
-      <div class="lang" aria-label="${t.nav.language}">${langs}</div>
+      <div class="lang" role="group" aria-label="${t.nav.language}">${langs}</div>
       <a class="btn-portal" href="${url(lang, 'portal')}"><span class="dot"></span>${t.nav.portal}</a>
       <button class="burger" type="button" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span class="sr">${t.nav.menu}</span></button>
     </div>
@@ -86,7 +85,7 @@ function header({ t, lang, alternates, currentKey }) {
     <a href="${url(lang, 'guides')}">${t.nav.guides}</a><a href="${url(lang, 'resources')}">${t.nav.resources}</a>
     <a href="${url(lang, 'about')}">${t.nav.about}</a><a href="${url(lang, 'contact')}">${t.nav.contact}</a>
     <a class="mnav-portal" href="${url(lang, 'portal')}">${t.nav.portal}</a>
-    <div class="mnav-lang">${langs}</div>
+    <div class="mnav-lang" role="group" aria-label="${t.nav.language}">${langs}</div>
   </div>
 </header>`;
 }
@@ -101,8 +100,8 @@ function footer({ t, lang }) {
     <div><h3>${t.nav.contact}</h3><p>${addr(lang)}</p><a href="tel:${CONTACT.phone.replace(/\s/g, '')}">${CONTACT.phone}</a><a href="mailto:${CONTACT.email}">${CONTACT.email}</a>${soc ? `<div class="soc">${soc}</div>` : ''}</div>
   </div>
   <div class="wrap foot-legal">
-    <p>© ${new Date().getFullYear()} Linear Edge. ${t.footer.rights} ${t.footer.legal}<br>${t.footer.photos}</p>
-    <nav><a href="${url(lang, 'terms')}">${t.footer.terms}</a><a href="${url(lang, 'privacy')}">${t.footer.privacy}</a><a href="${url(lang, 'cookies')}">${t.footer.cookies}</a></nav>
+    <p>© ${new Date().getFullYear()} Linear Edge. ${t.footer.rights} ${t.footer.legal}</p>
+    <nav aria-label="${t.footer.terms} · ${t.footer.privacy}"><a href="${url(lang, 'terms')}">${t.footer.terms}</a><a href="${url(lang, 'privacy')}">${t.footer.privacy}</a><a href="${url(lang, 'cookies')}">${t.footer.cookies}</a></nav>
   </div>
   <a class="float-chat" href="https://wa.me/${CONTACT.phoneRaw}" rel="noopener" aria-label="WhatsApp">
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3Z"/></svg>

@@ -1,0 +1,236 @@
+[
+ {
+  "code": "LE-C01",
+  "category": "ceiling",
+  "tr_title": "1.5CM Esnek Trimless LED Profili",
+  "tr_description": "1,5 cm Esnek Trimless Alçıpan LED Profili, alçıpan tavan ve duvarlarda kavisli ışık çizgileri oluşturmak için geliştirilmiş alüminyum bir sıva altı profildir. Y6282 kodlu modelin bölümlenmiş kanatları, profilin eğrisel hatları takip etmesine yardımcı olur; sıva ile bütünleşen kenarlar ışık çizgisini öne çıkarır.",
+  "specs": {
+   "w": 15,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C02",
+  "category": "ceiling",
+  "tr_title": "1.5CM Trimless Alçıpan LED Profili",
+  "tr_description": "1,5 cm Trimless Alçıpan LED Profili, alçıpan tavan ve duvarlarda ince, çerçevesiz bir ışık hattı oluşturmak için kullanılır. Y6131 kodlu alüminyum profilin delikli kanatları sıva altında kalır; orta bölümdeki LED kanalı, aydınlatmayı mimari yüzeyin bir parçası hâline getirir.",
+  "specs": {
+   "w": 15,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C03",
+  "category": "ceiling",
+  "tr_title": "1.5CM Yaylı Slim LED Profili",
+  "tr_description": "1,5 cm Yaylı Slim Alçıpan LED Profili, yaylı bağlantı düzeniyle alçıpan açıklığına yerleşen çizgisel bir aydınlatma profilidir. Y6377 kodlu model, görünür yan çerçevesi ve arka bağlantı kanalıyla ince ışık çizgilerini tavana taşır. Yaylı kesit, standart Slim modelden farklı montaj planlaması gerektirir.",
+  "specs": {
+   "w": 15,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C04",
+  "category": "ceiling",
+  "tr_title": "1.8CM Ters Trimless LED Profili",
+  "tr_description": "1,8 cm Ters Trimless LED Profili, montaj kanatlarının kanal tabanı seviyesinde bulunduğu özel bir sıva altı kesite sahiptir. Y6281 kodlu model, standart trimless geometrisinden farklı yerleşim isteyen alçıpan detaylarında, ışık açıklığını uygulama katmanlarına göre konumlandırmak için kullanılır.",
+  "specs": {
+   "w": 18,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C05",
+  "category": "ceiling",
+  "tr_title": "2.2CM Slim LED Profili",
+  "tr_description": "2,2 cm Slim Alçıpan LED Profili, orta bölümdeki ışık çizgisini görünür düz kanatlarla çerçeveleyen alüminyum bir modeldir. Y79 kodlu kesit, 22 mm dış gövde genişliğiyle alçıpan tavanlarda ince çizginin biraz daha belirgin hâle gelmesini isteyen projelere bir alternatif sunar.",
+  "specs": {
+   "w": 22,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C06",
+  "category": "ceiling",
+  "tr_title": "2.5CM Slim LED Profili",
+  "tr_description": "2,5 cm Slim Alçıpan LED Profili, alçıpan tavan ve duvarlarda görünür çerçeveli bir ışık hattı oluşturur. Y10 kodlu alüminyum model, 25 mm dış gövde genişliğiyle orta ölçekte çizgisel aydınlatma isteyen tasarımlara uygundur. Düz kanatlar, ışık yüzeyinin çevresinde düzenli bir bitiş sağlar.",
+  "specs": {
+   "w": 25,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C07",
+  "category": "ceiling",
+  "tr_title": "2.5CM Trimless LED Profili",
+  "tr_description": "2,5 cm Trimless Alçıpan LED Profili, alçıpan yüzeylerde çerçevesiz çizgisel aydınlatma oluşturmak için kullanılan alüminyum bir profildir. Y6310 kodlu model, 25 mm dış gövde genişliğiyle dar ve daha geniş trimless kesitler arasında bir seçenek sunar; delikli kanatlar sıva içinde gizlenir.",
+  "specs": {
+   "w": 25,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C08",
+  "category": "ceiling",
+  "tr_title": "2CM Ters Trimless LED Profili",
+  "tr_description": "2 cm Ters Trimless LED Profili, kanal tabanından uzanan delikli kanatlarıyla alçıpan uygulamalarında farklı bir yerleşim sunar. Y6283 kodlu alüminyum model, 20,2 mm gövde dış genişliği ve 14,07 mm kesit yüksekliğiyle ters kanatlı aydınlatma detayı gerektiren projelerde değerlendirilir.",
+  "specs": {
+   "w": 20,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C09",
+  "category": "ceiling",
+  "tr_title": "3.2CM Slim LED Profili",
+  "tr_description": "3,2 cm Slim Alçıpan LED Profili, genişleyen ışık yüzeyini görünür yan çerçevelerle birlikte tasarlamak için kullanılır. Y57 kodlu model, 32 mm dış gövde genişliğiyle alçıpan tavanlarda belirgin doğrusal aydınlatma sağlar. Siyah veya özel boya yüzeyi, çizginin mimari karakterini tamamlar.",
+  "specs": {
+   "w": 32,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C10",
+  "category": "ceiling",
+  "tr_title": "5CM Slim LED Profili",
+  "tr_description": "5 cm Slim Alçıpan LED Profili, geniş bir ışık bandını görünür çerçeveyle birlikte öne çıkarır. Y80 kodlu alüminyum model, 50 mm dış gövde genişliği ve 86 mm toplam genişliğiyle alçıpan tavanlarda aydınlatmanın belirgin bir tasarım öğesi olmasını isteyen projelerde değerlendirilir.",
+  "specs": {
+   "w": 50,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C11",
+  "category": "ceiling",
+  "tr_title": "Gizli Işık Bandı Profili",
+  "tr_description": "Gizli ışık bandı profili, alçı levha tavan detayında ışık kaynağını görüş açısından perdeleyen bir ön kenar oluşturur. Alüminyum gövde, aydınlatma nişinin bitişini düzenlerken ışığın tavan yüzeyine yönlendirildiği uygulamalara eşlik eder.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-C12",
+  "category": "ceiling",
+  "tr_title": "Kartonpiyer LED Profili",
+  "tr_description": "Alüminyum Kartonpiyer LED Profili, tavan çevresinde dekoratif bir bitiş ile çizgisel aydınlatmayı aynı gövdede birleştirir. Y111 kodlu alüminyum kesit, kavisli yüzey formu ve ayrı LED kanalıyla klasik kartonpiyer görünümünü ışıklı bir mimari detaya dönüştürmek için kullanılır.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C13",
+  "category": "ceiling",
+  "tr_title": "Tek Kanatlı Ters Trimless LED Profili",
+  "tr_description": "Tek Kanatlı Ters Trimless LED Profili, LED kanalının yalnızca bir tarafında montaj kanadı bulunan özel bir alüminyum kesittir. Y6272 kodlu model, iki yana kanat açılması mümkün olmayan kenar ve bitiş detaylarında aydınlatma hattını yüzeye entegre etmek için kullanılır.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C14",
+  "category": "ceiling",
+  "tr_title": "Trimless Dış Köşe LED Profili",
+  "tr_description": "Trimless Dış Köşe LED Profili, dışa taşan alçıpan köşelerinde aydınlatma hattı oluşturmak için tasarlanmıştır. Y6246 kodlu modelin açılı ve delikli kanatları köşenin iki yüzeyine yerleşir; LED kanalı, dış köşe çizgisinin aydınlatma ile vurgulanmasını sağlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C15",
+  "category": "ceiling",
+  "tr_title": "Trimless İç Köşe LED Profili",
+  "tr_description": "Trimless İç Köşe LED Profili, iki yüzeyin iç köşede birleştiği noktalarda çizgisel aydınlatma oluşturur. Y6245 kodlu modelde LED kanalı, açılı kanatların arasında konumlanır; sıva altına alınan delikli kenarlar sayesinde köşe hattı ışıkla tanımlanır.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C16",
+  "category": "ceiling",
+  "tr_title": "Y6244 Alçıpan Gizli Köşe LED Profili (45×20)",
+  "tr_description": "45 mm kesit yüksekliğine sahip Alçıpan Gizli Köşe LED Profili, yüzey kenarında ışıklı bir birleşim detayı oluşturur. Dikey gövde ile alt taraftaki delikli kanat, profilin alçıpan uygulamasına yerleşmesini sağlar. Yandaki LED kanalı, köşe çizgisini aydınlatma ile tanımlar.",
+  "specs": {
+   "w": 45,
+   "h": 20,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C17",
+  "category": "ceiling",
+  "tr_title": "Y6247 Alçıpan Gizli Köşe LED Profili",
+  "tr_description": "Y6247 Alçıpan Gizli Köşe LED Profili, geniş düz kanadı ve yana açılan LED kanalıyla ışıklı bir kenar detayı oluşturur. Alüminyum kesit, alçıpan birleşimlerinde yüzey sınırını düzenlemek ve bu sınırı aydınlatmayla vurgulamak için kullanılır. Çizimdeki 45,8 mm genişlik, yerleşim planına referans sağlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C18",
+  "category": "ceiling",
+  "tr_title": "Y6249 Alçıpan Gizli Köşe LED Profili (17×10)",
+  "tr_description": "Delikli dikey kanatlı Alçıpan Gizli Köşe LED Profili, kenar bitişini ışık kanalıyla birlikte çözen özel bir alüminyum modeldir. Dikey sabitleme kanadı ve kademeli kesiti, alçıpan birleşiminde aydınlatmayı yüzey düzenine katmak için kullanılır. Kanalın yönü, uygulamanın kesitine göre belirlenir.",
+  "specs": {
+   "w": 17,
+   "h": 10,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C19",
+  "category": "ceiling",
+  "tr_title": "Y6304 Alçıpan Gizli Köşe LED Profili",
+  "tr_description": "Y6304 Alçıpan Gizli Köşe LED Profili, açılı LED kanalı ve iki yönde uzanan kanatlarıyla köşe birleşimlerinde aydınlatma oluşturur. Alüminyum gövdenin tırtıllı kanat yüzeyleri, bitiş katmanlarıyla birlikte uygulanacak bir kesit sunar. Işık açıklığı, düz yüzey yerine köşe doğrultusunda konumlanır.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C20",
+  "category": "ceiling",
+  "tr_title": "Y6368 Alçıpan Gizli Köşe LED Profili",
+  "tr_description": "Y6368 Alçıpan Gizli Köşe LED Profili, basamaklı gövdesi ve yan LED kanalıyla yüzey kenarında ışıklı bir geçiş oluşturur. Farklı yönlere uzanan düz kanatlar, profilin alçıpan detayına yerleşmesini sağlar. 61,6 mm toplam kesit genişliği, uygulamanın kaplayacağı alanı planlamak için referanstır.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C21",
+  "category": "ceiling",
+  "tr_title": "Y6369 Oval Alçıpan Gizli Köşe LED Profili",
+  "tr_description": "Y6369 Oval Alçıpan Gizli Köşe LED Profili, kavisli kesit yüzeyi ve yan LED açıklığıyla yumuşak geçişli bir aydınlatma detayı oluşturur. Alçıpan kenarında kullanılan alüminyum model, köşeli basamak formundan farklı bir görünüm sunar. Oval ifade, profilin kesit biçimini tanımlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-C22",
+  "category": "ceiling",
+  "tr_title": "İndirekt Trimless Sıva Altı LED Profili",
+  "tr_description": "İndirekt Trimless Sıva Altı LED Profili, ışığı çevresindeki yüzeye yönlendirerek dolaylı aydınlatma oluşturmak için kullanılır. Alüminyum gövdedeki kavisli yüzey ve açılı LED kanalı, ışık kaynağını mimari detayın içine taşır. Delikli kanatlar, profilin sıva ile bütünleşmesine yardımcı olur.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ }
+]

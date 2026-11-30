@@ -67,14 +67,14 @@
 
   // ---------- catalog ----------
   function renderCatalog() {
-    const rows = D.products.map((p) => `<tr data-code="${p.code}">
+    const rows = D.products.map((p) => `<tr data-code="${esc(p.code)}">
       <td><span class="code">${p.code}</span></td><td><a href="${p.url}">${esc(p.name)}</a><br><span class="fine">${esc(p.cat)}</span></td>
       <td><select aria-label="${T.finish}">${p.finishes.map((f) => `<option>${esc(f.name)}</option>`).join('')}</select></td>
-      <td class="price">${prices[p.code] != null ? money.format(prices[p.code]) : '—'}</td>
+      <td class="price">${prices[p.code] != null ? money.format(prices[p.code]) : esc(T.onRequest)}</td>
       <td><input type="number" min="3" step="3" value="30" aria-label="${T.meters}"></td>
       <td><button class="btn sm dark-btn" type="button">${T.add}</button></td></tr>`).join('');
     const pane = $('[data-pane=catalog]');
-    pane.innerHTML = `<div class="table-wrap"><table class="ptable"><thead><tr><th>${D.common.code}</th><th></th><th>${T.finish}</th><th>${T.pricePerM}</th><th>${T.meters}</th><th></th></tr></thead><tbody>${rows}</tbody></table></div><p class="fine">${T.vatNote}</p>`;
+    pane.innerHTML = `<div class="table-wrap"><table class="ptable"><thead><tr><th scope="col">${D.common.code}</th><th scope="col"></th><th scope="col">${T.finish}</th><th scope="col">${T.pricePerM}</th><th scope="col">${T.meters}</th><th scope="col"></th></tr></thead><tbody>${rows}</tbody></table></div><p class="fine">${T.vatNote}</p>`;
     $$('tbody tr', pane).forEach((tr) => $('button', tr).addEventListener('click', (ev) => {
       const p = D.products.find((x) => x.code === tr.dataset.code);
       const l = getList();
@@ -88,17 +88,18 @@
   function renderList() {
     const l = getList(), pane = $('[data-pane=list]');
     if (!l.length) { pane.innerHTML = `<p class="card-flat">${T.listEmpty}</p>`; return; }
-    let total = 0;
+    let total = 0, unpriced = 0;
     const rows = l.map((i, idx) => {
-      const pr = prices[i.code] ?? 0, line = pr * i.meters; total += line;
-      return `<tr data-i="${idx}"><td><span class="code">${i.code}</span></td><td>${esc(i.name)}<br><span class="fine">${esc(i.finish)}</span></td>
-      <td><input type="number" min="1" step="3" value="${i.meters}" aria-label="${T.meters}"> <span class="fine">${Math.ceil(i.meters / 3)} ${T.bars}</span></td>
-      <td class="price">${money.format(pr)}</td><td class="price">${money.format(line)}</td><td><button class="btn sm ghost" type="button">${T.remove}</button></td></tr>`;
+      const has = prices[i.code] != null, pr = has ? prices[i.code] : 0, line = pr * i.meters;
+      if (has) total += line; else unpriced++;
+      return `<tr data-i="${idx}"><td><span class="code">${esc(i.code)}</span></td><td>${esc(i.name)}<br><span class="fine">${esc(i.finish)}</span></td>
+      <td><input type="number" min="1" step="3" value="${Number(i.meters) || 1}" aria-label="${T.meters}"> <span class="fine">${Math.ceil(i.meters / 3)} ${T.bars}</span></td>
+      <td class="price">${has ? money.format(pr) : esc(T.onRequest)}</td><td class="price">${has ? money.format(line) : '—'}</td><td><button class="btn sm ghost" type="button">${T.remove}</button></td></tr>`;
     }).join('');
-    pane.innerHTML = `<div class="table-wrap"><table class="ptable"><thead><tr><th>${D.common.code}</th><th></th><th>${T.meters}</th><th>${T.pricePerM}</th><th>${T.total}</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>
-      <div class="tot"><span class="fine">${T.subtotal}</span><span>${money.format(total)}</span></div>
+    pane.innerHTML = `<div class="table-wrap"><table class="ptable"><thead><tr><th scope="col">${D.common.code}</th><th scope="col"></th><th scope="col">${T.meters}</th><th scope="col">${T.pricePerM}</th><th scope="col">${T.total}</th><th scope="col"></th></tr></thead><tbody>${rows}</tbody></table></div>
+      <div class="tot"><span class="fine">${T.subtotal}</span><span>${money.format(total)}</span></div>${unpriced ? `<p class="fine">${esc(T.unpriced)}</p>` : ''}
       <form class="form" id="sendForm"><label>${T.notes}<textarea name="notes" rows="3"></textarea></label>
-      <div class="cta-row"><button class="btn ghost" data-kind="quote" type="submit">${T.sendQuote}</button><button class="btn dark-btn" data-kind="order" type="submit">${T.sendOrder}</button></div>
+      <div class="cta-row"><button class="btn ghost" data-kind="quote" type="submit">${T.sendQuote}</button><button class="btn dark-btn" data-kind="order" type="submit"${unpriced ? ' disabled' : ''}>${T.sendOrder}</button></div>
       <p class="form-ok" hidden></p><p class="form-err" hidden>${T.error}</p></form><p class="fine">${T.vatNote}</p>`;
     $$('tbody tr', pane).forEach((tr) => {
       const idx = Number(tr.dataset.i);
@@ -123,10 +124,10 @@
   async function renderHistory() {
     const reqs = await B.myRequests(), pane = $('[data-pane=history]');
     if (!reqs.length) { pane.innerHTML = `<p class="card-flat">${T.historyEmpty}</p>`; return; }
-    pane.innerHTML = `<div class="table-wrap"><table class="ptable"><thead><tr><th>${T.date}</th><th>${T.kind}</th><th></th><th>${T.total}</th><th>${T.status}</th><th></th></tr></thead><tbody>${reqs.map((r) => `<tr data-id="${r.id}">
-      <td>${dateFmt.format(new Date(r.created_at))}</td><td>${T.kinds[r.kind] || r.kind}</td>
-      <td>${r.items.map((i) => `<span class="code">${i.code}</span> × ${i.meters} m`).join('<br>')}</td>
-      <td class="price">${money.format(r.total || 0)}</td><td><span class="pill ${r.status}">${T.statuses[r.status] || r.status}</span></td>
+    pane.innerHTML = `<div class="table-wrap"><table class="ptable"><thead><tr><th scope="col">${T.date}</th><th scope="col">${T.kind}</th><th scope="col"></th><th scope="col">${T.total}</th><th scope="col">${T.status}</th><th scope="col"></th></tr></thead><tbody>${reqs.map((r) => `<tr data-id="${Number(r.id)}">
+      <td>${dateFmt.format(new Date(r.created_at))}</td><td>${esc(T.kinds[r.kind] || r.kind)}</td>
+      <td>${r.items.map((i) => `<span class="code">${esc(i.code)}</span> × ${Number(i.meters) || 0} m`).join('<br>')}</td>
+      <td class="price">${money.format(r.total || 0)}</td><td><span class="pill ${esc(r.status)}">${esc(T.statuses[r.status] || r.status)}</span></td>
       <td><button class="btn sm ghost" type="button">${T.reorder}</button></td></tr>`).join('')}</tbody></table></div>`;
     $$('tbody tr', pane).forEach((tr) => $('button', tr).addEventListener('click', () => {
       const r = reqs.find((x) => String(x.id) === tr.dataset.id);

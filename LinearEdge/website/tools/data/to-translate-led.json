@@ -1,0 +1,320 @@
+[
+ {
+  "code": "LE-L01",
+  "category": "led",
+  "tr_title": "10X18 Kanal LED Profili",
+  "tr_description": "10 × 18 Kanal LED Profili, kanatsız alüminyum gövdesiyle raf, dolap ve dekoratif yüzeylerde doğrusal aydınlatma için kullanılır. Y6129 kodlu model, 18,4 mm dış genişlik ve 10 mm yükseklik sunar. Kapaklı kanal, LED şeridi düzenli bir hat içinde konumlandırır.",
+  "specs": {
+   "w": 10,
+   "h": 18,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L02",
+  "category": "led",
+  "tr_title": "10X23 Kanatlı LED Profili",
+  "tr_description": "10 × 23 Kanatlı LED Profili, gömme LED uygulamalarında kanal kenarlarını yan kanatlarıyla tamamlayan alüminyum bir kesittir. Y6263 kodlu model, geniş gövdesi ve alçak yapısıyla mobilya ve dekoratif yüzeylerde çizgisel aydınlatma için kullanılabilir. Montaj ölçüsü, ürün adından ayrı olarak teknik kesitten alınır.",
+  "specs": {
+   "w": 10,
+   "h": 23,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L03",
+  "category": "led",
+  "tr_title": "10X36 Kanatlı LED Profili",
+  "tr_description": "10 × 36 Kanatlı LED Profili, geniş yan kanatları ve gömme gövdesiyle çerçeveli bir aydınlatma çizgisi oluşturur. Y6375 kodlu alüminyum model, 36,2 mm toplam genişliğe sahiptir. Ham, mat ve boyalı yüzey seçenekleri, görünür profil kenarlarını dekorasyonla eşleştirmeye yardımcı olur.",
+  "specs": {
+   "w": 10,
+   "h": 36,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L04",
+  "category": "led",
+  "tr_title": "10X50 Kanatlı LED Profili",
+  "tr_description": "10 × 50 Kanatlı LED Profili, geniş gövde ile belirgin yan kanatları bir araya getiren alüminyum bir modeldir. Y6348 kodlu ürün, geniş ışık çizgisi hedefleyen gömme uygulamalarda değerlendirilir. Yüzeyde kalan kanatlar, aydınlatma hattının çevresinde çerçeveli bir görünüm oluşturur.",
+  "specs": {
+   "w": 10,
+   "h": 50,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L05",
+  "category": "led",
+  "tr_title": "12X18 Kanal LED Profili",
+  "tr_description": "12 × 18 Kanal LED Profili, 18,4 mm dış genişliğinde ve 12,6 mm yüksekliğinde alüminyum bir aydınlatma kesitidir. Y6093 kodlu model, kanatsız yapısıyla yüzey üzerinde düzenli bir LED hattı oluşturmak için kullanılır. Daha yüksek kesit, montaj ve kapak yerleşimi bakımından ayrı bir seçenek sunar.",
+  "specs": {
+   "w": 12,
+   "h": 18,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L06",
+  "category": "led",
+  "tr_title": "12X24 Kanatlı LED Profili",
+  "tr_description": "12 × 24 Kanatlı LED Profili, gövdesi bir kanala yerleştirilirken yan kanatları yüzeyde bitiş oluşturan alüminyum bir modeldir. Y6094 kodlu profil, mobilya ve iç mekân detaylarında gömme çizgisel aydınlatma için değerlendirilebilir. Kapaklı kanal, LED şeridin düzenli bir hat üzerinde yerleşmesini sağlar.",
+  "specs": {
+   "w": 12,
+   "h": 24,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L07",
+  "category": "led",
+  "tr_title": "12X38 ÇİFT KANALLI AVİZE LED PROFİLİ",
+  "tr_description": "12 × 38 Çift Kanallı Avize LED Profili, tek alüminyum kesitte farklı yönlere açılan iki LED kanalı sunar. Yan yana birleşen oval biçimli bölümler, ışığın iki ayrı yüzeyden tasarlanmasına imkân verir. Çift kanallı yapı, özel avize ve dekoratif aydınlatma projelerinde değerlendirilir.",
+  "specs": {
+   "w": 12,
+   "h": 38,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L08",
+  "category": "led",
+  "tr_title": "12X45 Kanatlı LED Profili",
+  "tr_description": "12 × 45 Kanatlı LED Profili, 22 mm dış gövdesinin iki yanında geniş kanatlar bulunan alüminyum bir modeldir. Y6372 kodlu kesit, gömme aydınlatma çizgisini belirgin bir çerçeveyle tamamlar. Ham, mat ve boyalı seçenekler, görünür kenarların mekândaki diğer yüzeylerle eşleştirilmesini sağlar.",
+  "specs": {
+   "w": 12,
+   "h": 45,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L09",
+  "category": "led",
+  "tr_title": "12X7 OVAL AVİZE LED PROFİLİ",
+  "tr_description": "12 × 7 Oval Avize LED Profili, yuvarlatılmış dış kesitiyle dekoratif aydınlatma tasarımlarına farklı bir gövde görünümü kazandırır. Alüminyum model, LED şeridi iç kanalında taşır. Oval tanımı kesit biçimini ifade eder; avizenin genel şekli, ayrı tasarım ve imalat kararlarıyla oluşturulur.",
+  "specs": {
+   "w": 12,
+   "h": 7,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L10",
+  "category": "led",
+  "tr_title": "14X13 YUVARLAK AVİZE LED PROFİLİ",
+  "tr_description": "14 × 13 Yuvarlak Avize LED Profili, yuvarlatılmış gövde formu ve ayrı LED kanalıyla dekoratif aydınlatma bileşenlerinde kullanılır. Alüminyum kesitin kavisli üst bölümü, ışık açıklığından farklı bir hacim oluşturur. Bu yapı, avizenin görünür gövdesini tasarlarken değerlendirilir.",
+  "specs": {
+   "w": 14,
+   "h": 13,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L11",
+  "category": "led",
+  "tr_title": "22MM Kanal LED Profili",
+  "tr_description": "22 mm Kanal LED Profili, düz yüzeylerde orta genişlikte bir ışık hattı oluşturmak için kullanılan alüminyum bir modeldir. Y6268 kodlu kesit, 22 mm dış genişlik ve 13,5 mm yükseklik sunar. Kanatsız gövde ile kapak yuvası, çizgisel aydınlatmanın düzenli biçimde yerleşmesini sağlar.",
+  "specs": {
+   "w": 22,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L12",
+  "category": "led",
+  "tr_title": "32MM Kanal LED Profili",
+  "tr_description": "32 mm Kanal LED Profili, daha geniş bir ışık yüzeyi isteyen çizgisel aydınlatma tasarımlarında kullanılır. Y6269 kodlu alüminyum gövde, 32 mm dış genişliğe ve 13,5 mm yüksekliğe sahiptir. Kanatsız yapı, yüzey üzerinde genişleyen fakat sade bir hat oluşturur.",
+  "specs": {
+   "w": 32,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L13",
+  "category": "led",
+  "tr_title": "40MM Kanal LED Profili",
+  "tr_description": "40 mm Kanal LED Profili, geniş bir ışık yüzeyi isteyen çizgisel aydınlatma tasarımlarında kullanılan alüminyum kanal profilidir. Kesit 40 × 15 mm ölçüsündedir; kanatsız gövde yüzey üzerinde sade bir hat oluşturur.",
+  "specs": {
+   "w": 40,
+   "h": 15,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L14",
+  "category": "led",
+  "tr_title": "4MM LED'li H Birleşim Profili (PVC Panel)",
+  "tr_description": "4 mm LED’li H Birleşim Profili, PVC duvar panellerinin birleşim noktasını çizgisel aydınlatmayla tamamlar. Y6350 kodlu alüminyum modelde paneller karşılıklı yuvalara yerleşir; orta LED kanalı, birleşimi ışıklı bir tasarım öğesine dönüştürür. 4 mm ölçüsü, uyumlu panel kalınlığını ifade eder.",
+  "specs": {
+   "w": 4,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L15",
+  "category": "led",
+  "tr_title": "50MM Kanal LED Profili",
+  "tr_description": "50 mm Kanal LED Profili, geniş bir ışık bandı oluşturmak için kullanılan kanatsız alüminyum bir gövdedir. Y6229 kodlu modelin teknik çiziminde dış genişlik 49,4 mm, yükseklik 14,5 mm olarak gösterilir. Geniş kesit, LED düzeni ile kapak yüzeyinin birlikte planlanmasına imkân verir.",
+  "specs": {
+   "w": 50,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L16",
+  "category": "led",
+  "tr_title": "6X10 Kanal LED Profili",
+  "tr_description": "6 × 10 Kanal LED Profili, dar ve alçak yapısıyla küçük aydınlatma detayları için kullanılan alüminyum bir modeldir. Y6265 kodlu profil, kanatsız dış kesiti sayesinde yüzey üzerinde kompakt bir ışık hattı oluşturabilir. Kapak yuvası, uyumlu difüzörle düzenli bir bitiş elde edilmesini sağlar.",
+  "specs": {
+   "w": 6,
+   "h": 10,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L17",
+  "category": "led",
+  "tr_title": "7X13 Kanal LED Profili",
+  "tr_description": "7 × 13 Kanal LED Profili, raf ve mobilya yüzeylerinde kompakt çizgisel aydınlatma oluşturmak için kullanılan alüminyum bir modeldir. Y6261 kodlu ürünün kanatsız gövdesi, yüzeyde dar bir hat oluşturur. Teknik çizimde dış genişlik 13,04 mm, yükseklik 7,6 mm olarak gösterilir.",
+  "specs": {
+   "w": 7,
+   "h": 13,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L18",
+  "category": "led",
+  "tr_title": "7X13 Kanatlı LED Profili",
+  "tr_description": "7 × 13 Kanatlı LED Profili, dar gövdesiyle küçük ölçekli gömme aydınlatma detaylarına uygun bir alüminyum modeldir. Y6284 kodlu kesitte kanatlar dâhil genişlik 17,4 mm, gövde dış genişliği 13,4 mm olarak gösterilir. Yan kanatlar, yüzeyde ince bir bitiş çerçevesi oluşturur.",
+  "specs": {
+   "w": 7,
+   "h": 13,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L19",
+  "category": "led",
+  "tr_title": "7X22 Kanatlı LED Profili",
+  "tr_description": "7 × 22 Kanatlı LED Profili, 7 mm kesit yüksekliğiyle sığ gömme aydınlatma detayları için değerlendirilen alüminyum bir modeldir. Y6122 kodlu profilin yan kanatları, yüzeyde açılan kanalın kenarlarına oturur. Dar gövde, raf ve mobilya çizgilerini ışıkla takip etmeye yardımcı olur.",
+  "specs": {
+   "w": 7,
+   "h": 22,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L20",
+  "category": "led",
+  "tr_title": "8X17 AVİZE LED PROFİLİ",
+  "tr_description": "8 × 17 Alüminyum Avize LED Profili, özel avize ve dekoratif aydınlatma tasarımlarında LED şeridi taşıyan kompakt bir alüminyum kesittir. Düz tabanlı gövde, çizgisel ışık bileşenlerinin tasarım içinde yerleşmesine yardımcı olur. Teknik çizimde dış genişlik 17 mm, yükseklik 8,6 mm olarak gösterilir.",
+  "specs": {
+   "w": 8,
+   "h": 17,
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L21",
+  "category": "led",
+  "tr_title": "Esnek Kapak",
+  "tr_description": "Esnek LED Profil Kapağı, uyumlu alüminyum LED profillerinin ışık açıklığını tamamlayan bükülebilir bir kapaktır. Buz beyazı yüzeyi, LED’in önünde ışığı dağıtan bir katman oluşturur. Esnek yapı, özellikle eğrisel hatlarda profil ile kapak çizgisinin birlikte ilerlemesini isteyen tasarımlarda değerlendirilir.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L22",
+  "category": "led",
+  "tr_title": "Fayans Dış Köşe LED Profili",
+  "tr_description": "Fayans Dış Köşe LED Profili, seramik kaplı duvarların dış köşelerinde hem köşe bitişi hem de çizgisel aydınlatma sağlayan alüminyum profildir. 10 mm model, kaplama kalınlığıyla birlikte uygulanır.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L23",
+  "category": "led",
+  "tr_title": "Fayans İç Köşe LED Profili",
+  "tr_description": "Fayans İç Köşe LED Profili, seramik kaplı iki yüzeyin birleşiminde ışıklı bir köşe detayı oluşturur. Y6287 kodlu modelde LED kanalı açılı bir kesitte yer alır; delikli kanatlar, profilin kaplama uygulamasıyla birlikte konumlandırılmasına yardımcı olur.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L24",
+  "category": "led",
+  "tr_title": "Köşe LED Profili",
+  "tr_description": "Alüminyum Köşe LED Profili, iki yüzeyin birleşiminde LED ışığını açılı bir doğrultuda konumlandırmak için kullanılır. Y6124 kodlu alüminyum model, üçgen biçimli dış kesiti ve ön kapak yuvasıyla raf, dolap ve benzeri iç mekân detaylarına uygundur. Işık yönü, profilin yerleşimiyle belirlenir.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L25",
+  "category": "led",
+  "tr_title": "LED'li Korniş Perdelik Profili",
+  "tr_description": "LED’li Korniş Perdelik Profili, perde rayı düzenini ve aydınlatma kanalını aynı alüminyum gövdede birleştirir. Y1575 kodlu model, tavan kenarında perde hattının ışıkla tamamlanmasını sağlar. Çok kanallı kesit, perde yerleşimi ile ışık açıklığının birlikte planlanmasına imkân verir.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L26",
+  "category": "led",
+  "tr_title": "Neon LED Kanalı",
+  "tr_description": "Alüminyum Neon LED Kanalı, uyumlu esnek neon aydınlatmanın düz bir hat üzerinde taşınması ve konumlandırılması için kullanılan alüminyum bir profildir. Y6235 kodlu kanalın yükseltilmiş yan duvarları, neon gövdesinin yerleşeceği bir yuva oluşturur. Seçim, neonun dış kesiti ve kanalın iç ölçüsü birlikte değerlendirilerek yapılır.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L27",
+  "category": "led",
+  "tr_title": "Polikarbon Kapak",
+  "tr_description": "Polikarbon LED Profil Kapağı, uyumlu alüminyum LED profillerinin ön yüzünde kullanılan ışık dağıtıcı bir kapaktır. Buz beyazı görünüm, LED şerit ile mekân arasında düzenli bir ışık yüzeyi oluşturur. Farklı ölçü seçenekleri, dar kanallardan geniş aydınlatma profillerine kadar çeşitli kesitlerle eşleştirilmek üzere değerlendirilir.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-L28",
+  "category": "led",
+  "tr_title": "Sıva Üstü Tavan LED Profili",
+  "tr_description": "Sıva Üstü Tavan LED Profili, tavan yüzeyine dışarıdan monte edilen alüminyum bir çizgisel aydınlatma profilidir. Kesit 40 × 18 mm ölçüsündedir; sıva altı uygulama ya da kanal açma gerektirmez.",
+  "specs": {
+   "w": 40,
+   "h": 18,
+   "len": 3000
+  },
+  "led": true
+ }
+]

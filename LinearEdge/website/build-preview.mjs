@@ -17,6 +17,7 @@ let n = 0;
 for (const f of walk(OUT)) {
   if (!f.endsWith('.html')) continue;
   let s = fs.readFileSync(f, 'utf8');
+  s = s.replace(/\bsrcset="([^"]*)"/g, (m, v) => `srcset="${v.split(',').map((x) => x.trim().replace(/^\/(?!\/)/, `${BASE}/`)).join(', ')}"`);
   s = s.replace(/\b(href|src|action)="\/(?!\/)/g, `$1="${BASE}/`)
     .replace(/":"\/(?=(el|en|de|fr|admin|assets)\/)/g, `":"${BASE}/`)
     .replace("location.replace('/'+", `location.replace('${BASE}/'+`)

@@ -1,5 +1,10 @@
 // Product colour & light preview
 (() => {
+  const main = document.getElementById('pmainImg');
+  document.querySelectorAll('.pthumb').forEach((b) => b.addEventListener('click', () => {
+    main.removeAttribute('srcset'); main.src = b.dataset.src; main.parentElement.href = b.dataset.src;
+    document.querySelectorAll('.pthumb').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+  }));
   const pv = document.querySelector('.pv');
   if (!pv) return;
   pv.querySelectorAll('.swatch').forEach((b) => b.addEventListener('click', () => {

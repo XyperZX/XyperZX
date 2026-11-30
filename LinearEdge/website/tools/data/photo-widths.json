@@ -1,0 +1,3507 @@
+{
+"app-ceiling": {
+"w": 1600,
+"h": 1000,
+"variants": {
+"app-ceiling.webp": 1600,
+"app-ceiling-400.webp": 400,
+"app-ceiling-800.webp": 800
+}
+},
+"app-corridor": {
+"w": 1600,
+"h": 1000,
+"variants": {
+"app-corridor.webp": 1600,
+"app-corridor-400.webp": 400,
+"app-corridor-800.webp": 800
+}
+},
+"app-stairs": {
+"w": 1600,
+"h": 1000,
+"variants": {
+"app-stairs.webp": 1600,
+"app-stairs-400.webp": 400,
+"app-stairs-800.webp": 800
+}
+},
+"cat-ceiling": {
+"w": 1100,
+"h": 1100,
+"variants": {
+"cat-ceiling.webp": 1100,
+"cat-ceiling-400.webp": 400,
+"cat-ceiling-800.webp": 800
+}
+},
+"cat-led": {
+"w": 1100,
+"h": 1100,
+"variants": {
+"cat-led.webp": 1100,
+"cat-led-400.webp": 400,
+"cat-led-800.webp": 800
+}
+},
+"cat-skirting": {
+"w": 1100,
+"h": 1100,
+"variants": {
+"cat-skirting.webp": 1100,
+"cat-skirting-400.webp": 400,
+"cat-skirting-800.webp": 800
+}
+},
+"cat-stairs": {
+"w": 1100,
+"h": 1100,
+"variants": {
+"cat-stairs.webp": 1100,
+"cat-stairs-400.webp": 400,
+"cat-stairs-800.webp": 800
+}
+},
+"factory": {
+"w": 2000,
+"h": 857,
+"variants": {
+"factory.webp": 2000,
+"factory-400.webp": 400,
+"factory-800.webp": 800
+}
+},
+"hero": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"hero.webp": 1200,
+"hero-400.webp": 400,
+"hero-800.webp": 800
+}
+},
+"product-le-c01-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c01-1.webp": 1200,
+"product-le-c01-1-400.webp": 400,
+"product-le-c01-1-800.webp": 800
+}
+},
+"product-le-c01-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c01-2.webp": 1200,
+"product-le-c01-2-400.webp": 400,
+"product-le-c01-2-800.webp": 800
+}
+},
+"product-le-c01-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c01-3.webp": 1200,
+"product-le-c01-3-400.webp": 400,
+"product-le-c01-3-800.webp": 800
+}
+},
+"product-le-c02-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c02-1.webp": 1200,
+"product-le-c02-1-400.webp": 400,
+"product-le-c02-1-800.webp": 800
+}
+},
+"product-le-c02-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c02-2.webp": 1200,
+"product-le-c02-2-400.webp": 400,
+"product-le-c02-2-800.webp": 800
+}
+},
+"product-le-c02-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c02-3.webp": 1200,
+"product-le-c02-3-400.webp": 400,
+"product-le-c02-3-800.webp": 800
+}
+},
+"product-le-c02-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c02-4.webp": 1200,
+"product-le-c02-4-400.webp": 400,
+"product-le-c02-4-800.webp": 800
+}
+},
+"product-le-c03-1": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c03-1.webp": 1080,
+"product-le-c03-1-400.webp": 400,
+"product-le-c03-1-800.webp": 800
+}
+},
+"product-le-c03-2": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c03-2.webp": 1080,
+"product-le-c03-2-400.webp": 400,
+"product-le-c03-2-800.webp": 800
+}
+},
+"product-le-c03-3": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c03-3.webp": 1080,
+"product-le-c03-3-400.webp": 400,
+"product-le-c03-3-800.webp": 800
+}
+},
+"product-le-c03-4": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c03-4.webp": 1080,
+"product-le-c03-4-400.webp": 400,
+"product-le-c03-4-800.webp": 800
+}
+},
+"product-le-c03-5": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c03-5.webp": 1080,
+"product-le-c03-5-400.webp": 400,
+"product-le-c03-5-800.webp": 800
+}
+},
+"product-le-c03-6": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c03-6.webp": 1080,
+"product-le-c03-6-400.webp": 400,
+"product-le-c03-6-800.webp": 800
+}
+},
+"product-le-c04-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c04-1.webp": 1200,
+"product-le-c04-1-400.webp": 400,
+"product-le-c04-1-800.webp": 800
+}
+},
+"product-le-c04-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c04-2.webp": 1200,
+"product-le-c04-2-400.webp": 400,
+"product-le-c04-2-800.webp": 800
+}
+},
+"product-le-c04-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c04-3.webp": 1200,
+"product-le-c04-3-400.webp": 400,
+"product-le-c04-3-800.webp": 800
+}
+},
+"product-le-c04-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c04-4.webp": 1200,
+"product-le-c04-4-400.webp": 400,
+"product-le-c04-4-800.webp": 800
+}
+},
+"product-le-c05-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c05-1.webp": 1200,
+"product-le-c05-1-400.webp": 400,
+"product-le-c05-1-800.webp": 800
+}
+},
+"product-le-c05-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c05-2.webp": 1200,
+"product-le-c05-2-400.webp": 400,
+"product-le-c05-2-800.webp": 800
+}
+},
+"product-le-c05-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c05-3.webp": 1200,
+"product-le-c05-3-400.webp": 400,
+"product-le-c05-3-800.webp": 800
+}
+},
+"product-le-c05-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c05-4.webp": 1200,
+"product-le-c05-4-400.webp": 400,
+"product-le-c05-4-800.webp": 800
+}
+},
+"product-le-c06-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c06-1.webp": 1200,
+"product-le-c06-1-400.webp": 400,
+"product-le-c06-1-800.webp": 800
+}
+},
+"product-le-c06-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c06-2.webp": 1200,
+"product-le-c06-2-400.webp": 400,
+"product-le-c06-2-800.webp": 800
+}
+},
+"product-le-c06-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c06-3.webp": 1200,
+"product-le-c06-3-400.webp": 400,
+"product-le-c06-3-800.webp": 800
+}
+},
+"product-le-c06-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c06-4.webp": 1200,
+"product-le-c06-4-400.webp": 400,
+"product-le-c06-4-800.webp": 800
+}
+},
+"product-le-c07-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c07-1.webp": 1200,
+"product-le-c07-1-400.webp": 400,
+"product-le-c07-1-800.webp": 800
+}
+},
+"product-le-c07-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c07-2.webp": 1200,
+"product-le-c07-2-400.webp": 400,
+"product-le-c07-2-800.webp": 800
+}
+},
+"product-le-c07-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c07-3.webp": 1200,
+"product-le-c07-3-400.webp": 400,
+"product-le-c07-3-800.webp": 800
+}
+},
+"product-le-c07-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c07-4.webp": 1200,
+"product-le-c07-4-400.webp": 400,
+"product-le-c07-4-800.webp": 800
+}
+},
+"product-le-c08-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c08-1.webp": 1200,
+"product-le-c08-1-400.webp": 400,
+"product-le-c08-1-800.webp": 800
+}
+},
+"product-le-c08-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c08-2.webp": 1200,
+"product-le-c08-2-400.webp": 400,
+"product-le-c08-2-800.webp": 800
+}
+},
+"product-le-c08-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c08-3.webp": 1200,
+"product-le-c08-3-400.webp": 400,
+"product-le-c08-3-800.webp": 800
+}
+},
+"product-le-c08-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c08-4.webp": 1200,
+"product-le-c08-4-400.webp": 400,
+"product-le-c08-4-800.webp": 800
+}
+},
+"product-le-c09-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c09-1.webp": 1200,
+"product-le-c09-1-400.webp": 400,
+"product-le-c09-1-800.webp": 800
+}
+},
+"product-le-c09-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c09-2.webp": 1200,
+"product-le-c09-2-400.webp": 400,
+"product-le-c09-2-800.webp": 800
+}
+},
+"product-le-c09-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c09-3.webp": 1200,
+"product-le-c09-3-400.webp": 400,
+"product-le-c09-3-800.webp": 800
+}
+},
+"product-le-c09-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c09-4.webp": 1200,
+"product-le-c09-4-400.webp": 400,
+"product-le-c09-4-800.webp": 800
+}
+},
+"product-le-c10-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c10-1.webp": 1200,
+"product-le-c10-1-400.webp": 400,
+"product-le-c10-1-800.webp": 800
+}
+},
+"product-le-c10-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c10-2.webp": 1200,
+"product-le-c10-2-400.webp": 400,
+"product-le-c10-2-800.webp": 800
+}
+},
+"product-le-c10-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c10-3.webp": 1200,
+"product-le-c10-3-400.webp": 400,
+"product-le-c10-3-800.webp": 800
+}
+},
+"product-le-c10-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c10-4.webp": 1200,
+"product-le-c10-4-400.webp": 400,
+"product-le-c10-4-800.webp": 800
+}
+},
+"product-le-c11-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c11-1.webp": 1200,
+"product-le-c11-1-400.webp": 400,
+"product-le-c11-1-800.webp": 800
+}
+},
+"product-le-c11-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c11-2.webp": 1200,
+"product-le-c11-2-400.webp": 400,
+"product-le-c11-2-800.webp": 800
+}
+},
+"product-le-c12-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c12-1.webp": 1200,
+"product-le-c12-1-400.webp": 400,
+"product-le-c12-1-800.webp": 800
+}
+},
+"product-le-c12-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c12-2.webp": 1200,
+"product-le-c12-2-400.webp": 400,
+"product-le-c12-2-800.webp": 800
+}
+},
+"product-le-c12-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c12-3.webp": 1200,
+"product-le-c12-3-400.webp": 400,
+"product-le-c12-3-800.webp": 800
+}
+},
+"product-le-c12-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c12-4.webp": 1200,
+"product-le-c12-4-400.webp": 400,
+"product-le-c12-4-800.webp": 800
+}
+},
+"product-le-c13-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c13-1.webp": 1200,
+"product-le-c13-1-400.webp": 400,
+"product-le-c13-1-800.webp": 800
+}
+},
+"product-le-c13-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c13-2.webp": 1200,
+"product-le-c13-2-400.webp": 400,
+"product-le-c13-2-800.webp": 800
+}
+},
+"product-le-c13-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c13-3.webp": 1200,
+"product-le-c13-3-400.webp": 400,
+"product-le-c13-3-800.webp": 800
+}
+},
+"product-le-c13-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c13-4.webp": 1200,
+"product-le-c13-4-400.webp": 400,
+"product-le-c13-4-800.webp": 800
+}
+},
+"product-le-c14-1": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c14-1.webp": 1080,
+"product-le-c14-1-400.webp": 400,
+"product-le-c14-1-800.webp": 800
+}
+},
+"product-le-c14-2": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c14-2.webp": 1080,
+"product-le-c14-2-400.webp": 400,
+"product-le-c14-2-800.webp": 800
+}
+},
+"product-le-c14-3": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c14-3.webp": 1080,
+"product-le-c14-3-400.webp": 400,
+"product-le-c14-3-800.webp": 800
+}
+},
+"product-le-c14-4": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-c14-4.webp": 1080,
+"product-le-c14-4-400.webp": 400,
+"product-le-c14-4-800.webp": 800
+}
+},
+"product-le-c15-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c15-1.webp": 1200,
+"product-le-c15-1-400.webp": 400,
+"product-le-c15-1-800.webp": 800
+}
+},
+"product-le-c15-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c15-2.webp": 1200,
+"product-le-c15-2-400.webp": 400,
+"product-le-c15-2-800.webp": 800
+}
+},
+"product-le-c15-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c15-3.webp": 1200,
+"product-le-c15-3-400.webp": 400,
+"product-le-c15-3-800.webp": 800
+}
+},
+"product-le-c15-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c15-4.webp": 1200,
+"product-le-c15-4-400.webp": 400,
+"product-le-c15-4-800.webp": 800
+}
+},
+"product-le-c16-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c16-1.webp": 1200,
+"product-le-c16-1-400.webp": 400,
+"product-le-c16-1-800.webp": 800
+}
+},
+"product-le-c16-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c16-2.webp": 1200,
+"product-le-c16-2-400.webp": 400,
+"product-le-c16-2-800.webp": 800
+}
+},
+"product-le-c16-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c16-3.webp": 1200,
+"product-le-c16-3-400.webp": 400,
+"product-le-c16-3-800.webp": 800
+}
+},
+"product-le-c16-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c16-4.webp": 1200,
+"product-le-c16-4-400.webp": 400,
+"product-le-c16-4-800.webp": 800
+}
+},
+"product-le-c17-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c17-1.webp": 1200,
+"product-le-c17-1-400.webp": 400,
+"product-le-c17-1-800.webp": 800
+}
+},
+"product-le-c17-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c17-2.webp": 1200,
+"product-le-c17-2-400.webp": 400,
+"product-le-c17-2-800.webp": 800
+}
+},
+"product-le-c17-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c17-3.webp": 1200,
+"product-le-c17-3-400.webp": 400,
+"product-le-c17-3-800.webp": 800
+}
+},
+"product-le-c17-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c17-4.webp": 1200,
+"product-le-c17-4-400.webp": 400,
+"product-le-c17-4-800.webp": 800
+}
+},
+"product-le-c18-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c18-1.webp": 1200,
+"product-le-c18-1-400.webp": 400,
+"product-le-c18-1-800.webp": 800
+}
+},
+"product-le-c18-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c18-2.webp": 1200,
+"product-le-c18-2-400.webp": 400,
+"product-le-c18-2-800.webp": 800
+}
+},
+"product-le-c18-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c18-3.webp": 1200,
+"product-le-c18-3-400.webp": 400,
+"product-le-c18-3-800.webp": 800
+}
+},
+"product-le-c18-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c18-4.webp": 1200,
+"product-le-c18-4-400.webp": 400,
+"product-le-c18-4-800.webp": 800
+}
+},
+"product-le-c19-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c19-1.webp": 1200,
+"product-le-c19-1-400.webp": 400,
+"product-le-c19-1-800.webp": 800
+}
+},
+"product-le-c19-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c19-2.webp": 1200,
+"product-le-c19-2-400.webp": 400,
+"product-le-c19-2-800.webp": 800
+}
+},
+"product-le-c19-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c19-3.webp": 1200,
+"product-le-c19-3-400.webp": 400,
+"product-le-c19-3-800.webp": 800
+}
+},
+"product-le-c19-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c19-4.webp": 1200,
+"product-le-c19-4-400.webp": 400,
+"product-le-c19-4-800.webp": 800
+}
+},
+"product-le-c20-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c20-1.webp": 1200,
+"product-le-c20-1-400.webp": 400,
+"product-le-c20-1-800.webp": 800
+}
+},
+"product-le-c20-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c20-2.webp": 1200,
+"product-le-c20-2-400.webp": 400,
+"product-le-c20-2-800.webp": 800
+}
+},
+"product-le-c20-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c20-3.webp": 1200,
+"product-le-c20-3-400.webp": 400,
+"product-le-c20-3-800.webp": 800
+}
+},
+"product-le-c20-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c20-4.webp": 1200,
+"product-le-c20-4-400.webp": 400,
+"product-le-c20-4-800.webp": 800
+}
+},
+"product-le-c21-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c21-1.webp": 1200,
+"product-le-c21-1-400.webp": 400,
+"product-le-c21-1-800.webp": 800
+}
+},
+"product-le-c21-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c21-2.webp": 1200,
+"product-le-c21-2-400.webp": 400,
+"product-le-c21-2-800.webp": 800
+}
+},
+"product-le-c21-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c21-3.webp": 1200,
+"product-le-c21-3-400.webp": 400,
+"product-le-c21-3-800.webp": 800
+}
+},
+"product-le-c21-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c21-4.webp": 1200,
+"product-le-c21-4-400.webp": 400,
+"product-le-c21-4-800.webp": 800
+}
+},
+"product-le-c22-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c22-1.webp": 1200,
+"product-le-c22-1-400.webp": 400,
+"product-le-c22-1-800.webp": 800
+}
+},
+"product-le-c22-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c22-2.webp": 1200,
+"product-le-c22-2-400.webp": 400,
+"product-le-c22-2-800.webp": 800
+}
+},
+"product-le-c22-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c22-3.webp": 1200,
+"product-le-c22-3-400.webp": 400,
+"product-le-c22-3-800.webp": 800
+}
+},
+"product-le-c22-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-c22-4.webp": 1200,
+"product-le-c22-4-400.webp": 400,
+"product-le-c22-4-800.webp": 800
+}
+},
+"product-le-cc-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-cc-1.webp": 1200,
+"product-le-cc-1-400.webp": 400,
+"product-le-cc-1-800.webp": 800
+}
+},
+"product-le-cc-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-cc-2.webp": 1200,
+"product-le-cc-2-400.webp": 400,
+"product-le-cc-2-800.webp": 800
+}
+},
+"product-le-cc-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-cc-3.webp": 1200,
+"product-le-cc-3-400.webp": 400,
+"product-le-cc-3-800.webp": 800
+}
+},
+"product-le-cc-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-cc-4.webp": 1200,
+"product-le-cc-4-400.webp": 400,
+"product-le-cc-4-800.webp": 800
+}
+},
+"product-le-hc-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-hc-1.webp": 1200,
+"product-le-hc-1-400.webp": 400,
+"product-le-hc-1-800.webp": 800
+}
+},
+"product-le-hc-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-hc-2.webp": 1200,
+"product-le-hc-2-400.webp": 400,
+"product-le-hc-2-800.webp": 800
+}
+},
+"product-le-hc-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-hc-3.webp": 1200,
+"product-le-hc-3-400.webp": 400,
+"product-le-hc-3-800.webp": 800
+}
+},
+"product-le-hc-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-hc-4.webp": 1200,
+"product-le-hc-4-400.webp": 400,
+"product-le-hc-4-800.webp": 800
+}
+},
+"product-le-l01-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l01-1.webp": 1200,
+"product-le-l01-1-400.webp": 400,
+"product-le-l01-1-800.webp": 800
+}
+},
+"product-le-l01-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l01-2.webp": 1200,
+"product-le-l01-2-400.webp": 400,
+"product-le-l01-2-800.webp": 800
+}
+},
+"product-le-l01-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l01-3.webp": 1200,
+"product-le-l01-3-400.webp": 400,
+"product-le-l01-3-800.webp": 800
+}
+},
+"product-le-l01-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l01-4.webp": 1200,
+"product-le-l01-4-400.webp": 400,
+"product-le-l01-4-800.webp": 800
+}
+},
+"product-le-l02-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l02-1.webp": 1200,
+"product-le-l02-1-400.webp": 400,
+"product-le-l02-1-800.webp": 800
+}
+},
+"product-le-l02-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l02-2.webp": 1200,
+"product-le-l02-2-400.webp": 400,
+"product-le-l02-2-800.webp": 800
+}
+},
+"product-le-l02-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l02-3.webp": 1200,
+"product-le-l02-3-400.webp": 400,
+"product-le-l02-3-800.webp": 800
+}
+},
+"product-le-l02-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l02-4.webp": 1200,
+"product-le-l02-4-400.webp": 400,
+"product-le-l02-4-800.webp": 800
+}
+},
+"product-le-l03-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l03-1.webp": 1200,
+"product-le-l03-1-400.webp": 400,
+"product-le-l03-1-800.webp": 800
+}
+},
+"product-le-l03-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l03-2.webp": 1200,
+"product-le-l03-2-400.webp": 400,
+"product-le-l03-2-800.webp": 800
+}
+},
+"product-le-l03-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l03-3.webp": 1200,
+"product-le-l03-3-400.webp": 400,
+"product-le-l03-3-800.webp": 800
+}
+},
+"product-le-l03-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l03-4.webp": 1200,
+"product-le-l03-4-400.webp": 400,
+"product-le-l03-4-800.webp": 800
+}
+},
+"product-le-l04-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l04-1.webp": 1200,
+"product-le-l04-1-400.webp": 400,
+"product-le-l04-1-800.webp": 800
+}
+},
+"product-le-l04-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l04-2.webp": 1200,
+"product-le-l04-2-400.webp": 400,
+"product-le-l04-2-800.webp": 800
+}
+},
+"product-le-l04-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l04-3.webp": 1200,
+"product-le-l04-3-400.webp": 400,
+"product-le-l04-3-800.webp": 800
+}
+},
+"product-le-l04-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l04-4.webp": 1200,
+"product-le-l04-4-400.webp": 400,
+"product-le-l04-4-800.webp": 800
+}
+},
+"product-le-l05-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l05-1.webp": 1200,
+"product-le-l05-1-400.webp": 400,
+"product-le-l05-1-800.webp": 800
+}
+},
+"product-le-l05-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l05-2.webp": 1200,
+"product-le-l05-2-400.webp": 400,
+"product-le-l05-2-800.webp": 800
+}
+},
+"product-le-l05-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l05-3.webp": 1200,
+"product-le-l05-3-400.webp": 400,
+"product-le-l05-3-800.webp": 800
+}
+},
+"product-le-l05-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l05-4.webp": 1200,
+"product-le-l05-4-400.webp": 400,
+"product-le-l05-4-800.webp": 800
+}
+},
+"product-le-l06-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l06-1.webp": 1200,
+"product-le-l06-1-400.webp": 400,
+"product-le-l06-1-800.webp": 800
+}
+},
+"product-le-l06-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l06-2.webp": 1200,
+"product-le-l06-2-400.webp": 400,
+"product-le-l06-2-800.webp": 800
+}
+},
+"product-le-l06-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l06-3.webp": 1200,
+"product-le-l06-3-400.webp": 400,
+"product-le-l06-3-800.webp": 800
+}
+},
+"product-le-l06-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l06-4.webp": 1200,
+"product-le-l06-4-400.webp": 400,
+"product-le-l06-4-800.webp": 800
+}
+},
+"product-le-l07-1": {
+"w": 1116,
+"h": 943,
+"variants": {
+"product-le-l07-1.webp": 1116,
+"product-le-l07-1-400.webp": 400,
+"product-le-l07-1-800.webp": 800
+}
+},
+"product-le-l07-2": {
+"w": 823,
+"h": 348,
+"variants": {
+"product-le-l07-2.webp": 823,
+"product-le-l07-2-400.webp": 400
+}
+},
+"product-le-l08-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l08-1.webp": 1200,
+"product-le-l08-1-400.webp": 400,
+"product-le-l08-1-800.webp": 800
+}
+},
+"product-le-l08-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l08-2.webp": 1200,
+"product-le-l08-2-400.webp": 400,
+"product-le-l08-2-800.webp": 800
+}
+},
+"product-le-l08-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l08-3.webp": 1200,
+"product-le-l08-3-400.webp": 400,
+"product-le-l08-3-800.webp": 800
+}
+},
+"product-le-l08-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l08-4.webp": 1200,
+"product-le-l08-4-400.webp": 400,
+"product-le-l08-4-800.webp": 800
+}
+},
+"product-le-l09-1": {
+"w": 1116,
+"h": 943,
+"variants": {
+"product-le-l09-1.webp": 1116,
+"product-le-l09-1-400.webp": 400,
+"product-le-l09-1-800.webp": 800
+}
+},
+"product-le-l09-2": {
+"w": 516,
+"h": 404,
+"variants": {
+"product-le-l09-2.webp": 516,
+"product-le-l09-2-400.webp": 400
+}
+},
+"product-le-l10-1": {
+"w": 1116,
+"h": 907,
+"variants": {
+"product-le-l10-1.webp": 1116,
+"product-le-l10-1-400.webp": 400,
+"product-le-l10-1-800.webp": 800
+}
+},
+"product-le-l10-2": {
+"w": 597,
+"h": 405,
+"variants": {
+"product-le-l10-2.webp": 597,
+"product-le-l10-2-400.webp": 400
+}
+},
+"product-le-l11-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l11-1.webp": 1200,
+"product-le-l11-1-400.webp": 400,
+"product-le-l11-1-800.webp": 800
+}
+},
+"product-le-l11-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l11-2.webp": 1200,
+"product-le-l11-2-400.webp": 400,
+"product-le-l11-2-800.webp": 800
+}
+},
+"product-le-l11-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l11-3.webp": 1200,
+"product-le-l11-3-400.webp": 400,
+"product-le-l11-3-800.webp": 800
+}
+},
+"product-le-l11-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l11-4.webp": 1200,
+"product-le-l11-4-400.webp": 400,
+"product-le-l11-4-800.webp": 800
+}
+},
+"product-le-l12-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l12-1.webp": 1200,
+"product-le-l12-1-400.webp": 400,
+"product-le-l12-1-800.webp": 800
+}
+},
+"product-le-l12-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l12-2.webp": 1200,
+"product-le-l12-2-400.webp": 400,
+"product-le-l12-2-800.webp": 800
+}
+},
+"product-le-l12-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l12-3.webp": 1200,
+"product-le-l12-3-400.webp": 400,
+"product-le-l12-3-800.webp": 800
+}
+},
+"product-le-l12-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l12-4.webp": 1200,
+"product-le-l12-4-400.webp": 400,
+"product-le-l12-4-800.webp": 800
+}
+},
+"product-le-l13-1": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l13-1.webp": 1080,
+"product-le-l13-1-400.webp": 400,
+"product-le-l13-1-800.webp": 800
+}
+},
+"product-le-l13-2": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l13-2.webp": 1080,
+"product-le-l13-2-400.webp": 400,
+"product-le-l13-2-800.webp": 800
+}
+},
+"product-le-l13-3": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l13-3.webp": 1080,
+"product-le-l13-3-400.webp": 400,
+"product-le-l13-3-800.webp": 800
+}
+},
+"product-le-l13-4": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l13-4.webp": 1080,
+"product-le-l13-4-400.webp": 400,
+"product-le-l13-4-800.webp": 800
+}
+},
+"product-le-l14-1": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l14-1.webp": 1080,
+"product-le-l14-1-400.webp": 400,
+"product-le-l14-1-800.webp": 800
+}
+},
+"product-le-l14-2": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l14-2.webp": 1080,
+"product-le-l14-2-400.webp": 400,
+"product-le-l14-2-800.webp": 800
+}
+},
+"product-le-l14-3": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l14-3.webp": 1080,
+"product-le-l14-3-400.webp": 400,
+"product-le-l14-3-800.webp": 800
+}
+},
+"product-le-l14-4": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l14-4.webp": 1080,
+"product-le-l14-4-400.webp": 400,
+"product-le-l14-4-800.webp": 800
+}
+},
+"product-le-l14-5": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l14-5.webp": 1080,
+"product-le-l14-5-400.webp": 400,
+"product-le-l14-5-800.webp": 800
+}
+},
+"product-le-l14-6": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l14-6.webp": 1080,
+"product-le-l14-6-400.webp": 400,
+"product-le-l14-6-800.webp": 800
+}
+},
+"product-le-l15-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l15-1.webp": 1200,
+"product-le-l15-1-400.webp": 400,
+"product-le-l15-1-800.webp": 800
+}
+},
+"product-le-l15-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l15-2.webp": 1200,
+"product-le-l15-2-400.webp": 400,
+"product-le-l15-2-800.webp": 800
+}
+},
+"product-le-l15-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l15-3.webp": 1200,
+"product-le-l15-3-400.webp": 400,
+"product-le-l15-3-800.webp": 800
+}
+},
+"product-le-l15-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l15-4.webp": 1200,
+"product-le-l15-4-400.webp": 400,
+"product-le-l15-4-800.webp": 800
+}
+},
+"product-le-l16-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l16-1.webp": 1200,
+"product-le-l16-1-400.webp": 400,
+"product-le-l16-1-800.webp": 800
+}
+},
+"product-le-l16-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l16-2.webp": 1200,
+"product-le-l16-2-400.webp": 400,
+"product-le-l16-2-800.webp": 800
+}
+},
+"product-le-l16-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l16-3.webp": 1200,
+"product-le-l16-3-400.webp": 400,
+"product-le-l16-3-800.webp": 800
+}
+},
+"product-le-l16-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l16-4.webp": 1200,
+"product-le-l16-4-400.webp": 400,
+"product-le-l16-4-800.webp": 800
+}
+},
+"product-le-l17-1": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l17-1.webp": 1080,
+"product-le-l17-1-400.webp": 400,
+"product-le-l17-1-800.webp": 800
+}
+},
+"product-le-l17-2": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l17-2.webp": 1080,
+"product-le-l17-2-400.webp": 400,
+"product-le-l17-2-800.webp": 800
+}
+},
+"product-le-l17-3": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l17-3.webp": 1080,
+"product-le-l17-3-400.webp": 400,
+"product-le-l17-3-800.webp": 800
+}
+},
+"product-le-l17-4": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l17-4.webp": 1080,
+"product-le-l17-4-400.webp": 400,
+"product-le-l17-4-800.webp": 800
+}
+},
+"product-le-l18-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l18-1.webp": 1200,
+"product-le-l18-1-400.webp": 400,
+"product-le-l18-1-800.webp": 800
+}
+},
+"product-le-l18-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l18-2.webp": 1200,
+"product-le-l18-2-400.webp": 400,
+"product-le-l18-2-800.webp": 800
+}
+},
+"product-le-l18-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l18-3.webp": 1200,
+"product-le-l18-3-400.webp": 400,
+"product-le-l18-3-800.webp": 800
+}
+},
+"product-le-l18-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l18-4.webp": 1200,
+"product-le-l18-4-400.webp": 400,
+"product-le-l18-4-800.webp": 800
+}
+},
+"product-le-l19-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l19-1.webp": 1200,
+"product-le-l19-1-400.webp": 400,
+"product-le-l19-1-800.webp": 800
+}
+},
+"product-le-l19-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l19-2.webp": 1200,
+"product-le-l19-2-400.webp": 400,
+"product-le-l19-2-800.webp": 800
+}
+},
+"product-le-l19-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l19-3.webp": 1200,
+"product-le-l19-3-400.webp": 400,
+"product-le-l19-3-800.webp": 800
+}
+},
+"product-le-l19-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l19-4.webp": 1200,
+"product-le-l19-4-400.webp": 400,
+"product-le-l19-4-800.webp": 800
+}
+},
+"product-le-l20-1": {
+"w": 1200,
+"h": 1026,
+"variants": {
+"product-le-l20-1.webp": 1200,
+"product-le-l20-1-400.webp": 400,
+"product-le-l20-1-800.webp": 800
+}
+},
+"product-le-l20-2": {
+"w": 841,
+"h": 572,
+"variants": {
+"product-le-l20-2.webp": 841,
+"product-le-l20-2-400.webp": 400
+}
+},
+"product-le-l21-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l21-1.webp": 1200,
+"product-le-l21-1-400.webp": 400,
+"product-le-l21-1-800.webp": 800
+}
+},
+"product-le-l22-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l22-1.webp": 1200,
+"product-le-l22-1-400.webp": 400,
+"product-le-l22-1-800.webp": 800
+}
+},
+"product-le-l22-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l22-2.webp": 1200,
+"product-le-l22-2-400.webp": 400,
+"product-le-l22-2-800.webp": 800
+}
+},
+"product-le-l22-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l22-3.webp": 1200,
+"product-le-l22-3-400.webp": 400,
+"product-le-l22-3-800.webp": 800
+}
+},
+"product-le-l22-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l22-4.webp": 1200,
+"product-le-l22-4-400.webp": 400,
+"product-le-l22-4-800.webp": 800
+}
+},
+"product-le-l23-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l23-1.webp": 1200,
+"product-le-l23-1-400.webp": 400,
+"product-le-l23-1-800.webp": 800
+}
+},
+"product-le-l23-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l23-2.webp": 1200,
+"product-le-l23-2-400.webp": 400,
+"product-le-l23-2-800.webp": 800
+}
+},
+"product-le-l23-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l23-3.webp": 1200,
+"product-le-l23-3-400.webp": 400,
+"product-le-l23-3-800.webp": 800
+}
+},
+"product-le-l23-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l23-4.webp": 1200,
+"product-le-l23-4-400.webp": 400,
+"product-le-l23-4-800.webp": 800
+}
+},
+"product-le-l24-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l24-1.webp": 1200,
+"product-le-l24-1-400.webp": 400,
+"product-le-l24-1-800.webp": 800
+}
+},
+"product-le-l24-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l24-2.webp": 1200,
+"product-le-l24-2-400.webp": 400,
+"product-le-l24-2-800.webp": 800
+}
+},
+"product-le-l24-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l24-3.webp": 1200,
+"product-le-l24-3-400.webp": 400,
+"product-le-l24-3-800.webp": 800
+}
+},
+"product-le-l24-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l24-4.webp": 1200,
+"product-le-l24-4-400.webp": 400,
+"product-le-l24-4-800.webp": 800
+}
+},
+"product-le-l25-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l25-1.webp": 1200,
+"product-le-l25-1-400.webp": 400,
+"product-le-l25-1-800.webp": 800
+}
+},
+"product-le-l25-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l25-2.webp": 1200,
+"product-le-l25-2-400.webp": 400,
+"product-le-l25-2-800.webp": 800
+}
+},
+"product-le-l25-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l25-3.webp": 1200,
+"product-le-l25-3-400.webp": 400,
+"product-le-l25-3-800.webp": 800
+}
+},
+"product-le-l26-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l26-1.webp": 1200,
+"product-le-l26-1-400.webp": 400,
+"product-le-l26-1-800.webp": 800
+}
+},
+"product-le-l26-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l26-2.webp": 1200,
+"product-le-l26-2-400.webp": 400,
+"product-le-l26-2-800.webp": 800
+}
+},
+"product-le-l26-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l26-3.webp": 1200,
+"product-le-l26-3-400.webp": 400,
+"product-le-l26-3-800.webp": 800
+}
+},
+"product-le-l26-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l26-4.webp": 1200,
+"product-le-l26-4-400.webp": 400,
+"product-le-l26-4-800.webp": 800
+}
+},
+"product-le-l27-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-l27-1.webp": 1200,
+"product-le-l27-1-400.webp": 400,
+"product-le-l27-1-800.webp": 800
+}
+},
+"product-le-l28-1": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l28-1.webp": 1080,
+"product-le-l28-1-400.webp": 400,
+"product-le-l28-1-800.webp": 800
+}
+},
+"product-le-l28-2": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l28-2.webp": 1080,
+"product-le-l28-2-400.webp": 400,
+"product-le-l28-2-800.webp": 800
+}
+},
+"product-le-l28-3": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l28-3.webp": 1080,
+"product-le-l28-3-400.webp": 400,
+"product-le-l28-3-800.webp": 800
+}
+},
+"product-le-l28-4": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l28-4.webp": 1080,
+"product-le-l28-4-400.webp": 400,
+"product-le-l28-4-800.webp": 800
+}
+},
+"product-le-l28-5": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l28-5.webp": 1080,
+"product-le-l28-5-400.webp": 400,
+"product-le-l28-5-800.webp": 800
+}
+},
+"product-le-l28-6": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-l28-6.webp": 1080,
+"product-le-l28-6-400.webp": 400,
+"product-le-l28-6-800.webp": 800
+}
+},
+"product-le-s01-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s01-1.webp": 1200,
+"product-le-s01-1-400.webp": 400,
+"product-le-s01-1-800.webp": 800
+}
+},
+"product-le-s01-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s01-2.webp": 1200,
+"product-le-s01-2-400.webp": 400,
+"product-le-s01-2-800.webp": 800
+}
+},
+"product-le-s01-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s01-3.webp": 1200,
+"product-le-s01-3-400.webp": 400,
+"product-le-s01-3-800.webp": 800
+}
+},
+"product-le-s01-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s01-4.webp": 1200,
+"product-le-s01-4-400.webp": 400,
+"product-le-s01-4-800.webp": 800
+}
+},
+"product-le-s01-5": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s01-5.webp": 1200,
+"product-le-s01-5-400.webp": 400,
+"product-le-s01-5-800.webp": 800
+}
+},
+"product-le-s01-6": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s01-6.webp": 1200,
+"product-le-s01-6-400.webp": 400,
+"product-le-s01-6-800.webp": 800
+}
+},
+"product-le-s02-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s02-1.webp": 1200,
+"product-le-s02-1-400.webp": 400,
+"product-le-s02-1-800.webp": 800
+}
+},
+"product-le-s02-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s02-2.webp": 1200,
+"product-le-s02-2-400.webp": 400,
+"product-le-s02-2-800.webp": 800
+}
+},
+"product-le-s02-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s02-3.webp": 1200,
+"product-le-s02-3-400.webp": 400,
+"product-le-s02-3-800.webp": 800
+}
+},
+"product-le-s02-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s02-4.webp": 1200,
+"product-le-s02-4-400.webp": 400,
+"product-le-s02-4-800.webp": 800
+}
+},
+"product-le-s02-5": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s02-5.webp": 1200,
+"product-le-s02-5-400.webp": 400,
+"product-le-s02-5-800.webp": 800
+}
+},
+"product-le-s02-6": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s02-6.webp": 1200,
+"product-le-s02-6-400.webp": 400,
+"product-le-s02-6-800.webp": 800
+}
+},
+"product-le-s03-1": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-s03-1.webp": 800,
+"product-le-s03-1-400.webp": 400
+}
+},
+"product-le-s03-2": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-s03-2.webp": 800,
+"product-le-s03-2-400.webp": 400
+}
+},
+"product-le-s03-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s03-3.webp": 1200,
+"product-le-s03-3-400.webp": 400,
+"product-le-s03-3-800.webp": 800
+}
+},
+"product-le-s03-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s03-4.webp": 1200,
+"product-le-s03-4-400.webp": 400,
+"product-le-s03-4-800.webp": 800
+}
+},
+"product-le-s04-1": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-s04-1.webp": 800,
+"product-le-s04-1-400.webp": 400
+}
+},
+"product-le-s04-2": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-s04-2.webp": 800,
+"product-le-s04-2-400.webp": 400
+}
+},
+"product-le-s04-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s04-3.webp": 1200,
+"product-le-s04-3-400.webp": 400,
+"product-le-s04-3-800.webp": 800
+}
+},
+"product-le-s04-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s04-4.webp": 1200,
+"product-le-s04-4-400.webp": 400,
+"product-le-s04-4-800.webp": 800
+}
+},
+"product-le-s05-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s05-1.webp": 1200,
+"product-le-s05-1-400.webp": 400,
+"product-le-s05-1-800.webp": 800
+}
+},
+"product-le-s05-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s05-2.webp": 1200,
+"product-le-s05-2-400.webp": 400,
+"product-le-s05-2-800.webp": 800
+}
+},
+"product-le-s05-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s05-3.webp": 1200,
+"product-le-s05-3-400.webp": 400,
+"product-le-s05-3-800.webp": 800
+}
+},
+"product-le-s05-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s05-4.webp": 1200,
+"product-le-s05-4-400.webp": 400,
+"product-le-s05-4-800.webp": 800
+}
+},
+"product-le-s06-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s06-1.webp": 1200,
+"product-le-s06-1-400.webp": 400,
+"product-le-s06-1-800.webp": 800
+}
+},
+"product-le-s06-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s06-2.webp": 1200,
+"product-le-s06-2-400.webp": 400,
+"product-le-s06-2-800.webp": 800
+}
+},
+"product-le-s06-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s06-3.webp": 1200,
+"product-le-s06-3-400.webp": 400,
+"product-le-s06-3-800.webp": 800
+}
+},
+"product-le-s06-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s06-4.webp": 1200,
+"product-le-s06-4-400.webp": 400,
+"product-le-s06-4-800.webp": 800
+}
+},
+"product-le-s07-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s07-1.webp": 1200,
+"product-le-s07-1-400.webp": 400,
+"product-le-s07-1-800.webp": 800
+}
+},
+"product-le-s07-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s07-2.webp": 1200,
+"product-le-s07-2-400.webp": 400,
+"product-le-s07-2-800.webp": 800
+}
+},
+"product-le-s07-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s07-3.webp": 1200,
+"product-le-s07-3-400.webp": 400,
+"product-le-s07-3-800.webp": 800
+}
+},
+"product-le-s07-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s07-4.webp": 1200,
+"product-le-s07-4-400.webp": 400,
+"product-le-s07-4-800.webp": 800
+}
+},
+"product-le-s08-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s08-1.webp": 1200,
+"product-le-s08-1-400.webp": 400,
+"product-le-s08-1-800.webp": 800
+}
+},
+"product-le-s08-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s08-2.webp": 1200,
+"product-le-s08-2-400.webp": 400,
+"product-le-s08-2-800.webp": 800
+}
+},
+"product-le-s08-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s08-3.webp": 1200,
+"product-le-s08-3-400.webp": 400,
+"product-le-s08-3-800.webp": 800
+}
+},
+"product-le-s08-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s08-4.webp": 1200,
+"product-le-s08-4-400.webp": 400,
+"product-le-s08-4-800.webp": 800
+}
+},
+"product-le-s08-5": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-s08-5.webp": 1200,
+"product-le-s08-5-400.webp": 400,
+"product-le-s08-5-800.webp": 800
+}
+},
+"product-le-sg10-1": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-sg10-1.webp": 1080,
+"product-le-sg10-1-400.webp": 400,
+"product-le-sg10-1-800.webp": 800
+}
+},
+"product-le-sg10-2": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-sg10-2.webp": 1080,
+"product-le-sg10-2-400.webp": 400,
+"product-le-sg10-2-800.webp": 800
+}
+},
+"product-le-sg10-3": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-sg10-3.webp": 1080,
+"product-le-sg10-3-400.webp": 400,
+"product-le-sg10-3-800.webp": 800
+}
+},
+"product-le-sg10-4": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-sg10-4.webp": 1080,
+"product-le-sg10-4-400.webp": 400,
+"product-le-sg10-4-800.webp": 800
+}
+},
+"product-le-sg10-5": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-sg10-5.webp": 1080,
+"product-le-sg10-5-400.webp": 400,
+"product-le-sg10-5-800.webp": 800
+}
+},
+"product-le-sg10-6": {
+"w": 1080,
+"h": 1080,
+"variants": {
+"product-le-sg10-6.webp": 1080,
+"product-le-sg10-6-400.webp": 400,
+"product-le-sg10-6-800.webp": 800
+}
+},
+"product-le-sg10l-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sg10l-1.webp": 1200,
+"product-le-sg10l-1-400.webp": 400,
+"product-le-sg10l-1-800.webp": 800
+}
+},
+"product-le-sg10l-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sg10l-2.webp": 1200,
+"product-le-sg10l-2-400.webp": 400,
+"product-le-sg10l-2-800.webp": 800
+}
+},
+"product-le-sg10l-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sg10l-3.webp": 1200,
+"product-le-sg10l-3-400.webp": 400,
+"product-le-sg10l-3-800.webp": 800
+}
+},
+"product-le-sg10l-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sg10l-4.webp": 1200,
+"product-le-sg10l-4-400.webp": 400,
+"product-le-sg10l-4-800.webp": 800
+}
+},
+"product-le-sg10l-5": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sg10l-5.webp": 1200,
+"product-le-sg10l-5-400.webp": 400,
+"product-le-sg10l-5-800.webp": 800
+}
+},
+"product-le-sk100-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk100-1.webp": 1200,
+"product-le-sk100-1-400.webp": 400,
+"product-le-sk100-1-800.webp": 800
+}
+},
+"product-le-sk100-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk100-2.webp": 1200,
+"product-le-sk100-2-400.webp": 400,
+"product-le-sk100-2-800.webp": 800
+}
+},
+"product-le-sk100-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk100-3.webp": 1200,
+"product-le-sk100-3-400.webp": 400,
+"product-le-sk100-3-800.webp": 800
+}
+},
+"product-le-sk100-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk100-4.webp": 1200,
+"product-le-sk100-4-400.webp": 400,
+"product-le-sk100-4-800.webp": 800
+}
+},
+"product-le-sk100-5": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk100-5.webp": 1200,
+"product-le-sk100-5-400.webp": 400,
+"product-le-sk100-5-800.webp": 800
+}
+},
+"product-le-sk100-6": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk100-6.webp": 1200,
+"product-le-sk100-6-400.webp": 400,
+"product-le-sk100-6-800.webp": 800
+}
+},
+"product-le-sk60o-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk60o-1.webp": 1200,
+"product-le-sk60o-1-400.webp": 400,
+"product-le-sk60o-1-800.webp": 800
+}
+},
+"product-le-sk60o-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk60o-2.webp": 1200,
+"product-le-sk60o-2-400.webp": 400,
+"product-le-sk60o-2-800.webp": 800
+}
+},
+"product-le-sk60o-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk60o-3.webp": 1200,
+"product-le-sk60o-3-400.webp": 400,
+"product-le-sk60o-3-800.webp": 800
+}
+},
+"product-le-sk60o-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk60o-4.webp": 1200,
+"product-le-sk60o-4-400.webp": 400,
+"product-le-sk60o-4-800.webp": 800
+}
+},
+"product-le-sk60o-5": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk60o-5.webp": 1200,
+"product-le-sk60o-5-400.webp": 400,
+"product-le-sk60o-5-800.webp": 800
+}
+},
+"product-le-sk80-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk80-1.webp": 1200,
+"product-le-sk80-1-400.webp": 400,
+"product-le-sk80-1-800.webp": 800
+}
+},
+"product-le-sk80-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk80-2.webp": 1200,
+"product-le-sk80-2-400.webp": 400,
+"product-le-sk80-2-800.webp": 800
+}
+},
+"product-le-sk80-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk80-3.webp": 1200,
+"product-le-sk80-3-400.webp": 400,
+"product-le-sk80-3-800.webp": 800
+}
+},
+"product-le-sk80-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk80-4.webp": 1200,
+"product-le-sk80-4-400.webp": 400,
+"product-le-sk80-4-800.webp": 800
+}
+},
+"product-le-sk80-5": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk80-5.webp": 1200,
+"product-le-sk80-5-400.webp": 400,
+"product-le-sk80-5-800.webp": 800
+}
+},
+"product-le-sk80-6": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk80-6.webp": 1200,
+"product-le-sk80-6-400.webp": 400,
+"product-le-sk80-6-800.webp": 800
+}
+},
+"product-le-sk80r-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk80r-1.webp": 1200,
+"product-le-sk80r-1-400.webp": 400,
+"product-le-sk80r-1-800.webp": 800
+}
+},
+"product-le-sk80r-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk80r-2.webp": 1200,
+"product-le-sk80r-2-400.webp": 400,
+"product-le-sk80r-2-800.webp": 800
+}
+},
+"product-le-sk80r-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sk80r-3.webp": 1200,
+"product-le-sk80r-3-400.webp": 400,
+"product-le-sk80r-3-800.webp": 800
+}
+},
+"product-le-sl15-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sl15-1.webp": 1200,
+"product-le-sl15-1-400.webp": 400,
+"product-le-sl15-1-800.webp": 800
+}
+},
+"product-le-sl15-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sl15-2.webp": 1200,
+"product-le-sl15-2-400.webp": 400,
+"product-le-sl15-2-800.webp": 800
+}
+},
+"product-le-sl15-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sl15-3.webp": 1200,
+"product-le-sl15-3-400.webp": 400,
+"product-le-sl15-3-800.webp": 800
+}
+},
+"product-le-sl15-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sl15-4.webp": 1200,
+"product-le-sl15-4-400.webp": 400,
+"product-le-sl15-4-800.webp": 800
+}
+},
+"product-le-st25-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-st25-1.webp": 1200,
+"product-le-st25-1-400.webp": 400,
+"product-le-st25-1-800.webp": 800
+}
+},
+"product-le-st25-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-st25-2.webp": 1200,
+"product-le-st25-2-400.webp": 400,
+"product-le-st25-2-800.webp": 800
+}
+},
+"product-le-st25-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-st25-3.webp": 1200,
+"product-le-st25-3-400.webp": 400,
+"product-le-st25-3-800.webp": 800
+}
+},
+"product-le-st25-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-st25-4.webp": 1200,
+"product-le-st25-4-400.webp": 400,
+"product-le-st25-4-800.webp": 800
+}
+},
+"product-le-st65-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-st65-1.webp": 1200,
+"product-le-st65-1-400.webp": 400,
+"product-le-st65-1-800.webp": 800
+}
+},
+"product-le-st65-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-st65-2.webp": 1200,
+"product-le-st65-2-400.webp": 400,
+"product-le-st65-2-800.webp": 800
+}
+},
+"product-le-st65-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-st65-3.webp": 1200,
+"product-le-st65-3-400.webp": 400,
+"product-le-st65-3-800.webp": 800
+}
+},
+"product-le-st65-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-st65-4.webp": 1200,
+"product-le-st65-4-400.webp": 400,
+"product-le-st65-4-800.webp": 800
+}
+},
+"product-le-sta-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sta-1.webp": 1200,
+"product-le-sta-1-400.webp": 400,
+"product-le-sta-1-800.webp": 800
+}
+},
+"product-le-sta-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-sta-2.webp": 1200,
+"product-le-sta-2-400.webp": 400,
+"product-le-sta-2-800.webp": 800
+}
+},
+"product-le-t01-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t01-1.webp": 1200,
+"product-le-t01-1-400.webp": 400,
+"product-le-t01-1-800.webp": 800
+}
+},
+"product-le-t01-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t01-2.webp": 1200,
+"product-le-t01-2-400.webp": 400,
+"product-le-t01-2-800.webp": 800
+}
+},
+"product-le-t01-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t01-3.webp": 1200,
+"product-le-t01-3-400.webp": 400,
+"product-le-t01-3-800.webp": 800
+}
+},
+"product-le-t01-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t01-4.webp": 1200,
+"product-le-t01-4-400.webp": 400,
+"product-le-t01-4-800.webp": 800
+}
+},
+"product-le-t02-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t02-1.webp": 1200,
+"product-le-t02-1-400.webp": 400,
+"product-le-t02-1-800.webp": 800
+}
+},
+"product-le-t02-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t02-2.webp": 1200,
+"product-le-t02-2-400.webp": 400,
+"product-le-t02-2-800.webp": 800
+}
+},
+"product-le-t02-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t02-3.webp": 1200,
+"product-le-t02-3-400.webp": 400,
+"product-le-t02-3-800.webp": 800
+}
+},
+"product-le-t02-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t02-4.webp": 1200,
+"product-le-t02-4-400.webp": 400,
+"product-le-t02-4-800.webp": 800
+}
+},
+"product-le-t03-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t03-1.webp": 1200,
+"product-le-t03-1-400.webp": 400,
+"product-le-t03-1-800.webp": 800
+}
+},
+"product-le-t03-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t03-2.webp": 1200,
+"product-le-t03-2-400.webp": 400,
+"product-le-t03-2-800.webp": 800
+}
+},
+"product-le-t03-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t03-3.webp": 1200,
+"product-le-t03-3-400.webp": 400,
+"product-le-t03-3-800.webp": 800
+}
+},
+"product-le-t03-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t03-4.webp": 1200,
+"product-le-t03-4-400.webp": 400,
+"product-le-t03-4-800.webp": 800
+}
+},
+"product-le-t04-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t04-1.webp": 1200,
+"product-le-t04-1-400.webp": 400,
+"product-le-t04-1-800.webp": 800
+}
+},
+"product-le-t04-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t04-2.webp": 1200,
+"product-le-t04-2-400.webp": 400,
+"product-le-t04-2-800.webp": 800
+}
+},
+"product-le-t04-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t04-3.webp": 1200,
+"product-le-t04-3-400.webp": 400,
+"product-le-t04-3-800.webp": 800
+}
+},
+"product-le-t04-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t04-4.webp": 1200,
+"product-le-t04-4-400.webp": 400,
+"product-le-t04-4-800.webp": 800
+}
+},
+"product-le-t05-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t05-1.webp": 1200,
+"product-le-t05-1-400.webp": 400,
+"product-le-t05-1-800.webp": 800
+}
+},
+"product-le-t05-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t05-2.webp": 1200,
+"product-le-t05-2-400.webp": 400,
+"product-le-t05-2-800.webp": 800
+}
+},
+"product-le-t06-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t06-1.webp": 1200,
+"product-le-t06-1-400.webp": 400,
+"product-le-t06-1-800.webp": 800
+}
+},
+"product-le-t06-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t06-2.webp": 1200,
+"product-le-t06-2-400.webp": 400,
+"product-le-t06-2-800.webp": 800
+}
+},
+"product-le-t07-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t07-1.webp": 1200,
+"product-le-t07-1-400.webp": 400,
+"product-le-t07-1-800.webp": 800
+}
+},
+"product-le-t07-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t07-2.webp": 1200,
+"product-le-t07-2-400.webp": 400,
+"product-le-t07-2-800.webp": 800
+}
+},
+"product-le-t08-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t08-1.webp": 1200,
+"product-le-t08-1-400.webp": 400,
+"product-le-t08-1-800.webp": 800
+}
+},
+"product-le-t08-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t08-2.webp": 1200,
+"product-le-t08-2-400.webp": 400,
+"product-le-t08-2-800.webp": 800
+}
+},
+"product-le-t09-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t09-1.webp": 1200,
+"product-le-t09-1-400.webp": 400,
+"product-le-t09-1-800.webp": 800
+}
+},
+"product-le-t09-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t09-2.webp": 1200,
+"product-le-t09-2-400.webp": 400,
+"product-le-t09-2-800.webp": 800
+}
+},
+"product-le-t09-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t09-3.webp": 1200,
+"product-le-t09-3-400.webp": 400,
+"product-le-t09-3-800.webp": 800
+}
+},
+"product-le-t09-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t09-4.webp": 1200,
+"product-le-t09-4-400.webp": 400,
+"product-le-t09-4-800.webp": 800
+}
+},
+"product-le-t11-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t11-1.webp": 1200,
+"product-le-t11-1-400.webp": 400,
+"product-le-t11-1-800.webp": 800
+}
+},
+"product-le-t11-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t11-2.webp": 1200,
+"product-le-t11-2-400.webp": 400,
+"product-le-t11-2-800.webp": 800
+}
+},
+"product-le-t11-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t11-3.webp": 1200,
+"product-le-t11-3-400.webp": 400,
+"product-le-t11-3-800.webp": 800
+}
+},
+"product-le-t11-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t11-4.webp": 1200,
+"product-le-t11-4-400.webp": 400,
+"product-le-t11-4-800.webp": 800
+}
+},
+"product-le-t12-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t12-1.webp": 1200,
+"product-le-t12-1-400.webp": 400,
+"product-le-t12-1-800.webp": 800
+}
+},
+"product-le-t12-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t12-2.webp": 1200,
+"product-le-t12-2-400.webp": 400,
+"product-le-t12-2-800.webp": 800
+}
+},
+"product-le-t12-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t12-3.webp": 1200,
+"product-le-t12-3-400.webp": 400,
+"product-le-t12-3-800.webp": 800
+}
+},
+"product-le-t12-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t12-4.webp": 1200,
+"product-le-t12-4-400.webp": 400,
+"product-le-t12-4-800.webp": 800
+}
+},
+"product-le-t13-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t13-1.webp": 1200,
+"product-le-t13-1-400.webp": 400,
+"product-le-t13-1-800.webp": 800
+}
+},
+"product-le-t13-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t13-2.webp": 1200,
+"product-le-t13-2-400.webp": 400,
+"product-le-t13-2-800.webp": 800
+}
+},
+"product-le-t13-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t13-3.webp": 1200,
+"product-le-t13-3-400.webp": 400,
+"product-le-t13-3-800.webp": 800
+}
+},
+"product-le-t13-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t13-4.webp": 1200,
+"product-le-t13-4-400.webp": 400,
+"product-le-t13-4-800.webp": 800
+}
+},
+"product-le-t14-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t14-1.webp": 1200,
+"product-le-t14-1-400.webp": 400,
+"product-le-t14-1-800.webp": 800
+}
+},
+"product-le-t14-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t14-2.webp": 1200,
+"product-le-t14-2-400.webp": 400,
+"product-le-t14-2-800.webp": 800
+}
+},
+"product-le-t14-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t14-3.webp": 1200,
+"product-le-t14-3-400.webp": 400,
+"product-le-t14-3-800.webp": 800
+}
+},
+"product-le-t14-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t14-4.webp": 1200,
+"product-le-t14-4-400.webp": 400,
+"product-le-t14-4-800.webp": 800
+}
+},
+"product-le-t15-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t15-1.webp": 1200,
+"product-le-t15-1-400.webp": 400,
+"product-le-t15-1-800.webp": 800
+}
+},
+"product-le-t15-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t15-2.webp": 1200,
+"product-le-t15-2-400.webp": 400,
+"product-le-t15-2-800.webp": 800
+}
+},
+"product-le-t15-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t15-3.webp": 1200,
+"product-le-t15-3-400.webp": 400,
+"product-le-t15-3-800.webp": 800
+}
+},
+"product-le-t15-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t15-4.webp": 1200,
+"product-le-t15-4-400.webp": 400,
+"product-le-t15-4-800.webp": 800
+}
+},
+"product-le-t16-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t16-1.webp": 1200,
+"product-le-t16-1-400.webp": 400,
+"product-le-t16-1-800.webp": 800
+}
+},
+"product-le-t16-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t16-2.webp": 1200,
+"product-le-t16-2-400.webp": 400,
+"product-le-t16-2-800.webp": 800
+}
+},
+"product-le-t16-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t16-3.webp": 1200,
+"product-le-t16-3-400.webp": 400,
+"product-le-t16-3-800.webp": 800
+}
+},
+"product-le-t16-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t16-4.webp": 1200,
+"product-le-t16-4-400.webp": 400,
+"product-le-t16-4-800.webp": 800
+}
+},
+"product-le-t17-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t17-1.webp": 1200,
+"product-le-t17-1-400.webp": 400,
+"product-le-t17-1-800.webp": 800
+}
+},
+"product-le-t17-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t17-2.webp": 1200,
+"product-le-t17-2-400.webp": 400,
+"product-le-t17-2-800.webp": 800
+}
+},
+"product-le-t17-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t17-3.webp": 1200,
+"product-le-t17-3-400.webp": 400,
+"product-le-t17-3-800.webp": 800
+}
+},
+"product-le-t17-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t17-4.webp": 1200,
+"product-le-t17-4-400.webp": 400,
+"product-le-t17-4-800.webp": 800
+}
+},
+"product-le-t18-1": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-t18-1.webp": 800,
+"product-le-t18-1-400.webp": 400
+}
+},
+"product-le-t18-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t18-2.webp": 1200,
+"product-le-t18-2-400.webp": 400,
+"product-le-t18-2-800.webp": 800
+}
+},
+"product-le-t18-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t18-3.webp": 1200,
+"product-le-t18-3-400.webp": 400,
+"product-le-t18-3-800.webp": 800
+}
+},
+"product-le-t19-1": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-t19-1.webp": 800,
+"product-le-t19-1-400.webp": 400
+}
+},
+"product-le-t19-2": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-t19-2.webp": 800,
+"product-le-t19-2-400.webp": 400
+}
+},
+"product-le-t19-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t19-3.webp": 1200,
+"product-le-t19-3-400.webp": 400,
+"product-le-t19-3-800.webp": 800
+}
+},
+"product-le-t19-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t19-4.webp": 1200,
+"product-le-t19-4-400.webp": 400,
+"product-le-t19-4-800.webp": 800
+}
+},
+"product-le-t20-1": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-t20-1.webp": 800,
+"product-le-t20-1-400.webp": 400
+}
+},
+"product-le-t20-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t20-2.webp": 1200,
+"product-le-t20-2-400.webp": 400,
+"product-le-t20-2-800.webp": 800
+}
+},
+"product-le-t20-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t20-3.webp": 1200,
+"product-le-t20-3-400.webp": 400,
+"product-le-t20-3-800.webp": 800
+}
+},
+"product-le-t21-1": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-t21-1.webp": 800,
+"product-le-t21-1-400.webp": 400
+}
+},
+"product-le-t21-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t21-2.webp": 1200,
+"product-le-t21-2-400.webp": 400,
+"product-le-t21-2-800.webp": 800
+}
+},
+"product-le-t21-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t21-3.webp": 1200,
+"product-le-t21-3-400.webp": 400,
+"product-le-t21-3-800.webp": 800
+}
+},
+"product-le-t22-1": {
+"w": 800,
+"h": 800,
+"variants": {
+"product-le-t22-1.webp": 800,
+"product-le-t22-1-400.webp": 400
+}
+},
+"product-le-t22-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t22-2.webp": 1200,
+"product-le-t22-2-400.webp": 400,
+"product-le-t22-2-800.webp": 800
+}
+},
+"product-le-t22-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t22-3.webp": 1200,
+"product-le-t22-3-400.webp": 400,
+"product-le-t22-3-800.webp": 800
+}
+},
+"product-le-t23-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t23-1.webp": 1200,
+"product-le-t23-1-400.webp": 400,
+"product-le-t23-1-800.webp": 800
+}
+},
+"product-le-t23-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t23-2.webp": 1200,
+"product-le-t23-2-400.webp": 400,
+"product-le-t23-2-800.webp": 800
+}
+},
+"product-le-t23-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t23-3.webp": 1200,
+"product-le-t23-3-400.webp": 400,
+"product-le-t23-3-800.webp": 800
+}
+},
+"product-le-t23-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t23-4.webp": 1200,
+"product-le-t23-4-400.webp": 400,
+"product-le-t23-4-800.webp": 800
+}
+},
+"product-le-t24-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t24-1.webp": 1200,
+"product-le-t24-1-400.webp": 400,
+"product-le-t24-1-800.webp": 800
+}
+},
+"product-le-t24-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t24-2.webp": 1200,
+"product-le-t24-2-400.webp": 400,
+"product-le-t24-2-800.webp": 800
+}
+},
+"product-le-t24-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t24-3.webp": 1200,
+"product-le-t24-3-400.webp": 400,
+"product-le-t24-3-800.webp": 800
+}
+},
+"product-le-t24-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t24-4.webp": 1200,
+"product-le-t24-4-400.webp": 400,
+"product-le-t24-4-800.webp": 800
+}
+},
+"product-le-t25-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t25-1.webp": 1200,
+"product-le-t25-1-400.webp": 400,
+"product-le-t25-1-800.webp": 800
+}
+},
+"product-le-t25-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t25-2.webp": 1200,
+"product-le-t25-2-400.webp": 400,
+"product-le-t25-2-800.webp": 800
+}
+},
+"product-le-t25-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t25-3.webp": 1200,
+"product-le-t25-3-400.webp": 400,
+"product-le-t25-3-800.webp": 800
+}
+},
+"product-le-t25-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-t25-4.webp": 1200,
+"product-le-t25-4-400.webp": 400,
+"product-le-t25-4-800.webp": 800
+}
+},
+"product-le-tl22-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl22-1.webp": 1200,
+"product-le-tl22-1-400.webp": 400,
+"product-le-tl22-1-800.webp": 800
+}
+},
+"product-le-tl22-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl22-2.webp": 1200,
+"product-le-tl22-2-400.webp": 400,
+"product-le-tl22-2-800.webp": 800
+}
+},
+"product-le-tl22-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl22-3.webp": 1200,
+"product-le-tl22-3-400.webp": 400,
+"product-le-tl22-3-800.webp": 800
+}
+},
+"product-le-tl22-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl22-4.webp": 1200,
+"product-le-tl22-4-400.webp": 400,
+"product-le-tl22-4-800.webp": 800
+}
+},
+"product-le-tl32-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl32-1.webp": 1200,
+"product-le-tl32-1-400.webp": 400,
+"product-le-tl32-1-800.webp": 800
+}
+},
+"product-le-tl32-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl32-2.webp": 1200,
+"product-le-tl32-2-400.webp": 400,
+"product-le-tl32-2-800.webp": 800
+}
+},
+"product-le-tl32-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl32-3.webp": 1200,
+"product-le-tl32-3-400.webp": 400,
+"product-le-tl32-3-800.webp": 800
+}
+},
+"product-le-tl32-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl32-4.webp": 1200,
+"product-le-tl32-4-400.webp": 400,
+"product-le-tl32-4-800.webp": 800
+}
+},
+"product-le-tl50-1": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl50-1.webp": 1200,
+"product-le-tl50-1-400.webp": 400,
+"product-le-tl50-1-800.webp": 800
+}
+},
+"product-le-tl50-2": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl50-2.webp": 1200,
+"product-le-tl50-2-400.webp": 400,
+"product-le-tl50-2-800.webp": 800
+}
+},
+"product-le-tl50-3": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl50-3.webp": 1200,
+"product-le-tl50-3-400.webp": 400,
+"product-le-tl50-3-800.webp": 800
+}
+},
+"product-le-tl50-4": {
+"w": 1200,
+"h": 1200,
+"variants": {
+"product-le-tl50-4.webp": 1200,
+"product-le-tl50-4-400.webp": 400,
+"product-le-tl50-4-800.webp": 800
+}
+},
+"step-01": {
+"w": 640,
+"h": 400,
+"variants": {
+"step-01.webp": 640,
+"step-01-400.webp": 400
+}
+},
+"step-02": {
+"w": 640,
+"h": 400,
+"variants": {
+"step-02.webp": 640,
+"step-02-400.webp": 400
+}
+},
+"step-03": {
+"w": 640,
+"h": 400,
+"variants": {
+"step-03.webp": 640,
+"step-03-400.webp": 400
+}
+},
+"step-04": {
+"w": 640,
+"h": 400,
+"variants": {
+"step-04.webp": 640,
+"step-04-400.webp": 400
+}
+},
+"step-05": {
+"w": 640,
+"h": 400,
+"variants": {
+"step-05.webp": 640,
+"step-05-400.webp": 400
+}
+},
+"step-06": {
+"w": 640,
+"h": 400,
+"variants": {
+"step-06.webp": 640,
+"step-06-400.webp": 400
+}
+},
+"step-07": {
+"w": 640,
+"h": 400,
+"variants": {
+"step-07.webp": 640,
+"step-07-400.webp": 400
+}
+},
+"step-08": {
+"w": 640,
+"h": 400,
+"variants": {
+"step-08.webp": 640,
+"step-08-400.webp": 400
+}
+},
+"step-09": {
+"w": 640,
+"h": 400,
+"variants": {
+"step-09.webp": 640,
+"step-09-400.webp": 400
+}
+}
+}

@@ -1,0 +1,394 @@
+{
+  "LE-L01": {
+    "name": {
+      "el": "Κανάλι LED 10×18",
+      "en": "LED channel 10×18",
+      "de": "LED-Kanalprofil 10×18",
+      "fr": "Profilé LED 10×18"
+    },
+    "desc": {
+      "el": "Επιφανειακό κανάλι αλουμινίου 18,4 × 10 mm χωρίς πτερύγια, για ράφια, ντουλάπια και διακοσμητικές επιφάνειες. Το κάλυμμα κρατά την ταινία LED σε καθαρή, ευθεία γραμμή.",
+      "en": "Surface-mounted 18.4 × 10 mm aluminium channel without wings, for shelves, cabinets and decorative surfaces. The cover keeps the LED strip in a clean, straight line.",
+      "de": "Aufbau-Alukanal 18,4 × 10 mm ohne Flügel für Regale, Schränke und dekorative Flächen. Die Abdeckung führt den LED-Streifen in einer sauberen, geraden Linie.",
+      "fr": "Profilé aluminium en applique de 18,4 × 10 mm sans ailettes, pour étagères, meubles et surfaces décoratives. Le diffuseur maintient le ruban LED en ligne droite et nette."
+    }
+  },
+  "LE-L02": {
+    "name": {
+      "el": "Χωνευτό προφίλ LED με πτερύγια 10×23",
+      "en": "Recessed winged LED profile 10×23",
+      "de": "Einbau-LED-Profil mit Flügeln 10×23",
+      "fr": "Profilé LED encastré à ailettes 10×23"
+    },
+    "desc": {
+      "el": "Χωνευτό προφίλ αλουμινίου με πλαϊνά πτερύγια που καλύπτουν τις άκρες της εγκοπής. Χαμηλό και φαρδύ, για γραμμικό φωτισμό σε έπιπλα και διακοσμητικές επιφάνειες.",
+      "en": "Recessed aluminium profile whose side wings neatly cover the edges of the groove. Low and wide, for linear lighting in furniture and decorative surfaces.",
+      "de": "Einbau-Aluprofil, dessen seitliche Flügel die Nutkanten sauber abdecken. Flach und breit, für Linienlicht in Möbeln und dekorativen Flächen.",
+      "fr": "Profilé aluminium encastré dont les ailettes latérales masquent les bords de la rainure. Bas et large, pour un éclairage linéaire dans le mobilier et les surfaces décoratives."
+    }
+  },
+  "LE-L03": {
+    "name": {
+      "el": "Χωνευτό προφίλ LED με πτερύγια 10×36",
+      "en": "Recessed winged LED profile 10×36",
+      "de": "Einbau-LED-Profil mit Flügeln 10×36",
+      "fr": "Profilé LED encastré à ailettes 10×36"
+    },
+    "desc": {
+      "el": "Χωνευτό προφίλ με φαρδιά πτερύγια και συνολικό πλάτος 36,2 mm, που πλαισιώνει τη γραμμή φωτός. Διατίθεται σε ακατέργαστο, ματ ή βαμμένο φινίρισμα για ταίριασμα με τη διακόσμηση.",
+      "en": "Recessed profile with wide wings and a 36.2 mm overall width that frames the line of light. Available raw, matt or painted to match the interior.",
+      "de": "Einbauprofil mit breiten Flügeln und 36,2 mm Gesamtbreite, das die Lichtlinie einrahmt. Erhältlich roh, matt oder lackiert, passend zum Interieur.",
+      "fr": "Profilé encastré à larges ailettes, 36,2 mm de largeur totale, qui encadre la ligne lumineuse. Disponible brut, mat ou laqué pour s’accorder au décor."
+    }
+  },
+  "LE-L04": {
+    "name": {
+      "el": "Χωνευτό προφίλ LED με πτερύγια 10×50",
+      "en": "Recessed winged LED profile 10×50",
+      "de": "Einbau-LED-Profil mit Flügeln 10×50",
+      "fr": "Profilé LED encastré à ailettes 10×50"
+    },
+    "desc": {
+      "el": "Φαρδύ χωνευτό προφίλ αλουμινίου με έντονα πτερύγια, για χωνευτές εφαρμογές που ζητούν πλατιά γραμμή φωτός. Τα πτερύγια δημιουργούν καθαρό πλαίσιο γύρω από το φως.",
+      "en": "Wide recessed aluminium profile with pronounced wings, for built-in applications that call for a broad line of light. The wings form a clean frame around it.",
+      "de": "Breites Einbau-Aluprofil mit markanten Flügeln für Anwendungen, die eine breite Lichtlinie verlangen. Die Flügel bilden einen sauberen Rahmen um das Licht.",
+      "fr": "Profilé aluminium encastré large à ailettes marquées, pour les poses qui demandent une ligne lumineuse généreuse. Les ailettes forment un cadre net autour de la lumière."
+    }
+  },
+  "LE-L05": {
+    "name": {
+      "el": "Κανάλι LED 12×18",
+      "en": "LED channel 12×18",
+      "de": "LED-Kanalprofil 12×18",
+      "fr": "Profilé LED 12×18"
+    },
+    "desc": {
+      "el": "Επιφανειακό κανάλι αλουμινίου 18,4 × 12,6 mm χωρίς πτερύγια, για καθαρή γραμμή LED πάνω σε κάθε επιφάνεια. Το ψηλότερο προφίλ δίνει περισσότερη ευελιξία στην τοποθέτηση της ταινίας και του καλύμματος.",
+      "en": "Surface-mounted 18.4 × 12.6 mm aluminium channel without wings for a clean LED line on any surface. The deeper section gives more room for strip and cover placement.",
+      "de": "Aufbau-Alukanal 18,4 × 12,6 mm ohne Flügel für eine saubere LED-Linie auf jeder Fläche. Der höhere Querschnitt bietet mehr Spielraum für Streifen und Abdeckung.",
+      "fr": "Profilé aluminium en applique de 18,4 × 12,6 mm sans ailettes, pour une ligne LED nette sur toute surface. Sa section plus haute laisse plus de marge pour le ruban et le diffuseur."
+    }
+  },
+  "LE-L06": {
+    "name": {
+      "el": "Χωνευτό προφίλ LED με πτερύγια 12×24",
+      "en": "Recessed winged LED profile 12×24",
+      "de": "Einbau-LED-Profil mit Flügeln 12×24",
+      "fr": "Profilé LED encastré à ailettes 12×24"
+    },
+    "desc": {
+      "el": "Χωνευτό προφίλ αλουμινίου: το σώμα μπαίνει στην εγκοπή και τα πτερύγια φινίρουν την επιφάνεια. Για χωνευτό γραμμικό φωτισμό σε έπιπλα και εσωτερικές λεπτομέρειες.",
+      "en": "Recessed aluminium profile: the body sits in the groove while the wings finish the surface. For flush linear lighting in furniture and interior details.",
+      "de": "Einbau-Aluprofil: Der Körper sitzt in der Nut, die Flügel schließen die Oberfläche sauber ab. Für bündiges Linienlicht in Möbeln und Innenausbaudetails.",
+      "fr": "Profilé aluminium encastré : le corps se loge dans la rainure, les ailettes assurent la finition. Pour un éclairage linéaire affleurant dans le mobilier et les détails intérieurs."
+    }
+  },
+  "LE-L07": {
+    "name": {
+      "el": "Κρεμαστό προφίλ LED διπλού καναλιού 12×38",
+      "en": "Twin-channel pendant LED profile 12×38",
+      "de": "Pendel-LED-Profil mit Doppelkanal 12×38",
+      "fr": "Profilé LED suspendu double canal 12×38"
+    },
+    "desc": {
+      "el": "Ενιαία διατομή αλουμινίου με δύο οβάλ κανάλια LED που φωτίζουν προς διαφορετικές κατευθύνσεις. Για κρεμαστά φωτιστικά και διακοσμητικά έργα φωτισμού κατά παραγγελία.",
+      "en": "A single aluminium section with two oval LED channels emitting in different directions. For custom pendant luminaires and decorative lighting projects.",
+      "de": "Ein Aluprofil mit zwei ovalen LED-Kanälen, die in unterschiedliche Richtungen abstrahlen. Für individuelle Pendelleuchten und dekorative Lichtprojekte.",
+      "fr": "Une seule section aluminium avec deux canaux LED ovales éclairant dans des directions différentes. Pour suspensions sur mesure et projets d’éclairage décoratif."
+    }
+  },
+  "LE-L08": {
+    "name": {
+      "el": "Χωνευτό προφίλ LED με πτερύγια 12×45",
+      "en": "Recessed winged LED profile 12×45",
+      "de": "Einbau-LED-Profil mit Flügeln 12×45",
+      "fr": "Profilé LED encastré à ailettes 12×45"
+    },
+    "desc": {
+      "el": "Χωνευτό προφίλ με σώμα 22 mm και φαρδιά πτερύγια που δίνουν έντονο πλαίσιο στη γραμμή φωτός. Ακατέργαστο, ματ ή βαμμένο, για ταίριασμα με τις γύρω επιφάνειες.",
+      "en": "Recessed profile with a 22 mm body and wide wings that give the line of light a bold frame. Raw, matt or painted to match surrounding surfaces.",
+      "de": "Einbauprofil mit 22 mm Körper und breiten Flügeln, die der Lichtlinie einen markanten Rahmen geben. Roh, matt oder lackiert, passend zu den umliegenden Flächen.",
+      "fr": "Profilé encastré au corps de 22 mm, dont les larges ailettes donnent un cadre affirmé à la ligne lumineuse. Brut, mat ou laqué selon les surfaces voisines."
+    }
+  },
+  "LE-L09": {
+    "name": {
+      "el": "Οβάλ κρεμαστό προφίλ LED 12×7",
+      "en": "Oval pendant LED profile 12×7",
+      "de": "Ovales Pendel-LED-Profil 12×7",
+      "fr": "Profilé LED suspendu ovale 12×7"
+    },
+    "desc": {
+      "el": "Προφίλ αλουμινίου με στρογγυλεμένη οβάλ διατομή, που φιλοξενεί την ταινία LED στο εσωτερικό του κανάλι. Δίνει μαλακή μορφή σε κρεμαστά και διακοσμητικά φωτιστικά.",
+      "en": "Aluminium profile with a rounded oval section, carrying the LED strip in its inner channel. Gives pendant and decorative luminaires a softer form.",
+      "de": "Aluprofil mit abgerundetem, ovalem Querschnitt, das den LED-Streifen im Innenkanal aufnimmt. Verleiht Pendel- und Dekorleuchten eine weichere Form.",
+      "fr": "Profilé aluminium à section ovale arrondie, qui accueille le ruban LED dans son canal intérieur. Il donne une forme plus douce aux suspensions et luminaires décoratifs."
+    }
+  },
+  "LE-L10": {
+    "name": {
+      "el": "Στρογγυλό κρεμαστό προφίλ LED 14×13",
+      "en": "Round pendant LED profile 14×13",
+      "de": "Rundes Pendel-LED-Profil 14×13",
+      "fr": "Profilé LED suspendu rond 14×13"
+    },
+    "desc": {
+      "el": "Προφίλ αλουμινίου με καμπύλο σώμα και ξεχωριστό κανάλι LED, για διακοσμητικά και κρεμαστά φωτιστικά. Το στρογγυλό πάνω μέρος δίνει όγκο στο ορατό σώμα του φωτιστικού.",
+      "en": "Aluminium profile with a curved body and a separate LED channel, for decorative and pendant luminaires. The rounded top gives volume to the visible body of the fixture.",
+      "de": "Aluprofil mit gewölbtem Körper und separatem LED-Kanal für Dekor- und Pendelleuchten. Die runde Oberseite verleiht dem sichtbaren Leuchtenkörper Volumen.",
+      "fr": "Profilé aluminium au corps galbé avec canal LED séparé, pour luminaires décoratifs et suspensions. Le dessus arrondi donne du volume au corps visible du luminaire."
+    }
+  },
+  "LE-L11": {
+    "name": {
+      "el": "Κανάλι LED 22",
+      "en": "LED channel 22",
+      "de": "LED-Kanalprofil 22",
+      "fr": "Profilé LED 22"
+    },
+    "desc": {
+      "el": "Επιφανειακό κανάλι αλουμινίου 22 × 13,5 mm για μεσαίου πλάτους γραμμή φωτός σε επίπεδες επιφάνειες. Χωρίς πτερύγια, με υποδοχή καλύμματος για τακτικό φινίρισμα.",
+      "en": "Surface-mounted 22 × 13.5 mm aluminium channel for a medium-width line of light on flat surfaces. Wingless, with a cover slot for a neat finish.",
+      "de": "Aufbau-Alukanal 22 × 13,5 mm für eine mittelbreite Lichtlinie auf ebenen Flächen. Ohne Flügel, mit Abdeckungsnut für einen sauberen Abschluss.",
+      "fr": "Profilé aluminium en applique de 22 × 13,5 mm pour une ligne lumineuse de largeur moyenne sur surfaces planes. Sans ailettes, avec rainure pour diffuseur."
+    }
+  },
+  "LE-L12": {
+    "name": {
+      "el": "Κανάλι LED 32",
+      "en": "LED channel 32",
+      "de": "LED-Kanalprofil 32",
+      "fr": "Profilé LED 32"
+    },
+    "desc": {
+      "el": "Επιφανειακό κανάλι αλουμινίου 32 × 13,5 mm για πλατύτερη επιφάνεια φωτός. Χωρίς πτερύγια, δίνει φαρδιά αλλά λιτή γραμμή.",
+      "en": "Surface-mounted 32 × 13.5 mm aluminium channel for a wider light surface. Wingless, it creates a broad yet understated line.",
+      "de": "Aufbau-Alukanal 32 × 13,5 mm für eine breitere Lichtfläche. Ohne Flügel entsteht eine breite, aber zurückhaltende Linie.",
+      "fr": "Profilé aluminium en applique de 32 × 13,5 mm pour une surface lumineuse plus large. Sans ailettes, il dessine une ligne ample mais sobre."
+    }
+  },
+  "LE-L13": {
+    "name": {
+      "el": "Κανάλι LED 40",
+      "en": "LED channel 40",
+      "de": "LED-Kanalprofil 40",
+      "fr": "Profilé LED 40"
+    },
+    "desc": {
+      "el": "Επιφανειακό κανάλι αλουμινίου 40 × 15 mm για μεγάλη επιφάνεια φωτός σε γραμμικές συνθέσεις. Χωρίς πτερύγια, για λιτή γραμμή πάνω στην επιφάνεια.",
+      "en": "Surface-mounted 40 × 15 mm aluminium channel for a large light surface in linear designs. Wingless, for a clean line on the surface.",
+      "de": "Aufbau-Alukanal 40 × 15 mm für eine große Lichtfläche in linearen Gestaltungen. Ohne Flügel, für eine schlichte Linie auf der Oberfläche.",
+      "fr": "Profilé aluminium en applique de 40 × 15 mm pour une grande surface lumineuse dans les compositions linéaires. Sans ailettes, pour une ligne sobre."
+    }
+  },
+  "LE-L14": {
+    "name": {
+      "el": "Προφίλ ένωσης H με LED για πάνελ PVC 4",
+      "en": "LED H-joint for PVC panels 4",
+      "de": "LED-H-Verbindungsprofil für PVC-Paneele 4",
+      "fr": "Profilé de jonction H LED pour panneaux PVC 4"
+    },
+    "desc": {
+      "el": "Προφίλ ένωσης H από αλουμίνιο για πάνελ τοίχου PVC πάχους 4 mm, με κεντρικό κανάλι LED. Τα πάνελ κουμπώνουν στις δύο υποδοχές και ο αρμός γίνεται φωτεινή γραμμή.",
+      "en": "Aluminium H-joint for 4 mm PVC wall panels with a central LED channel. Panels slot into either side and the joint becomes a line of light.",
+      "de": "Alu-H-Verbindungsprofil für 4 mm PVC-Wandpaneele mit mittigem LED-Kanal. Die Paneele greifen beidseitig ein, die Fuge wird zur Lichtlinie.",
+      "fr": "Jonction H en aluminium pour panneaux muraux PVC de 4 mm, avec canal LED central. Les panneaux s’insèrent de chaque côté et le joint devient une ligne de lumière."
+    }
+  },
+  "LE-L15": {
+    "name": {
+      "el": "Κανάλι LED 50",
+      "en": "LED channel 50",
+      "de": "LED-Kanalprofil 50",
+      "fr": "Profilé LED 50"
+    },
+    "desc": {
+      "el": "Επιφανειακό κανάλι αλουμινίου 49,4 × 14,5 mm χωρίς πτερύγια, για φαρδιά ζώνη φωτός. Η μεγάλη διατομή επιτρέπει τον συνδυαστικό σχεδιασμό ταινιών LED και καλύμματος.",
+      "en": "Wingless 49.4 × 14.5 mm surface-mounted aluminium channel for a broad band of light. The wide section lets the LED layout and cover be planned together.",
+      "de": "Aufbau-Alukanal 49,4 × 14,5 mm ohne Flügel für ein breites Lichtband. Der große Querschnitt erlaubt die gemeinsame Planung von LED-Anordnung und Abdeckung.",
+      "fr": "Profilé aluminium en applique de 49,4 × 14,5 mm sans ailettes, pour une large bande lumineuse. Sa section généreuse permet de concevoir ensemble rubans LED et diffuseur."
+    }
+  },
+  "LE-L16": {
+    "name": {
+      "el": "Κανάλι LED 6×10",
+      "en": "LED channel 6×10",
+      "de": "LED-Kanalprofil 6×10",
+      "fr": "Profilé LED 6×10"
+    },
+    "desc": {
+      "el": "Στενό και χαμηλό επιφανειακό κανάλι αλουμινίου για μικρές λεπτομέρειες φωτισμού. Δίνει συμπαγή γραμμή φωτός, με υποδοχή για αντίστοιχο διαχυτή.",
+      "en": "Narrow, low-profile surface aluminium channel for small lighting details. It creates a compact line of light, with a slot for a matching diffuser.",
+      "de": "Schmaler, flacher Aufbau-Alukanal für kleine Lichtdetails. Er erzeugt eine kompakte Lichtlinie, mit Nut für einen passenden Diffusor.",
+      "fr": "Profilé aluminium en applique étroit et bas, pour les petits détails lumineux. Il crée une ligne compacte, avec rainure pour un diffuseur adapté."
+    }
+  },
+  "LE-L17": {
+    "name": {
+      "el": "Κανάλι LED 7×13",
+      "en": "LED channel 7×13",
+      "de": "LED-Kanalprofil 7×13",
+      "fr": "Profilé LED 7×13"
+    },
+    "desc": {
+      "el": "Επιφανειακό κανάλι αλουμινίου 13 × 7,6 mm για συμπαγή γραμμικό φωτισμό σε ράφια και έπιπλα. Χωρίς πτερύγια, αφήνει μια λεπτή γραμμή στην επιφάνεια.",
+      "en": "Surface-mounted 13 × 7.6 mm aluminium channel for compact linear lighting on shelves and furniture. Wingless, it leaves a slim line on the surface.",
+      "de": "Aufbau-Alukanal 13 × 7,6 mm für kompaktes Linienlicht an Regalen und Möbeln. Ohne Flügel bleibt eine schmale Linie auf der Fläche.",
+      "fr": "Profilé aluminium en applique de 13 × 7,6 mm pour un éclairage linéaire compact sur étagères et meubles. Sans ailettes, il laisse une ligne fine en surface."
+    }
+  },
+  "LE-L18": {
+    "name": {
+      "el": "Χωνευτό προφίλ LED με πτερύγια 7×13",
+      "en": "Recessed winged LED profile 7×13",
+      "de": "Einbau-LED-Profil mit Flügeln 7×13",
+      "fr": "Profilé LED encastré à ailettes 7×13"
+    },
+    "desc": {
+      "el": "Στενό χωνευτό προφίλ για μικρής κλίμακας λεπτομέρειες φωτισμού: σώμα 13,4 mm, 17,4 mm με τα πτερύγια. Τα πτερύγια σχηματίζουν λεπτό πλαίσιο φινιρίσματος.",
+      "en": "Narrow recessed profile for small-scale lighting details: 13.4 mm body, 17.4 mm including wings. The wings form a slim finishing frame.",
+      "de": "Schmales Einbauprofil für kleine Lichtdetails: Körper 13,4 mm, mit Flügeln 17,4 mm. Die Flügel bilden einen feinen Abschlussrahmen.",
+      "fr": "Profilé encastré étroit pour les petits détails lumineux : corps de 13,4 mm, 17,4 mm avec ailettes. Les ailettes forment un fin cadre de finition."
+    }
+  },
+  "LE-L19": {
+    "name": {
+      "el": "Χωνευτό προφίλ LED με πτερύγια 7×22",
+      "en": "Recessed winged LED profile 7×22",
+      "de": "Einbau-LED-Profil mit Flügeln 7×22",
+      "fr": "Profilé LED encastré à ailettes 7×22"
+    },
+    "desc": {
+      "el": "Ρηχό χωνευτό προφίλ ύψους μόλις 7 mm, με πτερύγια που πατούν στις άκρες της εγκοπής. Ιδανικό για να ακολουθεί με φως τις γραμμές ραφιών και επίπλων.",
+      "en": "Shallow recessed profile only 7 mm deep, with wings that sit on the groove edges. Ideal for tracing shelves and furniture with light.",
+      "de": "Flaches Einbauprofil mit nur 7 mm Höhe; die Flügel liegen auf den Nutkanten auf. Ideal, um Regale und Möbel mit Licht nachzuzeichnen.",
+      "fr": "Profilé encastré peu profond, 7 mm seulement, dont les ailettes reposent sur les bords de la rainure. Idéal pour souligner étagères et meubles de lumière."
+    }
+  },
+  "LE-L20": {
+    "name": {
+      "el": "Κρεμαστό προφίλ LED 8×17",
+      "en": "Pendant LED profile 8×17",
+      "de": "Pendel-LED-Profil 8×17",
+      "fr": "Profilé LED suspendu 8×17"
+    },
+    "desc": {
+      "el": "Συμπαγής διατομή αλουμινίου 17 × 8,6 mm με επίπεδη βάση, που φέρει ταινία LED σε κρεμαστά και διακοσμητικά φωτιστικά κατά παραγγελία.",
+      "en": "Compact 17 × 8.6 mm flat-based aluminium section carrying an LED strip in custom pendant and decorative luminaires.",
+      "de": "Kompakter Aluquerschnitt 17 × 8,6 mm mit flacher Basis, der den LED-Streifen in individuellen Pendel- und Dekorleuchten trägt.",
+      "fr": "Section aluminium compacte de 17 × 8,6 mm à base plate, qui porte le ruban LED dans les suspensions et luminaires décoratifs sur mesure."
+    }
+  },
+  "LE-L21": {
+    "name": {
+      "el": "Εύκαμπτος διαχυτής",
+      "en": "Flexible diffuser",
+      "de": "Flexibler Diffusor",
+      "fr": "Diffuseur flexible"
+    },
+    "desc": {
+      "el": "Εύκαμπτο κάλυμμα σε παγωμένο λευκό για τα αντίστοιχα προφίλ LED, που διαχέει ομοιόμορφα το φως. Ακολουθεί το προφίλ και σε καμπύλες γραμμές.",
+      "en": "Bendable frosted-white cover for compatible LED profiles, diffusing light evenly. It follows the profile along curved lines too.",
+      "de": "Biegsame Abdeckung in Eisweiß für passende LED-Profile, die das Licht gleichmäßig streut. Sie folgt dem Profil auch in geschwungenen Linien.",
+      "fr": "Diffuseur souple blanc givré pour profilés LED compatibles, qui répartit la lumière de façon homogène. Il suit le profilé même sur des lignes courbes."
+    }
+  },
+  "LE-L22": {
+    "name": {
+      "el": "Εξωτερική γωνία πλακιδίων LED 10",
+      "en": "LED outer tile corner 10",
+      "de": "LED-Fliesen-Außenecke 10",
+      "fr": "Angle sortant carrelage LED 10"
+    },
+    "desc": {
+      "el": "Προφίλ αλουμινίου για εξωτερικές γωνίες με πλακίδια, που δίνει φινίρισμα γωνίας και γραμμή φωτός μαζί. Τοποθετείται με την επένδυση πάχους 10 mm.",
+      "en": "Aluminium profile for tiled outer corners, combining a corner finish with a line of light. Installed together with 10 mm tiling.",
+      "de": "Aluprofil für geflieste Außenecken, das Kantenabschluss und Lichtlinie vereint. Wird zusammen mit 10 mm Fliesenbelag verlegt.",
+      "fr": "Profilé aluminium pour angles sortants carrelés, alliant finition d’angle et ligne lumineuse. Se pose avec un carrelage de 10 mm."
+    }
+  },
+  "LE-L23": {
+    "name": {
+      "el": "Εσωτερική γωνία πλακιδίων LED",
+      "en": "LED inner tile corner",
+      "de": "LED-Fliesen-Innenecke",
+      "fr": "Angle rentrant carrelage LED"
+    },
+    "desc": {
+      "el": "Φωτεινή λεπτομέρεια στη συνάντηση δύο επιφανειών με πλακίδια, με κανάλι LED σε γωνιακή διατομή. Τα διάτρητα πτερύγια στερεώνονται μαζί με την επένδυση.",
+      "en": "A lit detail where two tiled surfaces meet, with the LED channel in an angled section. Perforated wings are set together with the tiling.",
+      "de": "Leuchtendes Detail an der Innenecke zweier Fliesenflächen, mit LED-Kanal im Winkelprofil. Die gelochten Flügel werden mit dem Belag eingebettet.",
+      "fr": "Un détail lumineux à la jonction de deux surfaces carrelées, avec canal LED en section angulaire. Les ailettes perforées se posent avec le carrelage."
+    }
+  },
+  "LE-L24": {
+    "name": {
+      "el": "Γωνιακό προφίλ LED",
+      "en": "Corner LED profile",
+      "de": "LED-Eckprofil",
+      "fr": "Profilé LED d’angle"
+    },
+    "desc": {
+      "el": "Τριγωνικό προφίλ αλουμινίου για τη γωνία δύο επιφανειών, που κατευθύνει το φως υπό γωνία. Με μπροστινό κάλυμμα, για ράφια, ντουλάπια και εσωτερικές λεπτομέρειες.",
+      "en": "Triangular aluminium profile for the corner between two surfaces, directing light at an angle. With a front cover, for shelves, cabinets and interior details.",
+      "de": "Dreieckiges Aluprofil für die Ecke zwischen zwei Flächen, das das Licht schräg ausrichtet. Mit Frontabdeckung, für Regale, Schränke und Innenausbau.",
+      "fr": "Profilé aluminium triangulaire pour l’angle entre deux surfaces, orientant la lumière en biais. Avec diffuseur frontal, pour étagères, placards et détails intérieurs."
+    }
+  },
+  "LE-L25": {
+    "name": {
+      "el": "Κορνίζα κουρτίνας LED",
+      "en": "LED curtain cornice",
+      "de": "LED-Gardinenblende",
+      "fr": "Corniche de rideau LED"
+    },
+    "desc": {
+      "el": "Ενιαίο σώμα αλουμινίου που συνδυάζει ράγα κουρτίνας και κανάλι φωτισμού στην άκρη της οροφής. Η πολυκάναλη διατομή σχεδιάζει μαζί κουρτίνα και φως.",
+      "en": "One aluminium body combining curtain track and lighting channel at the ceiling edge. The multi-channel section lets curtain and light be planned together.",
+      "de": "Ein Alukörper, der Vorhangschiene und Lichtkanal an der Deckenkante vereint. Der Mehrkammer-Querschnitt plant Vorhang und Licht gemeinsam.",
+      "fr": "Un seul corps aluminium réunissant rail de rideau et canal lumineux en bord de plafond. La section multicanal permet de concevoir rideau et lumière ensemble."
+    }
+  },
+  "LE-L26": {
+    "name": {
+      "el": "Κανάλι για LED neon",
+      "en": "LED neon channel",
+      "de": "LED-Neon-Kanal",
+      "fr": "Profilé pour néon LED"
+    },
+    "desc": {
+      "el": "Κανάλι αλουμινίου που συγκρατεί εύκαμπτο LED neon σε ευθεία γραμμή. Τα υψωμένα πλαϊνά τοιχώματα δημιουργούν υποδοχή στα μέτρα της διατομής του neon.",
+      "en": "Aluminium channel that holds flexible LED neon in a straight line. Raised side walls form a seat sized to the neon’s cross-section.",
+      "de": "Alukanal, der flexibles LED-Neon in gerader Linie führt. Erhöhte Seitenwände bilden eine auf den Neon-Querschnitt abgestimmte Aufnahme.",
+      "fr": "Profilé aluminium qui maintient le néon LED flexible en ligne droite. Ses parois latérales relevées forment un logement adapté à la section du néon."
+    }
+  },
+  "LE-L27": {
+    "name": {
+      "el": "Διαχυτής πολυκαρβονικού",
+      "en": "Polycarbonate diffuser",
+      "de": "Polycarbonat-Diffusor",
+      "fr": "Diffuseur polycarbonate"
+    },
+    "desc": {
+      "el": "Κάλυμμα πολυκαρβονικού σε παγωμένο λευκό για την πρόσοψη των προφίλ LED, για ομοιόμορφη επιφάνεια φωτός. Σε διάφορα μεγέθη, από στενά κανάλια έως φαρδιά προφίλ.",
+      "en": "Frosted-white polycarbonate cover for the face of LED profiles, giving an even light surface. In several sizes, from narrow channels to wide profiles.",
+      "de": "Polycarbonat-Abdeckung in Eisweiß für die Front von LED-Profilen, für eine gleichmäßige Lichtfläche. In mehreren Größen, vom schmalen Kanal bis zum breiten Profil.",
+      "fr": "Diffuseur polycarbonate blanc givré pour la face des profilés LED, pour une surface lumineuse homogène. En plusieurs tailles, des canaux étroits aux profilés larges."
+    }
+  },
+  "LE-L28": {
+    "name": {
+      "el": "Επιφανειακό προφίλ LED οροφής 40×18",
+      "en": "Surface ceiling LED profile 40×18",
+      "de": "Aufbau-Deckenprofil LED 40×18",
+      "fr": "Profilé LED plafond en applique 40×18"
+    },
+    "desc": {
+      "el": "Προφίλ αλουμινίου 40 × 18 mm που τοποθετείται απευθείας στην οροφή για γραμμικό φωτισμό. Χωρίς χωνευτή εγκατάσταση ή σκάψιμο.",
+      "en": "40 × 18 mm aluminium profile mounted directly onto the ceiling for linear lighting. No recessing or chasing needed.",
+      "de": "Aluprofil 40 × 18 mm, direkt auf die Decke montiert, für Linienlicht. Kein Einbau und kein Stemmen nötig.",
+      "fr": "Profilé aluminium de 40 × 18 mm posé directement au plafond pour un éclairage linéaire. Sans encastrement ni saignée."
+    }
+  }
+}

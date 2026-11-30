@@ -1,0 +1,82 @@
+[
+ {
+  "code": "LE-S01",
+  "category": "skirting",
+  "tr_title": "Alüminyum Pahlı Süpürgelik Profili",
+  "tr_description": "Alüminyum pahlı süpürgelik profili, duvar ile zemin birleşimini 80 mm yüksekliğinde metal bir bitişle tamamlar. Pahlı üst kenarı, düz ön yüzün duvara dönüşünü yumuşatır; arka geçme kanalları montaj aparatını ön yüzden gizler.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-S02",
+  "category": "skirting",
+  "tr_title": "Düz Süpürgelik Profili",
+  "tr_description": "Düz süpürgelik profili, duvar dibinde sade bir alüminyum yüzey isteyen uygulamalar için tasarlanmıştır. 60, 80 ve 100 mm yükseklik tanımlarıyla farklı bitiş ölçeklerine hitap eder; üst kıvrımı ve alt eteği ön yüzü tamamlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-S03",
+  "category": "skirting",
+  "tr_title": "Paslanmaz Çelik Kablo Kanallı Süpürgelik Profili",
+  "tr_description": "Paslanmaz kablo kanallı süpürgelik profili, duvar ve zemin birleşimini tamamlarken arka bölümünde kablo düzenlemeye yönelik boşluk sunar. Paslanmaz çelik gövdenin kademeli ön yüzü, duvar dibinde işlevsel bir metal bitiş oluşturur.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-S04",
+  "category": "skirting",
+  "tr_title": "Paslanmaz Çelik Süpürgelik Profili",
+  "tr_description": "Paslanmaz süpürgelik profili, duvar ile döşemenin birleşimini düz bir metal yüzeyle tamamlar. Paslanmaz çelik gövdesi duvarın alt kenarını örter; üst ve alt dönüşleri, zemin boyunca devam eden sade bir bitiş hattı oluşturur.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-S05",
+  "category": "skirting",
+  "tr_title": "Süpürgelik Bitiş Aparatı",
+  "tr_description": "Süpürgelik bitiş aparatı, süpürgelik hattının kapı, dolap veya açık duvar ucunda sonlandığı noktayı kapatır. Profilin görünen uç kesitini örterek duvar dibi detayının tamamlanmış görünmesini sağlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-S06",
+  "category": "skirting",
+  "tr_title": "Süpürgelik Dış Köşe Aparatı",
+  "tr_description": "Süpürgelik dış köşe aparatı, alüminyum süpürgeliklerin dışa dönen duvar köşelerindeki birleşimini tamamlayan bağlantı parçasıdır. İki yönden gelen profil uçlarını köşe hattında bir araya getirerek kesim ve birleşim bölgesini düzenler.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-S07",
+  "category": "skirting",
+  "tr_title": "Süpürgelik İç Köşe Aparatı",
+  "tr_description": "Süpürgelik iç köşe aparatı, iki duvarın içe dönen birleşiminde süpürgelik hattını tamamlar. Uyumlu profillerin uçlarını iç köşe noktasında buluşturarak oda çevresinde düzenli bir bitiş elde edilmesine yardımcı olur.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-S08",
+  "category": "skirting",
+  "tr_title": "Sıva Altı LED'li Süpürgelik Profili",
+  "tr_description": "Sıva Altı LED’li Süpürgelik Profili, duvar dibinde gömme bir bitiş ve ışık çizgisi oluşturmak için kullanılır. Geniş kanatlı alüminyum kesit, sıva katmanıyla birlikte yerleştirilir; LED kanalı duvar-zemin birleşimine yakın konumlanır. Bu yapı, yüzeyle bütünleşen bir süpürgelik detayı tasarlamayı sağlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ }
+]

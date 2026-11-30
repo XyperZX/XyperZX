@@ -2,6 +2,7 @@
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const fold = (x) => (x || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/ς/g, 'σ');
   const store = {
     get(k) { try { return localStorage.getItem(k); } catch { return null; } },
     set(k, v) { try { localStorage.setItem(k, v); } catch { /* ignore */ } },
@@ -25,22 +26,30 @@
   });
   $('.cat-list a')?.classList.add('on');
 
-  // Catalog filters
-  const chips = $$('.chip-btn');
-  chips.forEach((c) => c.addEventListener('click', () => {
-    chips.forEach((x) => x.classList.toggle('on', x === c));
-    const [k, v] = c.dataset.f.split(':');
+  // Catalog filters + search (combined)
+  const chips = $$('.chip-btn'), cs = $('#catsearch');
+  let filt = 'all';
+  const applyCatalog = () => {
+    const [k, v] = filt.split(':'), q = fold((cs?.value || '').trim());
+    let shown = 0;
     $$('.pcard').forEach((card) => {
-      const ok = k === 'all' || (k === 'cat' && card.dataset.cat === v) || (k === 'led' && card.dataset.led === v);
-      card.hidden = !ok;
+      const okF = k === 'all' || (k === 'cat' && card.dataset.cat === v) || (k === 'led' && card.dataset.led === v);
+      const ok = okF && (!q || fold(card.dataset.q).includes(q));
+      card.hidden = !ok; if (ok) shown++;
     });
     $$('.pgroup').forEach((g) => { g.hidden = !$$('.pcard', g).some((c2) => !c2.hidden); });
+    const e = $('#catEmpty'); if (e) e.hidden = shown > 0;
+  };
+  chips.forEach((c) => c.addEventListener('click', () => {
+    chips.forEach((x) => { x.classList.toggle('on', x === c); x.setAttribute('aria-pressed', String(x === c)); });
+    filt = c.dataset.f; applyCatalog();
   }));
+  cs?.addEventListener('input', applyCatalog);
 
   // Technical library search
   $('#libsearch')?.addEventListener('input', (e) => {
-    const q = e.target.value.trim().toLowerCase();
-    $$('.lib tbody tr').forEach((tr) => { tr.hidden = q && !tr.dataset.q.includes(q); });
+    const q = fold(e.target.value.trim());
+    $$('.lib tbody tr').forEach((tr) => { tr.hidden = q && !fold(tr.dataset.q).includes(q); });
   });
 
   // Contact form: prefill subject, submit to Netlify Forms via fetch

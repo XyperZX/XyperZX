@@ -1,0 +1,268 @@
+[
+ {
+  "code": "LE-T01",
+  "category": "stairs",
+  "tr_title": "10X24 L Merdiven Basamak Profili",
+  "tr_description": "10×24 L merdiven basamak profili, basamağın üst kenarı ile ön yüzünü L kesit içinde birleştirir. Alüminyum gövdesi ve çizgili üst yüzeyi, kaplama bitişini belirgin bir basamak burun çizgisiyle tamamlar.",
+  "specs": {
+   "w": 10,
+   "h": 24,
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T02",
+  "category": "stairs",
+  "tr_title": "11MM Lastikli Merdiven Basamak Profili",
+  "tr_description": "11 mm lastikli merdiven basamak profili, alüminyum gövde üzerindeki lastik şeritle basamak ucunda ayrı bir temas yüzeyi oluşturur. Kaplama kenarını metal bir burunla tamamlamak ve lastikli basamak çıtası kullanmak isteyen uygulamalar için tasarlanmıştır.",
+  "specs": {
+   "w": 11,
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T03",
+  "category": "stairs",
+  "tr_title": "22X38 L Merdiven Basamak Profili",
+  "tr_description": "22×38 L merdiven basamak profili, basamağın yatay kaplaması ile ön kenarını aynı alüminyum kesitte tamamlar. Çizgili üst kanadı, merdiven boyunca devam eden belirgin bir burun çizgisi oluşturur.",
+  "specs": {
+   "w": 22,
+   "h": 38,
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T04",
+  "category": "stairs",
+  "tr_title": "25X24 Üstü Çok Çizgili L Merdiven Basamak Profili",
+  "tr_description": "25×24 üstü çok çizgili L merdiven basamak profili, sık aralıklı çizgiler taşıyan üst yüzeyiyle basamak kenarında belirgin bir metal hat oluşturur. L biçimli alüminyum gövde, üst kaplama ucunu ve ön dönüşü birlikte tamamlar.",
+  "specs": {
+   "w": 25,
+   "h": 24,
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T05",
+  "category": "stairs",
+  "tr_title": "25X40 Lastikli L Merdiven Basamak Profili",
+  "tr_description": "25×40 lastikli L merdiven basamak profili, basamak kenarını alüminyum bir çerçeve ve lastik şeritli üst bölümle tamamlar. L kesitin ön dönüşü kaplama ucunu örterken yatay bölüm lastikli temas alanını taşır.",
+  "specs": {
+   "w": 25,
+   "h": 40,
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T06",
+  "category": "stairs",
+  "tr_title": "30X40 Pahlı Lastikli L Merdiven Basamak Profili",
+  "tr_description": "30×40 pahlı lastikli L merdiven basamak profili, lastik şeritli üst yüzeyi pahlı köşe detayıyla birleştirir. Alüminyum gövdesi, basamak önündeki dönüşü tamamlayarak lastikli temas alanına belirgin bir metal çerçeve oluşturur.",
+  "specs": {
+   "w": 30,
+   "h": 40,
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T07",
+  "category": "stairs",
+  "tr_title": "30X55 Lüks Lastikli L Merdiven Basamak Profili",
+  "tr_description": "30×55 lüks lastikli L merdiven basamak profili, geniş üst bölümü içinde lastik şerit taşıyan bir alüminyum burun profilidir. Lastiğin yanlarındaki çizgili kanatlar ve ön dönüş, basamak kenarına belirgin bir çerçeve kazandırır.",
+  "specs": {
+   "w": 30,
+   "h": 55,
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T08",
+  "category": "stairs",
+  "tr_title": "55MM Düz Lastikli Merdiven Basamak Profili",
+  "tr_description": "55 mm düz lastikli merdiven basamak profili, basamak üstünde lastik şeritli bir hat oluşturmak için kullanılan alüminyum profildir. Ortadaki lastik yuvasını çevreleyen eğimli kanatlar, düz üst montajın kenarlarını tamamlar.",
+  "specs": {
+   "w": 55,
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T09",
+  "category": "stairs",
+  "tr_title": "Basamak Arası LED'li Merdiven Profili",
+  "tr_description": "Basamak arası LED’li merdiven profili, seramik kaplama kenarını metal bir bitişle tamamlarken alt bölümünde aydınlatma kanalı oluşturur. Delikli montaj kanadı kaplama altında konumlanır; üst bölüm basamak ucunu örter. Böylece LED şerit, basamak ile rıhtın buluştuğu çizgiye yerleştirilebilir.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-T10",
+  "category": "stairs",
+  "tr_title": "Basamaklı Z Profili",
+  "tr_description": "Basamaklı Z profili, alçıpan yüzeylerin birleşiminde kademeli bir bitiş çizgisi oluşturur. Delikli alt kanadı ve basamaklı gövdesi, alçı levha kenarlarını tanımlı bir boşluk ve seviye ilişkisi içinde bir araya getirir.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T11",
+  "category": "stairs",
+  "tr_title": "F Merdiven Basamak Profili",
+  "tr_description": "F merdiven basamak profili, kavisli ve çizgili burun bölümünü kaplama altına uzanan delikli kanatla birleştirir. Alüminyum F kesit, seramik basamağın üst kenarını belirgin bir metal bitişle tamamlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T12",
+  "category": "stairs",
+  "tr_title": "F Çavuş Profili",
+  "tr_description": "F Çavuş profili, merdiven basamağında çizgili üst yüzey, ön dönüş ve alt montaj kanadını birleştiren alüminyum bitiş profilidir. 8 ve 10 mm seçenekleri, farklı kaplama detaylarında F biçimli bir burun oluşturmayı sağlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T13",
+  "category": "stairs",
+  "tr_title": "Kare F Merdiven Basamak Profili",
+  "tr_description": "Kare F merdiven basamak profili, çizgili üst burun bölümünü alt montaj tabanıyla bir araya getirir. Alüminyum kesiti, kaplama kenarında F biçimli bir bitiş oluşturur; burun ucundaki hafif kavis ön yüzü tamamlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T14",
+  "category": "stairs",
+  "tr_title": "Klasik Merdiven Basamak Profili",
+  "tr_description": "Klasik merdiven basamak profili, köşeli burun formu ve çizgili üst yüzeyiyle seramik basamakların ön kenarını tamamlar. Delikli montaj kanadı, alüminyum gövdenin kaplama uygulaması sırasında yerine alınmasını sağlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T15",
+  "category": "stairs",
+  "tr_title": "LED'li Merdiven Basamak Profili",
+  "tr_description": "LED’li merdiven basamak profili, basamağın üst kenarını ve alın bölümünü tamamlayan alüminyum gövdesinde aydınlatma kanalı barındırır. 61 mm genişlik ve 52 mm yükseklikteki kesit, üstte oluklu bir şerit alanı ve ön tarafta ışık çıkışı sunar. Böylece basamak bitişi ile ışık hattı aynı detayda planlanabilir.",
+  "specs": {
+   "len": 3000
+  },
+  "led": true
+ },
+ {
+  "code": "LE-T16",
+  "category": "stairs",
+  "tr_title": "Lüks Ç Merdiven Basamak Profili",
+  "tr_description": "Lüks Ç merdiven basamak profili, belirgin kavisli ön burun tasarımıyla seramik basamak kenarını çerçeveler. Alüminyum gövde üzerindeki delikli kanat, profilin kaplama döşenirken yerleştirilmesine yönelik bir montaj alanı sunar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T17",
+  "category": "stairs",
+  "tr_title": "Oval Merdiven Basamak Profili",
+  "tr_description": "Oval merdiven basamak profili, seramik basamak ucunda yuvarlatılmış bir alüminyum burun oluşturur. Çizgili üst yüzeyi ve delikli montaj kanadı, kaplama bitişini hem görünüş hem de yerleşim açısından tek kesitte toplar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T18",
+  "category": "stairs",
+  "tr_title": "Paslanmaz Çelik 45 Derece Merdiven Basamaklı Profil",
+  "tr_description": "Paslanmaz 45 derece merdiven basamaklı profil, basamağın önünde açılı bir burun detayı oluşturur. Paslanmaz çelik kesitin öne çıkan geometrisi, üst kaplama ile basamak alnı arasındaki geçişi belirgin bir metal hatla tamamlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T19",
+  "category": "stairs",
+  "tr_title": "Paslanmaz Çelik Kaymaz Merdiven Burun Profili",
+  "tr_description": "Paslanmaz kaymaz merdiven burun profili, basamağın ön kenarını kabartılı bir üst yüzeyle tamamlar. Paslanmaz çelik gövdedeki boyuna çıkıntılar basma hattını belirginleştirir; delikli montaj kanadı basamak kaplamasının altında yer alır.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T20",
+  "category": "stairs",
+  "tr_title": "Paslanmaz Çelik Kaymaz Merdiven L Profili",
+  "tr_description": "Paslanmaz kaymaz merdiven L profili, basamağın üst yüzeyi ile ön kenarını L biçiminde izleyen bir profildir. Paslanmaz çelik kesitteki boyuna kabartılar, basma yüzeyinde dokulu bir metal şerit oluşturur; düşey kanat basamak alnına döner.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T21",
+  "category": "stairs",
+  "tr_title": "Paslanmaz Çelik Merdiven Burun Profili Eko",
+  "tr_description": "Paslanmaz merdiven burun profili eko, basamağın ön kenarında düz üst yüzeyli bir metal bitiş oluşturur. Paslanmaz çelik gövdenin ön dönüşü kaplama ucunu çevreler; delikli kanat, profilin basamak kaplamasıyla birlikte uygulanmasına olanak verir.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T22",
+  "category": "stairs",
+  "tr_title": "Paslanmaz Çelik Merdiven T Profili",
+  "tr_description": "Paslanmaz merdiven T profili, basamak kaplaması ile alın yüzünün birleşiminde düşey bir metal bitiş oluşturur. Paslanmaz çelik gövdenin yatay bağlantı kanadı kaplama altına uzanır; katlanmış düşey uçlar, ön kenarın kesitini tamamlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T23",
+  "category": "stairs",
+  "tr_title": "Ç Merdiven Basamak Profili",
+  "tr_description": "Ç merdiven basamak profili, kavisli burun ve kısa üst dudaktan oluşan kesitiyle kaplama ucunu tamamlar. Alüminyum gövde, seramik basamağın ön kenarına belirgin bir dönüş verir; delikli kanadı kaplama altında konumlanır.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T24",
+  "category": "stairs",
+  "tr_title": "Çift Taraflı Merdiven Basamak Profili",
+  "tr_description": "Çift taraflı merdiven basamak profili, çizgili üst burun ve aşağı dönen ön bölümle kaplama kenarını tamamlar. Geniş delikli montaj kanadı, alüminyum gövdenin seramik döşeme içinde planlanan konuma yerleşmesini sağlar.",
+  "specs": {
+   "len": 3000
+  },
+  "led": false
+ },
+ {
+  "code": "LE-T25",
+  "category": "stairs",
+  "tr_title": "Çizgili L Merdiven Basamak Profili",
+  "tr_description": "Çizgili L merdiven basamak profili, hem üst hem ön kanadında boyuna çizgiler bulunan alüminyum bir kenar profilidir. 20×20 ve 30×30 mm model tanımları, basamak köşesinde farklı kapama genişlikleri oluşturmak için değerlendirilir.",
+  "specs": {
+   "w": 30,
+   "h": 30,
+   "len": 3000
+  },
+  "led": false
+ }
+]

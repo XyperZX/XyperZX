@@ -1,0 +1,114 @@
+{
+  "LE-S01": {
+    "name": {
+      "el": "Σοβατεπί αλουμινίου 80 με λοξή ακμή",
+      "en": "Chamfered aluminium skirting 80",
+      "de": "Alu-Sockelleiste 80 mit Fase",
+      "fr": "Plinthe aluminium 80 chanfreinée"
+    },
+    "desc": {
+      "el": "Σοβατεπί αλουμινίου 80 mm με λοξοτομημένη πάνω ακμή που μαλακώνει τη μετάβαση στον τοίχο. Τα κανάλια στο πίσω μέρος κρύβουν πλήρως τη στερέωση.",
+      "en": "80 mm aluminium skirting with a chamfered top edge that softens the transition to the wall. Rear channels keep the fixing fully hidden.",
+      "de": "Alu-Sockelleiste 80 mm mit gefaster Oberkante für einen weichen Übergang zur Wand. Rückseitige Nuten verbergen die Befestigung vollständig.",
+      "fr": "Plinthe aluminium de 80 mm à arête supérieure chanfreinée, pour une transition douce avec le mur. Les rainures arrière masquent entièrement la fixation."
+    }
+  },
+  "LE-S02": {
+    "name": {
+      "el": "Ίσιο σοβατεπί αλουμινίου",
+      "en": "Flat aluminium skirting",
+      "de": "Flache Alu-Sockelleiste",
+      "fr": "Plinthe aluminium droite"
+    },
+    "desc": {
+      "el": "Λιτό σοβατεπί αλουμινίου με επίπεδη πρόσοψη, σε ύψη 60, 80 και 100 mm. Η πάνω αναδίπλωση και η κάτω ποδιά δίνουν καθαρό τελείωμα στη βάση του τοίχου.",
+      "en": "Understated aluminium skirting with a flat face, in 60, 80 and 100 mm heights. The folded top and bottom lip give a clean finish at the foot of the wall.",
+      "de": "Schlichte Alu-Sockelleiste mit flacher Front in 60, 80 und 100 mm Höhe. Obere Abkantung und unterer Fuß sorgen für einen sauberen Wandabschluss.",
+      "fr": "Plinthe aluminium sobre à face plane, en 60, 80 et 100 mm de haut. Le retour supérieur et le pied inférieur offrent une finition nette en bas de mur."
+    }
+  },
+  "LE-S03": {
+    "name": {
+      "el": "Ανοξείδωτο σοβατεπί με κανάλι καλωδίων",
+      "en": "Stainless steel skirting with cable channel",
+      "de": "Edelstahl-Sockelleiste mit Kabelkanal",
+      "fr": "Plinthe inox avec passe-câbles"
+    },
+    "desc": {
+      "el": "Σοβατεπί από ανοξείδωτο χάλυβα με κλιμακωτή πρόσοψη και κενό στο πίσω μέρος για τη διέλευση καλωδίων. Λειτουργικό μεταλλικό τελείωμα στη βάση του τοίχου.",
+      "en": "Stainless steel skirting with a stepped face and a rear void for routing cables. A functional metal finish at the foot of the wall.",
+      "de": "Edelstahl-Sockelleiste mit gestufter Front und rückseitigem Hohlraum für die Kabelführung. Ein funktionaler Metallabschluss am Wandfuß.",
+      "fr": "Plinthe en acier inoxydable à face en gradin, avec un espace arrière pour le passage des câbles. Une finition métal fonctionnelle en pied de mur."
+    }
+  },
+  "LE-S04": {
+    "name": {
+      "el": "Ανοξείδωτο σοβατεπί",
+      "en": "Stainless steel skirting",
+      "de": "Edelstahl-Sockelleiste",
+      "fr": "Plinthe inox"
+    },
+    "desc": {
+      "el": "Σοβατεπί από ανοξείδωτο χάλυβα με επίπεδη μεταλλική επιφάνεια που καλύπτει την κάτω ακμή του τοίχου. Οι αναδιπλώσεις πάνω και κάτω σχηματίζουν μια καθαρή, συνεχή γραμμή.",
+      "en": "Stainless steel skirting with a flat metal face covering the bottom edge of the wall. Top and bottom returns form a clean, continuous line.",
+      "de": "Edelstahl-Sockelleiste mit flacher Metallfront, die die Wandunterkante abdeckt. Obere und untere Abkantungen bilden eine saubere, durchgehende Linie.",
+      "fr": "Plinthe en acier inoxydable à face métallique plane qui couvre le bas du mur. Les retours haut et bas dessinent une ligne nette et continue."
+    }
+  },
+  "LE-S05": {
+    "name": {
+      "el": "Τερματικό σοβατεπί",
+      "en": "Skirting end cap",
+      "de": "Sockelleisten-Endkappe",
+      "fr": "Embout de plinthe"
+    },
+    "desc": {
+      "el": "Τάπα που κλείνει το άκρο του σοβατεπί σε πόρτα, ντουλάπι ή ελεύθερο τοίχο. Κρύβει τη διατομή του προφίλ για ολοκληρωμένο τελείωμα.",
+      "en": "Cap that closes the end of the skirting at a door, cabinet or open wall end. It hides the profile section for a finished look.",
+      "de": "Kappe für das Ende der Sockelleiste an Türen, Schränken oder freien Wandenden. Verdeckt den Profilquerschnitt für einen sauberen Abschluss.",
+      "fr": "Embout qui ferme l’extrémité de la plinthe au droit d’une porte, d’un meuble ou d’un mur libre. Il masque la section du profilé pour une finition soignée."
+    }
+  },
+  "LE-S06": {
+    "name": {
+      "el": "Εξωτερική γωνία σοβατεπί",
+      "en": "Skirting outer corner",
+      "de": "Sockelleisten-Außenecke",
+      "fr": "Angle extérieur de plinthe"
+    },
+    "desc": {
+      "el": "Εξάρτημα για εξωτερικές γωνίες τοίχου που ενώνει δύο τμήματα σοβατεπί αλουμινίου. Τακτοποιεί την κοπή και τον αρμό στην ακμή.",
+      "en": "Fitting for outside wall corners that joins two lengths of aluminium skirting. It tidies the cut and joint at the corner.",
+      "de": "Formteil für Wand-Außenecken, das zwei Alu-Sockelleisten verbindet. Sorgt für einen sauberen Schnitt und Stoß an der Ecke.",
+      "fr": "Pièce pour angles saillants qui relie deux longueurs de plinthe aluminium. Elle soigne la coupe et la jonction à l’angle."
+    }
+  },
+  "LE-S07": {
+    "name": {
+      "el": "Εσωτερική γωνία σοβατεπί",
+      "en": "Skirting inner corner",
+      "de": "Sockelleisten-Innenecke",
+      "fr": "Angle intérieur de plinthe"
+    },
+    "desc": {
+      "el": "Εξάρτημα για εσωτερικές γωνίες που ενώνει τα άκρα των σοβατεπί στη συνάντηση δύο τοίχων. Δίνει τακτικό τελείωμα σε όλη την περίμετρο του χώρου.",
+      "en": "Fitting for inside corners that joins skirting ends where two walls meet. Gives a tidy finish around the whole room.",
+      "de": "Formteil für Innenecken, das die Sockelleisten am Zusammentreffen zweier Wände verbindet. Für einen sauberen Abschluss rund um den Raum.",
+      "fr": "Pièce pour angles rentrants qui relie les plinthes à la rencontre de deux murs. Pour une finition régulière sur tout le pourtour de la pièce."
+    }
+  },
+  "LE-S08": {
+    "name": {
+      "el": "Σοβατεπί LED χωνευτό στον σοβά",
+      "en": "Plaster-in LED skirting",
+      "de": "LED-Sockelleiste zum Einputzen",
+      "fr": "Plinthe LED à enduire"
+    },
+    "desc": {
+      "el": "Σοβατεπί αλουμινίου με φαρδιά πτερύγια που ενσωματώνεται μαζί με τον σοβά. Το κανάλι LED βρίσκεται κοντά στο δάπεδο, για χωνευτή γραμμή φωτός στη βάση του τοίχου.",
+      "en": "Wide-flanged aluminium skirting set into the plaster layer. The LED channel sits close to the floor for a flush line of light at the foot of the wall.",
+      "de": "Alu-Sockelleiste mit breiten Flanschen, die mit der Putzschicht eingebaut wird. Der LED-Kanal liegt bodennah für eine bündige Lichtlinie am Wandfuß.",
+      "fr": "Plinthe aluminium à larges ailes, noyée dans l’enduit. Le canal LED est placé près du sol pour une ligne lumineuse affleurante en pied de mur."
+    }
+  }
+}

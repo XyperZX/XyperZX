@@ -93,6 +93,14 @@ export const sections = {
     ${body('M100 72 H154 V108 H146 V80 H100 Z', k)}
     <rect x="112" y="66" width="30" height="7" rx="2" fill="#2b2e31"/>
     <g fill="#55595e"><rect x="116" y="66" width="3" height="3"/><rect x="123" y="66" width="3" height="3"/><rect x="130" y="66" width="3" height="3"/><rect x="137" y="66" width="3" height="3"/></g>`,
+  // Surface LED channel under a ceiling, light downwards
+  channel: (k) => `
+    <rect x="0" y="0" width="200" height="40" fill="var(--ctx-fill)"/><rect x="0" y="0" width="200" height="40" fill="${k.hatch}"/>
+    <polygon class="beam" points="84,72 116,72 176,198 24,198" fill="${k.beam}" opacity=".85"/>
+    ${body('M78 40 H122 V72 H116 V46 H84 V72 H78 Z', k)}
+    <rect x="86" y="44" width="28" height="4" fill="#3a3f45"/>
+    <rect x="83" y="66" width="34" height="7" rx="2" fill="#fff" opacity=".88"/>
+    ${led(88, 70, 112, 70, k)}`,
   // Plain aluminium skirting
   'skirting-plain': (k) => `
     <rect x="0" y="0" width="58" height="200" fill="var(--ctx-fill)"/><rect x="0" y="0" width="58" height="200" fill="${k.hatch}"/>

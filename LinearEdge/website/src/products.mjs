@@ -33,6 +33,16 @@ export const categories = [
       fr: 'Nez de marche avec ou sans LED pour marbre, carrelage et bois. Un pas sûr, la lumière sur l’arête.',
     },
   },
+  {
+    id: 'led', section: 'channel', slug: { el: 'profil-led', en: 'led-profiles', de: 'led-profile', fr: 'profiles-led' },
+    name: { el: 'Προφίλ LED', en: 'LED profiles', de: 'LED-Profile', fr: 'Profilés LED' },
+    lead: {
+      el: 'Επιφανειακά κανάλια, χωνευτά προφίλ με πτερύγια, κρεμαστά, γωνίες πλακιδίων και διαχυτές. Η γραμμή φωτός για κάθε επιφάνεια.',
+      en: 'Surface channels, recessed winged profiles, pendants, tile corners and diffusers. A line of light for every surface.',
+      de: 'Aufbaukanäle, Einbauprofile mit Flügeln, Pendelprofile, Fliesenecken und Abdeckungen. Die Lichtlinie für jede Oberfläche.',
+      fr: 'Canaux en applique, profilés encastrés à ailettes, suspensions, angles de carrelage et diffuseurs. La ligne de lumière pour chaque surface.',
+    },
+  },
 ];
 
 const F = { anod: 'anod', black: 'black', white: 'white', anth: 'anth', grey: 'grey', bronze: 'bronze', ral: 'ral' };
@@ -40,7 +50,7 @@ const F = { anod: 'anod', black: 'black', white: 'white', anth: 'anth', grey: 'g
 export const products = [
   // ---------- SKIRTING ----------
   {
-    code: 'LE-SK100', ref: 'Y96', cat: 'skirting', section: 'skirting', led: true,
+    code: 'LE-SK100', cat: 'skirting', section: 'skirting', led: true,
     specs: { h: 100, d: 10, len: 3000, mount: 'surface' }, finishes: [F.black, F.anth, F.white, F.grey, F.ral],
     name: { el: 'Σοβατεπί LED 100', en: 'LED skirting 100', de: 'LED-Sockelleiste 100', fr: 'Plinthe LED 100' },
     desc: {
@@ -51,7 +61,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SK80R', ref: 'Y6367', cat: 'skirting', section: 'skirting-recessed', led: true,
+    code: 'LE-SK80R', cat: 'skirting', section: 'skirting-recessed', led: true,
     specs: { h: 80, d: null, len: 3000, mount: 'recessed' }, finishes: [F.anod, F.black, F.white, F.ral],
     name: { el: 'Χωνευτό σοβατεπί LED 80', en: 'Flush LED skirting 80', de: 'Bündige LED-Sockelleiste 80', fr: 'Plinthe LED affleurante 80' },
     desc: {
@@ -62,7 +72,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SK60O', ref: 'Y6231', cat: 'skirting', section: 'skirting', led: true, verify: true,
+    code: 'LE-SK60O', cat: 'skirting', section: 'skirting', led: true, verify: true,
     specs: { h: null, d: null, len: 3000, mount: 'surface' }, finishes: [F.anod, F.black, F.ral],
     name: { el: 'Σοβατεπί LED Oval', en: 'Oval LED skirting', de: 'LED-Sockelleiste Oval', fr: 'Plinthe LED Ovale' },
     desc: {
@@ -73,7 +83,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SK80', ref: 'ALU-SUPURGELIK 80/100', cat: 'skirting', section: 'skirting-plain', led: false,
+    code: 'LE-SK80', cat: 'skirting', section: 'skirting-plain', led: false,
     specs: { h: 80, d: null, len: 3000, mount: 'surface' }, finishes: [F.anod, F.black, F.white, F.ral],
     name: { el: 'Σοβατεπί αλουμινίου 80', en: 'Aluminium skirting 80', de: 'Alu-Sockelleiste 80', fr: 'Plinthe aluminium 80' },
     desc: {
@@ -85,7 +95,7 @@ export const products = [
   },
   // ---------- CEILING / SHADOW GAP ----------
   {
-    code: 'LE-TL22', ref: 'Y6279', cat: 'ceiling', section: 'trimless', led: true,
+    code: 'LE-TL22', cat: 'ceiling', section: 'trimless', led: true,
     specs: { w: 22, len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white, F.black],
     name: { el: 'Trimless 22', en: 'Trimless 22', de: 'Trimless 22', fr: 'Trimless 22' },
     desc: {
@@ -96,7 +106,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-TL32', ref: 'Y6211', cat: 'ceiling', section: 'trimless', led: true,
+    code: 'LE-TL32', cat: 'ceiling', section: 'trimless', led: true,
     specs: { w: 32, len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white, F.black],
     name: { el: 'Trimless 32', en: 'Trimless 32', de: 'Trimless 32', fr: 'Trimless 32' },
     desc: {
@@ -107,7 +117,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-TL50', ref: 'Y6280', cat: 'ceiling', section: 'trimless', led: true,
+    code: 'LE-TL50', cat: 'ceiling', section: 'trimless', led: true,
     specs: { w: 50, len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white, F.black],
     name: { el: 'Trimless 50', en: 'Trimless 50', de: 'Trimless 50', fr: 'Trimless 50' },
     desc: {
@@ -118,7 +128,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SL15', ref: 'Y31', cat: 'ceiling', section: 'trimless', led: true,
+    code: 'LE-SL15', cat: 'ceiling', section: 'trimless', led: true,
     specs: { w: 15, len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white, F.black],
     name: { el: 'Slim 15', en: 'Slim 15', de: 'Slim 15', fr: 'Slim 15' },
     desc: {
@@ -129,7 +139,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-CC', ref: 'Y6337', cat: 'ceiling', section: 'corner', led: true, verify: true,
+    code: 'LE-CC', cat: 'ceiling', section: 'corner', led: true, verify: true,
     specs: { len: 3000, mount: 'surface' }, finishes: [F.white, F.black],
     name: { el: 'Γωνιακό LED οροφής', en: 'Ceiling-corner LED', de: 'Deckenecken-LED', fr: 'Corniche LED' },
     desc: {
@@ -140,7 +150,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-HC', ref: 'Y7055', cat: 'ceiling', section: 'corner', led: true, verify: true,
+    code: 'LE-HC', cat: 'ceiling', section: 'corner', led: true, verify: true,
     specs: { len: 3000, mount: 'plaster' }, finishes: [F.anod, F.white],
     name: { el: 'Κρυφή γωνία LED γυψοσανίδας', en: 'Hidden plasterboard corner LED', de: 'Verdeckte Trockenbau-Ecke LED', fr: 'Angle LED caché pour placo' },
     desc: {
@@ -151,7 +161,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SG10', ref: 'ALCIPAN-Z 10/12/15/20', cat: 'ceiling', section: 'shadow', led: false,
+    code: 'LE-SG10', cat: 'ceiling', section: 'shadow', led: false,
     specs: { w: 10, len: 3000, mount: 'plaster' }, finishes: [F.white, F.black],
     name: { el: 'Αρμός σκιάς 10', en: 'Shadow gap 10', de: 'Schattenfuge 10', fr: 'Joint creux 10' },
     desc: {
@@ -162,7 +172,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-SG10L', ref: 'Y6273', cat: 'ceiling', section: 'shadow', led: true, verify: true,
+    code: 'LE-SG10L', cat: 'ceiling', section: 'shadow', led: true, verify: true,
     specs: { len: 3000, mount: 'plaster' }, finishes: [F.white, F.black, F.anod],
     name: { el: 'Αρμός σκιάς LED', en: 'LED shadow gap', de: 'LED-Schattenfuge', fr: 'Joint creux LED' },
     desc: {
@@ -174,7 +184,7 @@ export const products = [
   },
   // ---------- STAIRS ----------
   {
-    code: 'LE-ST65', ref: 'Y6301', cat: 'stairs', section: 'stair', led: true,
+    code: 'LE-ST65', cat: 'stairs', section: 'stair', led: true,
     specs: { w: 65, h: 27, len: 3000, mount: 'tread' }, finishes: [F.anod, F.black, F.ral],
     name: { el: 'Σκαλοπάτι LED 65×27', en: 'LED stair nosing 65×27', de: 'LED-Treppenkante 65×27', fr: 'Nez de marche LED 65×27' },
     desc: {
@@ -185,7 +195,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-ST25', ref: '25X25 IKI CIZGILI L', cat: 'stairs', section: 'stair-antislip', led: false,
+    code: 'LE-ST25', cat: 'stairs', section: 'stair-antislip', led: false,
     specs: { w: 25, h: 25, len: 3000, mount: 'tread' }, finishes: [F.anod, F.black, F.bronze],
     name: { el: 'Γωνία σκαλοπατιού L 25×25', en: 'L stair nosing 25×25', de: 'L-Treppenkante 25×25', fr: 'Nez de marche L 25×25' },
     desc: {
@@ -196,7 +206,7 @@ export const products = [
     },
   },
   {
-    code: 'LE-STA', ref: '30X40 LASTIKLI L', cat: 'stairs', section: 'stair-antislip', led: false, verify: true,
+    code: 'LE-STA', cat: 'stairs', section: 'stair-antislip', led: false, verify: true,
     specs: { len: 3000, mount: 'tread' }, finishes: [F.anod, F.black],
     name: { el: 'Αντιολισθητική μύτη με ένθετο', en: 'Anti-slip nosing with insert', de: 'Rutschfeste Kante mit Einlage', fr: 'Nez antidérapant à insert' },
     desc: {
@@ -207,6 +217,21 @@ export const products = [
     },
   },
 ];
+
+
+// ---------- generated catalogue (tools/build_catalog.py → src/catalog.json) ----------
+import fs from 'node:fs';
+const MOUNT = { skirting: 'surface', 'skirting-plain': 'surface', 'skirting-recessed': 'recessed', trimless: 'plaster', shadow: 'plaster', stair: 'tread', 'stair-antislip': 'tread', channel: 'surface' };
+const catalog = JSON.parse(fs.readFileSync(new URL('./catalog.json', import.meta.url), 'utf8'));
+for (const c of catalog) {
+  const known = products.find((p) => p.code === c.code);
+  if (known) { known.photos = c.photos; known.material = c.material; continue; }
+  const mount = c.section === 'corner' ? (c.cat === 'ceiling' ? 'plaster' : 'surface') : MOUNT[c.section] || 'surface';
+  products.push({ code: c.code, cat: c.cat, section: c.section, led: c.led, material: c.material, photos: c.photos,
+    specs: { ...c.specs, mount }, finishes: c.finishes, name: c.name, desc: c.desc });
+}
+const codes = new Set();
+for (const p of products) { if (codes.has(p.code)) throw new Error('duplicate code ' + p.code); codes.add(p.code); }
 
 // Finishes for the colour preview (CSS values) and LED temperatures
 export const finishes = {

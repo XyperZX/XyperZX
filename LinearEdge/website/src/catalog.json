@@ -1,0 +1,3016 @@
+[
+ {
+  "code": "LE-C01",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 15,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c01-1.webp",
+   "product-le-c01-2.webp",
+   "product-le-c01-3.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Trimless 15 εύκαμπτο",
+   "en": "Trimless 15 flexible",
+   "de": "Trimless 15 flexibel",
+   "fr": "Trimless 15 flexible"
+  },
+  "desc": {
+   "el": "Εύκαμπτο trimless 15 mm για καμπύλες γραμμές φωτός σε οροφές και τοίχους γυψοσανίδας. Τα τμηματικά πτερύγια ακολουθούν την καμπύλη και χάνονται στο σπατουλάρισμα.",
+   "en": "Flexible 15 mm trimless for curved lines of light in plasterboard ceilings and walls. Segmented flanges follow the curve and disappear under the plaster.",
+   "de": "Flexibles 15 mm Trimless-Profil für geschwungene Lichtlinien in Gipskartondecken und -wänden. Segmentierte Flügel folgen der Kurve und verschwinden unter der Spachtelung.",
+   "fr": "Trimless flexible de 15 mm pour des lignes de lumière courbes dans les plafonds et murs en plaque de plâtre. Ses ailes segmentées épousent la courbe et disparaissent sous l’enduit."
+  }
+ },
+ {
+  "code": "LE-SL15",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 15,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-sl15-1.webp",
+   "product-le-sl15-2.webp",
+   "product-le-sl15-3.webp",
+   "product-le-sl15-4.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-C02",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 15,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c02-1.webp",
+   "product-le-c02-2.webp",
+   "product-le-c02-3.webp",
+   "product-le-c02-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Trimless 15",
+   "en": "Trimless 15",
+   "de": "Trimless 15",
+   "fr": "Trimless 15"
+  },
+  "desc": {
+   "el": "Trimless 15 mm για λεπτή γραμμή φωτός χωρίς πλαίσιο σε οροφές και τοίχους γυψοσανίδας. Τα διάτρητα πτερύγια σπατουλάρονται και το φως γίνεται μέρος της επιφάνειας.",
+   "en": "15 mm trimless for a fine, frameless line of light in plasterboard ceilings and walls. Perforated flanges are plastered in, making the light part of the surface.",
+   "de": "15 mm Trimless für eine feine, rahmenlose Lichtlinie in Gipskartondecken und -wänden. Die gelochten Flügel werden eingespachtelt, das Licht wird Teil der Fläche.",
+   "fr": "Trimless de 15 mm pour une fine ligne de lumière sans cadre dans les plafonds et murs en plaque de plâtre. Ses ailes perforées s’enduisent, la lumière fait corps avec la surface."
+  }
+ },
+ {
+  "code": "LE-C03",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 15,
+   "len": 3000
+  },
+  "finishes": [
+   "black"
+  ],
+  "photos": [
+   "product-le-c03-1.webp",
+   "product-le-c03-2.webp",
+   "product-le-c03-3.webp",
+   "product-le-c03-4.webp",
+   "product-le-c03-5.webp",
+   "product-le-c03-6.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Slim 15 με ελατήρια",
+   "en": "Slim 15 with spring clips",
+   "de": "Slim 15 mit Federklemmen",
+   "fr": "Slim 15 à ressorts"
+  },
+  "desc": {
+   "el": "Slim 15 mm που στερεώνεται με ελατήρια στο άνοιγμα της γυψοσανίδας, με ορατό λεπτό πλαίσιο. Απαιτεί διαφορετικό σχεδιασμό τοποθέτησης από το απλό Slim.",
+   "en": "15 mm slim profile held by spring clips in the plasterboard cut-out, with a thin visible frame. Requires different installation planning from the standard Slim.",
+   "de": "15 mm Slim-Profil, das mit Federklemmen im Gipskartonausschnitt gehalten wird, mit schmalem sichtbarem Rahmen. Erfordert eine andere Montageplanung als das Standard-Slim.",
+   "fr": "Profilé slim de 15 mm maintenu par ressorts dans la découpe de la plaque, avec un fin cadre visible. Sa pose se prévoit différemment du Slim standard."
+  }
+ },
+ {
+  "code": "LE-C04",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 18,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c04-1.webp",
+   "product-le-c04-2.webp",
+   "product-le-c04-3.webp",
+   "product-le-c04-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανεστραμμένο trimless 18",
+   "en": "Inverted trimless 18",
+   "de": "Invertiertes Trimless 18",
+   "fr": "Trimless inversé 18"
+  },
+  "desc": {
+   "el": "Ανεστραμμένο trimless 18 mm με τα πτερύγια στο ύψος της βάσης του καναλιού. Για λεπτομέρειες γυψοσανίδας όπου το άνοιγμα φωτός τοποθετείται ανάλογα με τις στρώσεις.",
+   "en": "18 mm inverted trimless with flanges at the level of the channel base. For plasterboard details where the light opening is set according to the build-up layers.",
+   "de": "Invertiertes 18 mm Trimless mit Flügeln auf Höhe des Kanalbodens. Für Trockenbaudetails, bei denen die Lichtöffnung nach dem Schichtaufbau positioniert wird.",
+   "fr": "Trimless inversé de 18 mm, ailes au niveau du fond du canal. Pour les détails en plaque de plâtre où l’ouverture lumineuse se cale selon les couches de finition."
+  }
+ },
+ {
+  "code": "LE-L01",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 10,
+   "h": 18,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l01-1.webp",
+   "product-le-l01-2.webp",
+   "product-le-l01-3.webp",
+   "product-le-l01-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κανάλι LED 10×18",
+   "en": "LED channel 10×18",
+   "de": "LED-Kanalprofil 10×18",
+   "fr": "Profilé LED 10×18"
+  },
+  "desc": {
+   "el": "Επιφανειακό κανάλι αλουμινίου 18,4 × 10 mm χωρίς πτερύγια, για ράφια, ντουλάπια και διακοσμητικές επιφάνειες. Το κάλυμμα κρατά την ταινία LED σε καθαρή, ευθεία γραμμή.",
+   "en": "Surface-mounted 18.4 × 10 mm aluminium channel without wings, for shelves, cabinets and decorative surfaces. The cover keeps the LED strip in a clean, straight line.",
+   "de": "Aufbau-Alukanal 18,4 × 10 mm ohne Flügel für Regale, Schränke und dekorative Flächen. Die Abdeckung führt den LED-Streifen in einer sauberen, geraden Linie.",
+   "fr": "Profilé aluminium en applique de 18,4 × 10 mm sans ailettes, pour étagères, meubles et surfaces décoratives. Le diffuseur maintient le ruban LED en ligne droite et nette."
+  }
+ },
+ {
+  "code": "LE-L02",
+  "cat": "led",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 10,
+   "h": 23,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l02-1.webp",
+   "product-le-l02-2.webp",
+   "product-le-l02-3.webp",
+   "product-le-l02-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Χωνευτό προφίλ LED με πτερύγια 10×23",
+   "en": "Recessed winged LED profile 10×23",
+   "de": "Einbau-LED-Profil mit Flügeln 10×23",
+   "fr": "Profilé LED encastré à ailettes 10×23"
+  },
+  "desc": {
+   "el": "Χωνευτό προφίλ αλουμινίου με πλαϊνά πτερύγια που καλύπτουν τις άκρες της εγκοπής. Χαμηλό και φαρδύ, για γραμμικό φωτισμό σε έπιπλα και διακοσμητικές επιφάνειες.",
+   "en": "Recessed aluminium profile whose side wings neatly cover the edges of the groove. Low and wide, for linear lighting in furniture and decorative surfaces.",
+   "de": "Einbau-Aluprofil, dessen seitliche Flügel die Nutkanten sauber abdecken. Flach und breit, für Linienlicht in Möbeln und dekorativen Flächen.",
+   "fr": "Profilé aluminium encastré dont les ailettes latérales masquent les bords de la rainure. Bas et large, pour un éclairage linéaire dans le mobilier et les surfaces décoratives."
+  }
+ },
+ {
+  "code": "LE-T01",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 10,
+   "h": 24,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t01-1.webp",
+   "product-le-t01-2.webp",
+   "product-le-t01-3.webp",
+   "product-le-t01-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη L 10×24 με αυλακώσεις",
+   "en": "Grooved L nosing 10×24",
+   "de": "L-Treppenkante 10×24, gerillt",
+   "fr": "Nez de marche L 10×24 rainuré"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου L 10 × 24 mm με αυλακώσεις στην πάνω επιφάνεια. Ολοκληρώνει την επένδυση με καθαρή γραμμή στην ακμή του σκαλιού.",
+   "en": "10 × 24 mm aluminium L stair nosing with a grooved top face. Finishes the tread covering with a crisp line at the step edge.",
+   "de": "Alu-L-Treppenkante 10 × 24 mm mit gerillter Oberseite. Schließt den Stufenbelag mit einer klaren Linie an der Kante ab.",
+   "fr": "Nez de marche aluminium L 10 × 24 mm à dessus rainuré. Il termine le revêtement par une ligne nette en bord de marche."
+  }
+ },
+ {
+  "code": "LE-L03",
+  "cat": "led",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 10,
+   "h": 36,
+   "len": 3000
+  },
+  "finishes": [
+   "anod",
+   "black"
+  ],
+  "photos": [
+   "product-le-l03-1.webp",
+   "product-le-l03-2.webp",
+   "product-le-l03-3.webp",
+   "product-le-l03-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Χωνευτό προφίλ LED με πτερύγια 10×36",
+   "en": "Recessed winged LED profile 10×36",
+   "de": "Einbau-LED-Profil mit Flügeln 10×36",
+   "fr": "Profilé LED encastré à ailettes 10×36"
+  },
+  "desc": {
+   "el": "Χωνευτό προφίλ με φαρδιά πτερύγια και συνολικό πλάτος 36,2 mm, που πλαισιώνει τη γραμμή φωτός. Διατίθεται σε ακατέργαστο, ματ ή βαμμένο φινίρισμα για ταίριασμα με τη διακόσμηση.",
+   "en": "Recessed profile with wide wings and a 36.2 mm overall width that frames the line of light. Available raw, matt or painted to match the interior.",
+   "de": "Einbauprofil mit breiten Flügeln und 36,2 mm Gesamtbreite, das die Lichtlinie einrahmt. Erhältlich roh, matt oder lackiert, passend zum Interieur.",
+   "fr": "Profilé encastré à larges ailettes, 36,2 mm de largeur totale, qui encadre la ligne lumineuse. Disponible brut, mat ou laqué pour s’accorder au décor."
+  }
+ },
+ {
+  "code": "LE-L04",
+  "cat": "led",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 10,
+   "h": 50,
+   "len": 3000
+  },
+  "finishes": [
+   "anod",
+   "black"
+  ],
+  "photos": [
+   "product-le-l04-1.webp",
+   "product-le-l04-2.webp",
+   "product-le-l04-3.webp",
+   "product-le-l04-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Χωνευτό προφίλ LED με πτερύγια 10×50",
+   "en": "Recessed winged LED profile 10×50",
+   "de": "Einbau-LED-Profil mit Flügeln 10×50",
+   "fr": "Profilé LED encastré à ailettes 10×50"
+  },
+  "desc": {
+   "el": "Φαρδύ χωνευτό προφίλ αλουμινίου με έντονα πτερύγια, για χωνευτές εφαρμογές που ζητούν πλατιά γραμμή φωτός. Τα πτερύγια δημιουργούν καθαρό πλαίσιο γύρω από το φως.",
+   "en": "Wide recessed aluminium profile with pronounced wings, for built-in applications that call for a broad line of light. The wings form a clean frame around it.",
+   "de": "Breites Einbau-Aluprofil mit markanten Flügeln für Anwendungen, die eine breite Lichtlinie verlangen. Die Flügel bilden einen sauberen Rahmen um das Licht.",
+   "fr": "Profilé aluminium encastré large à ailettes marquées, pour les poses qui demandent une ligne lumineuse généreuse. Les ailettes forment un cadre net autour de la lumière."
+  }
+ },
+ {
+  "code": "LE-T02",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 11,
+   "len": 3000
+  },
+  "finishes": [
+   "black"
+  ],
+  "photos": [
+   "product-le-t02-1.webp",
+   "product-le-t02-2.webp",
+   "product-le-t02-3.webp",
+   "product-le-t02-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη 11 mm με λάστιχο",
+   "en": "11 mm nosing with rubber insert",
+   "de": "Treppenkante 11 mm mit Gummieinlage",
+   "fr": "Nez de marche 11 mm à insert caoutchouc"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου 11 mm με λαστιχένιο αντιολισθητικό ένθετο στο άκρο. Μεταλλικό τελείωμα στην επένδυση και ξεχωριστή επιφάνεια πατήματος.",
+   "en": "11 mm aluminium stair nosing with an anti-slip rubber insert at the edge. A metal finish to the covering with a distinct contact strip.",
+   "de": "Alu-Treppenkante 11 mm mit rutschhemmender Gummieinlage an der Kante. Metallischer Belagabschluss mit separater Trittfläche.",
+   "fr": "Nez de marche aluminium 11 mm avec insert caoutchouc antidérapant en bordure. Une finition métal du revêtement et une bande de contact distincte."
+  }
+ },
+ {
+  "code": "LE-L05",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 12,
+   "h": 18,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l05-1.webp",
+   "product-le-l05-2.webp",
+   "product-le-l05-3.webp",
+   "product-le-l05-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κανάλι LED 12×18",
+   "en": "LED channel 12×18",
+   "de": "LED-Kanalprofil 12×18",
+   "fr": "Profilé LED 12×18"
+  },
+  "desc": {
+   "el": "Επιφανειακό κανάλι αλουμινίου 18,4 × 12,6 mm χωρίς πτερύγια, για καθαρή γραμμή LED πάνω σε κάθε επιφάνεια. Το ψηλότερο προφίλ δίνει περισσότερη ευελιξία στην τοποθέτηση της ταινίας και του καλύμματος.",
+   "en": "Surface-mounted 18.4 × 12.6 mm aluminium channel without wings for a clean LED line on any surface. The deeper section gives more room for strip and cover placement.",
+   "de": "Aufbau-Alukanal 18,4 × 12,6 mm ohne Flügel für eine saubere LED-Linie auf jeder Fläche. Der höhere Querschnitt bietet mehr Spielraum für Streifen und Abdeckung.",
+   "fr": "Profilé aluminium en applique de 18,4 × 12,6 mm sans ailettes, pour une ligne LED nette sur toute surface. Sa section plus haute laisse plus de marge pour le ruban et le diffuseur."
+  }
+ },
+ {
+  "code": "LE-L06",
+  "cat": "led",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 12,
+   "h": 24,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l06-1.webp",
+   "product-le-l06-2.webp",
+   "product-le-l06-3.webp",
+   "product-le-l06-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Χωνευτό προφίλ LED με πτερύγια 12×24",
+   "en": "Recessed winged LED profile 12×24",
+   "de": "Einbau-LED-Profil mit Flügeln 12×24",
+   "fr": "Profilé LED encastré à ailettes 12×24"
+  },
+  "desc": {
+   "el": "Χωνευτό προφίλ αλουμινίου: το σώμα μπαίνει στην εγκοπή και τα πτερύγια φινίρουν την επιφάνεια. Για χωνευτό γραμμικό φωτισμό σε έπιπλα και εσωτερικές λεπτομέρειες.",
+   "en": "Recessed aluminium profile: the body sits in the groove while the wings finish the surface. For flush linear lighting in furniture and interior details.",
+   "de": "Einbau-Aluprofil: Der Körper sitzt in der Nut, die Flügel schließen die Oberfläche sauber ab. Für bündiges Linienlicht in Möbeln und Innenausbaudetails.",
+   "fr": "Profilé aluminium encastré : le corps se loge dans la rainure, les ailettes assurent la finition. Pour un éclairage linéaire affleurant dans le mobilier et les détails intérieurs."
+  }
+ },
+ {
+  "code": "LE-L07",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 12,
+   "h": 38,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l07-1.webp",
+   "product-le-l07-2.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κρεμαστό προφίλ LED διπλού καναλιού 12×38",
+   "en": "Twin-channel pendant LED profile 12×38",
+   "de": "Pendel-LED-Profil mit Doppelkanal 12×38",
+   "fr": "Profilé LED suspendu double canal 12×38"
+  },
+  "desc": {
+   "el": "Ενιαία διατομή αλουμινίου με δύο οβάλ κανάλια LED που φωτίζουν προς διαφορετικές κατευθύνσεις. Για κρεμαστά φωτιστικά και διακοσμητικά έργα φωτισμού κατά παραγγελία.",
+   "en": "A single aluminium section with two oval LED channels emitting in different directions. For custom pendant luminaires and decorative lighting projects.",
+   "de": "Ein Aluprofil mit zwei ovalen LED-Kanälen, die in unterschiedliche Richtungen abstrahlen. Für individuelle Pendelleuchten und dekorative Lichtprojekte.",
+   "fr": "Une seule section aluminium avec deux canaux LED ovales éclairant dans des directions différentes. Pour suspensions sur mesure et projets d’éclairage décoratif."
+  }
+ },
+ {
+  "code": "LE-L08",
+  "cat": "led",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 12,
+   "h": 45,
+   "len": 3000
+  },
+  "finishes": [
+   "black"
+  ],
+  "photos": [
+   "product-le-l08-1.webp",
+   "product-le-l08-2.webp",
+   "product-le-l08-3.webp",
+   "product-le-l08-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Χωνευτό προφίλ LED με πτερύγια 12×45",
+   "en": "Recessed winged LED profile 12×45",
+   "de": "Einbau-LED-Profil mit Flügeln 12×45",
+   "fr": "Profilé LED encastré à ailettes 12×45"
+  },
+  "desc": {
+   "el": "Χωνευτό προφίλ με σώμα 22 mm και φαρδιά πτερύγια που δίνουν έντονο πλαίσιο στη γραμμή φωτός. Ακατέργαστο, ματ ή βαμμένο, για ταίριασμα με τις γύρω επιφάνειες.",
+   "en": "Recessed profile with a 22 mm body and wide wings that give the line of light a bold frame. Raw, matt or painted to match surrounding surfaces.",
+   "de": "Einbauprofil mit 22 mm Körper und breiten Flügeln, die der Lichtlinie einen markanten Rahmen geben. Roh, matt oder lackiert, passend zu den umliegenden Flächen.",
+   "fr": "Profilé encastré au corps de 22 mm, dont les larges ailettes donnent un cadre affirmé à la ligne lumineuse. Brut, mat ou laqué selon les surfaces voisines."
+  }
+ },
+ {
+  "code": "LE-L09",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 12,
+   "h": 7,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l09-1.webp",
+   "product-le-l09-2.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Οβάλ κρεμαστό προφίλ LED 12×7",
+   "en": "Oval pendant LED profile 12×7",
+   "de": "Ovales Pendel-LED-Profil 12×7",
+   "fr": "Profilé LED suspendu ovale 12×7"
+  },
+  "desc": {
+   "el": "Προφίλ αλουμινίου με στρογγυλεμένη οβάλ διατομή, που φιλοξενεί την ταινία LED στο εσωτερικό του κανάλι. Δίνει μαλακή μορφή σε κρεμαστά και διακοσμητικά φωτιστικά.",
+   "en": "Aluminium profile with a rounded oval section, carrying the LED strip in its inner channel. Gives pendant and decorative luminaires a softer form.",
+   "de": "Aluprofil mit abgerundetem, ovalem Querschnitt, das den LED-Streifen im Innenkanal aufnimmt. Verleiht Pendel- und Dekorleuchten eine weichere Form.",
+   "fr": "Profilé aluminium à section ovale arrondie, qui accueille le ruban LED dans son canal intérieur. Il donne une forme plus douce aux suspensions et luminaires décoratifs."
+  }
+ },
+ {
+  "code": "LE-L10",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 14,
+   "h": 13,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l10-1.webp",
+   "product-le-l10-2.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Στρογγυλό κρεμαστό προφίλ LED 14×13",
+   "en": "Round pendant LED profile 14×13",
+   "de": "Rundes Pendel-LED-Profil 14×13",
+   "fr": "Profilé LED suspendu rond 14×13"
+  },
+  "desc": {
+   "el": "Προφίλ αλουμινίου με καμπύλο σώμα και ξεχωριστό κανάλι LED, για διακοσμητικά και κρεμαστά φωτιστικά. Το στρογγυλό πάνω μέρος δίνει όγκο στο ορατό σώμα του φωτιστικού.",
+   "en": "Aluminium profile with a curved body and a separate LED channel, for decorative and pendant luminaires. The rounded top gives volume to the visible body of the fixture.",
+   "de": "Aluprofil mit gewölbtem Körper und separatem LED-Kanal für Dekor- und Pendelleuchten. Die runde Oberseite verleiht dem sichtbaren Leuchtenkörper Volumen.",
+   "fr": "Profilé aluminium au corps galbé avec canal LED séparé, pour luminaires décoratifs et suspensions. Le dessus arrondi donne du volume au corps visible du luminaire."
+  }
+ },
+ {
+  "code": "LE-C05",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 22,
+   "len": 3000
+  },
+  "finishes": [
+   "black"
+  ],
+  "photos": [
+   "product-le-c05-1.webp",
+   "product-le-c05-2.webp",
+   "product-le-c05-3.webp",
+   "product-le-c05-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Slim 22",
+   "en": "Slim 22",
+   "de": "Slim 22",
+   "fr": "Slim 22"
+  },
+  "desc": {
+   "el": "Slim 22 mm με ορατά επίπεδα πτερύγια που πλαισιώνουν τη γραμμή φωτός. Για οροφές γυψοσανίδας όπου η λεπτή γραμμή θέλει λίγο περισσότερη παρουσία.",
+   "en": "22 mm slim profile with visible flat flanges framing the line of light. For plasterboard ceilings where a fine line needs a little more presence.",
+   "de": "22 mm Slim-Profil mit sichtbaren flachen Flügeln, die die Lichtlinie rahmen. Für Gipskartondecken, in denen die feine Linie etwas präsenter sein soll.",
+   "fr": "Profilé slim de 22 mm aux ailes plates visibles qui encadrent la ligne de lumière. Pour les plafonds en plaque où la ligne fine doit s’affirmer un peu plus."
+  }
+ },
+ {
+  "code": "LE-TL22",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 22,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-tl22-1.webp",
+   "product-le-tl22-2.webp",
+   "product-le-tl22-3.webp",
+   "product-le-tl22-4.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-C06",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 25,
+   "len": 3000
+  },
+  "finishes": [
+   "black"
+  ],
+  "photos": [
+   "product-le-c06-1.webp",
+   "product-le-c06-2.webp",
+   "product-le-c06-3.webp",
+   "product-le-c06-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Slim 25",
+   "en": "Slim 25",
+   "de": "Slim 25",
+   "fr": "Slim 25"
+  },
+  "desc": {
+   "el": "Slim 25 mm για γραμμή φωτός με ορατό πλαίσιο σε οροφές και τοίχους γυψοσανίδας. Τα επίπεδα πτερύγια δίνουν καθαρό τελείωμα γύρω από το φως.",
+   "en": "25 mm slim profile for a framed line of light in plasterboard ceilings and walls. Flat flanges give a clean finish around the light.",
+   "de": "25 mm Slim-Profil für eine gerahmte Lichtlinie in Gipskartondecken und -wänden. Flache Flügel sorgen für einen sauberen Abschluss rund um das Licht.",
+   "fr": "Profilé slim de 25 mm pour une ligne de lumière encadrée au plafond et au mur en plaque. Les ailes plates offrent une finition nette autour de la lumière."
+  }
+ },
+ {
+  "code": "LE-C07",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 25,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c07-1.webp",
+   "product-le-c07-2.webp",
+   "product-le-c07-3.webp",
+   "product-le-c07-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Trimless 25",
+   "en": "Trimless 25",
+   "de": "Trimless 25",
+   "fr": "Trimless 25"
+  },
+  "desc": {
+   "el": "Trimless 25 mm, η ενδιάμεση επιλογή ανάμεσα στα στενά και τα φαρδιά προφίλ. Τα διάτρητα πτερύγια κρύβονται στο σπατουλάρισμα της γυψοσανίδας.",
+   "en": "25 mm trimless, the middle option between narrow and wide profiles. Perforated flanges disappear under the plasterboard finish.",
+   "de": "25 mm Trimless, die Mitte zwischen schmalen und breiten Profilen. Die gelochten Flügel verschwinden in der Spachtelung des Gipskartons.",
+   "fr": "Trimless de 25 mm, l’entre-deux entre profilés étroits et larges. Ses ailes perforées disparaissent sous l’enduit de la plaque."
+  }
+ },
+ {
+  "code": "LE-L11",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 22,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l11-1.webp",
+   "product-le-l11-2.webp",
+   "product-le-l11-3.webp",
+   "product-le-l11-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κανάλι LED 22",
+   "en": "LED channel 22",
+   "de": "LED-Kanalprofil 22",
+   "fr": "Profilé LED 22"
+  },
+  "desc": {
+   "el": "Επιφανειακό κανάλι αλουμινίου 22 × 13,5 mm για μεσαίου πλάτους γραμμή φωτός σε επίπεδες επιφάνειες. Χωρίς πτερύγια, με υποδοχή καλύμματος για τακτικό φινίρισμα.",
+   "en": "Surface-mounted 22 × 13.5 mm aluminium channel for a medium-width line of light on flat surfaces. Wingless, with a cover slot for a neat finish.",
+   "de": "Aufbau-Alukanal 22 × 13,5 mm für eine mittelbreite Lichtlinie auf ebenen Flächen. Ohne Flügel, mit Abdeckungsnut für einen sauberen Abschluss.",
+   "fr": "Profilé aluminium en applique de 22 × 13,5 mm pour une ligne lumineuse de largeur moyenne sur surfaces planes. Sans ailettes, avec rainure pour diffuseur."
+  }
+ },
+ {
+  "code": "LE-T03",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 22,
+   "h": 38,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t03-1.webp",
+   "product-le-t03-2.webp",
+   "product-le-t03-3.webp",
+   "product-le-t03-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη L 22×38 με αυλακώσεις",
+   "en": "Grooved L nosing 22×38",
+   "de": "L-Treppenkante 22×38, gerillt",
+   "fr": "Nez de marche L 22×38 rainuré"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου L 22 × 38 mm που καλύπτει μαζί την οριζόντια επένδυση και την μπροστινή ακμή. Το αυλακωτό πάνω σκέλος σχηματίζει συνεχή γραμμή σε όλη τη σκάλα.",
+   "en": "22 × 38 mm aluminium L stair nosing covering both the tread finish and the front edge. The grooved top leg draws a continuous line along the stair.",
+   "de": "Alu-L-Treppenkante 22 × 38 mm, die Trittbelag und Vorderkante in einem Profil abschließt. Der gerillte obere Schenkel zieht eine durchgehende Linie entlang der Treppe.",
+   "fr": "Nez de marche aluminium L 22 × 38 mm qui couvre à la fois le revêtement et le chant avant. L’aile supérieure rainurée dessine une ligne continue sur tout l’escalier."
+  }
+ },
+ {
+  "code": "LE-T04",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 25,
+   "h": 24,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t04-1.webp",
+   "product-le-t04-2.webp",
+   "product-le-t04-3.webp",
+   "product-le-t04-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη L 25×24 με πυκνές αυλακώσεις",
+   "en": "Multi-grooved L nosing 25×24",
+   "de": "L-Treppenkante 25×24, mehrfach gerillt",
+   "fr": "Nez de marche L 25×24 multi-rainures"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου L 25 × 24 mm με πυκνές αυλακώσεις στην πάνω επιφάνεια. Καλύπτει το άκρο της επένδυσης και την μπροστινή αναδίπλωση με έντονη μεταλλική γραμμή.",
+   "en": "25 × 24 mm aluminium L stair nosing with closely spaced grooves on top. Covers the covering edge and front return with a distinct metal line.",
+   "de": "Alu-L-Treppenkante 25 × 24 mm mit eng gesetzten Rillen auf der Oberseite. Deckt Belagkante und vordere Abkantung mit einer markanten Metalllinie ab.",
+   "fr": "Nez de marche aluminium L 25 × 24 mm à rainures serrées sur le dessus. Il couvre le bord du revêtement et le retour avant d’une ligne métal affirmée."
+  }
+ },
+ {
+  "code": "LE-ST25",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 25,
+   "h": 25,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-st25-1.webp",
+   "product-le-st25-2.webp",
+   "product-le-st25-3.webp",
+   "product-le-st25-4.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-T05",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 25,
+   "h": 40,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t05-1.webp",
+   "product-le-t05-2.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη L 25×40 με λάστιχο",
+   "en": "L nosing 25×40 with rubber insert",
+   "de": "L-Treppenkante 25×40 mit Gummieinlage",
+   "fr": "Nez de marche L 25×40 à insert caoutchouc"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου L 25 × 40 mm με λαστιχένιο αντιολισθητικό ένθετο στο οριζόντιο σκέλος. Το κάθετο σκέλος καλύπτει το άκρο της επένδυσης.",
+   "en": "25 × 40 mm aluminium L stair nosing with an anti-slip rubber insert in the horizontal leg. The vertical leg covers the edge of the covering.",
+   "de": "Alu-L-Treppenkante 25 × 40 mm mit rutschhemmender Gummieinlage im waagerechten Schenkel. Der senkrechte Schenkel deckt die Belagkante ab.",
+   "fr": "Nez de marche aluminium L 25 × 40 mm avec insert caoutchouc antidérapant dans l’aile horizontale. L’aile verticale couvre le chant du revêtement."
+  }
+ },
+ {
+  "code": "LE-C08",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 20,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c08-1.webp",
+   "product-le-c08-2.webp",
+   "product-le-c08-3.webp",
+   "product-le-c08-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανεστραμμένο trimless 20",
+   "en": "Inverted trimless 20",
+   "de": "Invertiertes Trimless 20",
+   "fr": "Trimless inversé 20"
+  },
+  "desc": {
+   "el": "Ανεστραμμένο trimless 20 mm, ύψους 14 mm, με διάτρητα πτερύγια που ξεκινούν από τη βάση του καναλιού. Για λεπτομέρειες γυψοσανίδας που χρειάζονται ανεστραμμένη τοποθέτηση.",
+   "en": "20 mm inverted trimless, 14 mm high, with perforated flanges extending from the channel base. For plasterboard details that call for an inverted fit.",
+   "de": "Invertiertes 20 mm Trimless, 14 mm hoch, mit gelochten Flügeln ab dem Kanalboden. Für Trockenbaudetails, die eine invertierte Einbaulage verlangen.",
+   "fr": "Trimless inversé de 20 mm, haut de 14 mm, aux ailes perforées partant du fond du canal. Pour les détails en plaque qui demandent une pose inversée."
+  }
+ },
+ {
+  "code": "LE-C09",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 32,
+   "len": 3000
+  },
+  "finishes": [
+   "black"
+  ],
+  "photos": [
+   "product-le-c09-1.webp",
+   "product-le-c09-2.webp",
+   "product-le-c09-3.webp",
+   "product-le-c09-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Slim 32",
+   "en": "Slim 32",
+   "de": "Slim 32",
+   "fr": "Slim 32"
+  },
+  "desc": {
+   "el": "Slim 32 mm για φαρδύτερη επιφάνεια φωτός με ορατό πλαίσιο. Δίνει έντονη γραμμική λάμψη σε οροφές γυψοσανίδας, και σε μαύρο ή ειδική βαφή.",
+   "en": "32 mm slim profile for a wider, framed light surface. Delivers a pronounced linear glow in plasterboard ceilings, also in black or custom paint.",
+   "de": "32 mm Slim-Profil für eine breitere, gerahmte Lichtfläche. Für markantes Linienlicht in Gipskartondecken, auch in Schwarz oder Sonderlackierung.",
+   "fr": "Profilé slim de 32 mm pour une surface lumineuse plus large et encadrée. Une ligne affirmée dans les plafonds en plaque, aussi en noir ou peinture spéciale."
+  }
+ },
+ {
+  "code": "LE-TL32",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 32,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-tl32-1.webp",
+   "product-le-tl32-2.webp",
+   "product-le-tl32-3.webp",
+   "product-le-tl32-4.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-STA",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 30,
+   "h": 40,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-sta-1.webp",
+   "product-le-sta-2.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-T06",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 30,
+   "h": 40,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t06-1.webp",
+   "product-le-t06-2.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη L 30×40 με λάστιχο, λοξοτομημένη",
+   "en": "Chamfered L nosing 30×40 with rubber insert",
+   "de": "L-Treppenkante 30×40 mit Gummieinlage, gefast",
+   "fr": "Nez de marche L 30×40 chanfreiné à insert caoutchouc"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου L 30 × 40 mm με λαστιχένιο αντιολισθητικό ένθετο και λοξοτομημένη ακμή. Το μεταλλικό πλαίσιο αναδεικνύει την περιοχή πατήματος.",
+   "en": "30 × 40 mm aluminium L stair nosing combining an anti-slip rubber insert with a chamfered edge. The metal frame clearly defines the contact area.",
+   "de": "Alu-L-Treppenkante 30 × 40 mm mit rutschhemmender Gummieinlage und gefaster Kante. Der Metallrahmen setzt die Trittfläche deutlich ab.",
+   "fr": "Nez de marche aluminium L 30 × 40 mm associant insert caoutchouc antidérapant et arête chanfreinée. Le cadre métal souligne la zone de contact."
+  }
+ },
+ {
+  "code": "LE-T07",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 30,
+   "h": 55,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t07-1.webp",
+   "product-le-t07-2.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη L 30×55 Lux με λάστιχο",
+   "en": "Lux L nosing 30×55 with rubber insert",
+   "de": "L-Treppenkante Lux 30×55 mit Gummieinlage",
+   "fr": "Nez de marche L Lux 30×55 à insert caoutchouc"
+  },
+  "desc": {
+   "el": "Φαρδιά μύτη σκαλοπατιού αλουμινίου L 30 × 55 mm με λαστιχένιο αντιολισθητικό ένθετο. Τα αυλακωτά πτερύγια δεξιά κι αριστερά του λάστιχου πλαισιώνουν έντονα την ακμή.",
+   "en": "Wide 30 × 55 mm aluminium L stair nosing with an anti-slip rubber insert. Grooved flanks either side of the rubber give the edge a strong frame.",
+   "de": "Breite Alu-L-Treppenkante 30 × 55 mm mit rutschhemmender Gummieinlage. Gerillte Flanken beidseits des Gummis rahmen die Kante markant ein.",
+   "fr": "Large nez de marche aluminium L 30 × 55 mm à insert caoutchouc antidérapant. Les flancs rainurés de part et d’autre encadrent nettement l’arête."
+  }
+ },
+ {
+  "code": "LE-L12",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 32,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l12-1.webp",
+   "product-le-l12-2.webp",
+   "product-le-l12-3.webp",
+   "product-le-l12-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κανάλι LED 32",
+   "en": "LED channel 32",
+   "de": "LED-Kanalprofil 32",
+   "fr": "Profilé LED 32"
+  },
+  "desc": {
+   "el": "Επιφανειακό κανάλι αλουμινίου 32 × 13,5 mm για πλατύτερη επιφάνεια φωτός. Χωρίς πτερύγια, δίνει φαρδιά αλλά λιτή γραμμή.",
+   "en": "Surface-mounted 32 × 13.5 mm aluminium channel for a wider light surface. Wingless, it creates a broad yet understated line.",
+   "de": "Aufbau-Alukanal 32 × 13,5 mm für eine breitere Lichtfläche. Ohne Flügel entsteht eine breite, aber zurückhaltende Linie.",
+   "fr": "Profilé aluminium en applique de 32 × 13,5 mm pour une surface lumineuse plus large. Sans ailettes, il dessine une ligne ample mais sobre."
+  }
+ },
+ {
+  "code": "LE-L13",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 40,
+   "h": 15,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l13-1.webp",
+   "product-le-l13-2.webp",
+   "product-le-l13-3.webp",
+   "product-le-l13-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κανάλι LED 40",
+   "en": "LED channel 40",
+   "de": "LED-Kanalprofil 40",
+   "fr": "Profilé LED 40"
+  },
+  "desc": {
+   "el": "Επιφανειακό κανάλι αλουμινίου 40 × 15 mm για μεγάλη επιφάνεια φωτός σε γραμμικές συνθέσεις. Χωρίς πτερύγια, για λιτή γραμμή πάνω στην επιφάνεια.",
+   "en": "Surface-mounted 40 × 15 mm aluminium channel for a large light surface in linear designs. Wingless, for a clean line on the surface.",
+   "de": "Aufbau-Alukanal 40 × 15 mm für eine große Lichtfläche in linearen Gestaltungen. Ohne Flügel, für eine schlichte Linie auf der Oberfläche.",
+   "fr": "Profilé aluminium en applique de 40 × 15 mm pour une grande surface lumineuse dans les compositions linéaires. Sans ailettes, pour une ligne sobre."
+  }
+ },
+ {
+  "code": "LE-L14",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 4,
+   "len": 3000
+  },
+  "finishes": [
+   "anod",
+   "bronze",
+   "black",
+   "white"
+  ],
+  "photos": [
+   "product-le-l14-1.webp",
+   "product-le-l14-2.webp",
+   "product-le-l14-3.webp",
+   "product-le-l14-4.webp",
+   "product-le-l14-5.webp",
+   "product-le-l14-6.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Προφίλ ένωσης H με LED για πάνελ PVC 4",
+   "en": "LED H-joint for PVC panels 4",
+   "de": "LED-H-Verbindungsprofil für PVC-Paneele 4",
+   "fr": "Profilé de jonction H LED pour panneaux PVC 4"
+  },
+  "desc": {
+   "el": "Προφίλ ένωσης H από αλουμίνιο για πάνελ τοίχου PVC πάχους 4 mm, με κεντρικό κανάλι LED. Τα πάνελ κουμπώνουν στις δύο υποδοχές και ο αρμός γίνεται φωτεινή γραμμή.",
+   "en": "Aluminium H-joint for 4 mm PVC wall panels with a central LED channel. Panels slot into either side and the joint becomes a line of light.",
+   "de": "Alu-H-Verbindungsprofil für 4 mm PVC-Wandpaneele mit mittigem LED-Kanal. Die Paneele greifen beidseitig ein, die Fuge wird zur Lichtlinie.",
+   "fr": "Jonction H en aluminium pour panneaux muraux PVC de 4 mm, avec canal LED central. Les panneaux s’insèrent de chaque côté et le joint devient une ligne de lumière."
+  }
+ },
+ {
+  "code": "LE-L15",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 50,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l15-1.webp",
+   "product-le-l15-2.webp",
+   "product-le-l15-3.webp",
+   "product-le-l15-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κανάλι LED 50",
+   "en": "LED channel 50",
+   "de": "LED-Kanalprofil 50",
+   "fr": "Profilé LED 50"
+  },
+  "desc": {
+   "el": "Επιφανειακό κανάλι αλουμινίου 49,4 × 14,5 mm χωρίς πτερύγια, για φαρδιά ζώνη φωτός. Η μεγάλη διατομή επιτρέπει τον συνδυαστικό σχεδιασμό ταινιών LED και καλύμματος.",
+   "en": "Wingless 49.4 × 14.5 mm surface-mounted aluminium channel for a broad band of light. The wide section lets the LED layout and cover be planned together.",
+   "de": "Aufbau-Alukanal 49,4 × 14,5 mm ohne Flügel für ein breites Lichtband. Der große Querschnitt erlaubt die gemeinsame Planung von LED-Anordnung und Abdeckung.",
+   "fr": "Profilé aluminium en applique de 49,4 × 14,5 mm sans ailettes, pour une large bande lumineuse. Sa section généreuse permet de concevoir ensemble rubans LED et diffuseur."
+  }
+ },
+ {
+  "code": "LE-T08",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 55,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t08-1.webp",
+   "product-le-t08-2.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Αντιολισθητική ταινία 55 mm με λάστιχο",
+   "en": "55 mm anti-slip strip with rubber insert",
+   "de": "Rutschhemmendes Profil 55 mm mit Gummieinlage",
+   "fr": "Bande antidérapante 55 mm à insert caoutchouc"
+  },
+  "desc": {
+   "el": "Επίπεδο προφίλ αλουμινίου 55 mm για επιφανειακή τοποθέτηση πάνω στο σκαλί, με κεντρικό λαστιχένιο ένθετο. Τα κεκλιμένα πτερύγια φινίρουν καθαρά τις άκρες.",
+   "en": "Flat 55 mm aluminium profile for surface mounting on the tread, with a central rubber insert. Sloped flanks neatly finish the edges.",
+   "de": "Flaches Alu-Profil 55 mm zur Aufbaumontage auf der Stufe, mit mittiger Gummieinlage. Abgeschrägte Flanken schließen die Ränder sauber ab.",
+   "fr": "Profilé aluminium plat de 55 mm à poser en applique sur la marche, avec insert caoutchouc central. Les ailes inclinées finissent proprement les bords."
+  }
+ },
+ {
+  "code": "LE-C10",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 50,
+   "len": 3000
+  },
+  "finishes": [
+   "black"
+  ],
+  "photos": [
+   "product-le-c10-1.webp",
+   "product-le-c10-2.webp",
+   "product-le-c10-3.webp",
+   "product-le-c10-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Slim 50",
+   "en": "Slim 50",
+   "de": "Slim 50",
+   "fr": "Slim 50"
+  },
+  "desc": {
+   "el": "Slim 50 mm, συνολικού πλάτους 86 mm, για φαρδιά λωρίδα φωτός με ορατό πλαίσιο. Όταν ο φωτισμός πρέπει να γίνει κεντρικό στοιχείο της οροφής γυψοσανίδας.",
+   "en": "50 mm slim profile, 86 mm overall, for a wide framed light band. When lighting should become the defining element of a plasterboard ceiling.",
+   "de": "50 mm Slim-Profil, 86 mm Gesamtbreite, für ein breites, gerahmtes Lichtband. Wenn das Licht zum prägenden Element der Gipskartondecke werden soll.",
+   "fr": "Profilé slim de 50 mm, 86 mm hors tout, pour une large bande lumineuse encadrée. Quand l’éclairage devient l’élément fort du plafond en plaque."
+  }
+ },
+ {
+  "code": "LE-TL50",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 50,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-tl50-1.webp",
+   "product-le-tl50-2.webp",
+   "product-le-tl50-3.webp",
+   "product-le-tl50-4.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-L16",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 6,
+   "h": 10,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l16-1.webp",
+   "product-le-l16-2.webp",
+   "product-le-l16-3.webp",
+   "product-le-l16-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κανάλι LED 6×10",
+   "en": "LED channel 6×10",
+   "de": "LED-Kanalprofil 6×10",
+   "fr": "Profilé LED 6×10"
+  },
+  "desc": {
+   "el": "Στενό και χαμηλό επιφανειακό κανάλι αλουμινίου για μικρές λεπτομέρειες φωτισμού. Δίνει συμπαγή γραμμή φωτός, με υποδοχή για αντίστοιχο διαχυτή.",
+   "en": "Narrow, low-profile surface aluminium channel for small lighting details. It creates a compact line of light, with a slot for a matching diffuser.",
+   "de": "Schmaler, flacher Aufbau-Alukanal für kleine Lichtdetails. Er erzeugt eine kompakte Lichtlinie, mit Nut für einen passenden Diffusor.",
+   "fr": "Profilé aluminium en applique étroit et bas, pour les petits détails lumineux. Il crée une ligne compacte, avec rainure pour un diffuseur adapté."
+  }
+ },
+ {
+  "code": "LE-L17",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 7,
+   "h": 13,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l17-1.webp",
+   "product-le-l17-2.webp",
+   "product-le-l17-3.webp",
+   "product-le-l17-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κανάλι LED 7×13",
+   "en": "LED channel 7×13",
+   "de": "LED-Kanalprofil 7×13",
+   "fr": "Profilé LED 7×13"
+  },
+  "desc": {
+   "el": "Επιφανειακό κανάλι αλουμινίου 13 × 7,6 mm για συμπαγή γραμμικό φωτισμό σε ράφια και έπιπλα. Χωρίς πτερύγια, αφήνει μια λεπτή γραμμή στην επιφάνεια.",
+   "en": "Surface-mounted 13 × 7.6 mm aluminium channel for compact linear lighting on shelves and furniture. Wingless, it leaves a slim line on the surface.",
+   "de": "Aufbau-Alukanal 13 × 7,6 mm für kompaktes Linienlicht an Regalen und Möbeln. Ohne Flügel bleibt eine schmale Linie auf der Fläche.",
+   "fr": "Profilé aluminium en applique de 13 × 7,6 mm pour un éclairage linéaire compact sur étagères et meubles. Sans ailettes, il laisse une ligne fine en surface."
+  }
+ },
+ {
+  "code": "LE-L18",
+  "cat": "led",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 7,
+   "h": 13,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l18-1.webp",
+   "product-le-l18-2.webp",
+   "product-le-l18-3.webp",
+   "product-le-l18-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Χωνευτό προφίλ LED με πτερύγια 7×13",
+   "en": "Recessed winged LED profile 7×13",
+   "de": "Einbau-LED-Profil mit Flügeln 7×13",
+   "fr": "Profilé LED encastré à ailettes 7×13"
+  },
+  "desc": {
+   "el": "Στενό χωνευτό προφίλ για μικρής κλίμακας λεπτομέρειες φωτισμού: σώμα 13,4 mm, 17,4 mm με τα πτερύγια. Τα πτερύγια σχηματίζουν λεπτό πλαίσιο φινιρίσματος.",
+   "en": "Narrow recessed profile for small-scale lighting details: 13.4 mm body, 17.4 mm including wings. The wings form a slim finishing frame.",
+   "de": "Schmales Einbauprofil für kleine Lichtdetails: Körper 13,4 mm, mit Flügeln 17,4 mm. Die Flügel bilden einen feinen Abschlussrahmen.",
+   "fr": "Profilé encastré étroit pour les petits détails lumineux : corps de 13,4 mm, 17,4 mm avec ailettes. Les ailettes forment un fin cadre de finition."
+  }
+ },
+ {
+  "code": "LE-L19",
+  "cat": "led",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 7,
+   "h": 22,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l19-1.webp",
+   "product-le-l19-2.webp",
+   "product-le-l19-3.webp",
+   "product-le-l19-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Χωνευτό προφίλ LED με πτερύγια 7×22",
+   "en": "Recessed winged LED profile 7×22",
+   "de": "Einbau-LED-Profil mit Flügeln 7×22",
+   "fr": "Profilé LED encastré à ailettes 7×22"
+  },
+  "desc": {
+   "el": "Ρηχό χωνευτό προφίλ ύψους μόλις 7 mm, με πτερύγια που πατούν στις άκρες της εγκοπής. Ιδανικό για να ακολουθεί με φως τις γραμμές ραφιών και επίπλων.",
+   "en": "Shallow recessed profile only 7 mm deep, with wings that sit on the groove edges. Ideal for tracing shelves and furniture with light.",
+   "de": "Flaches Einbauprofil mit nur 7 mm Höhe; die Flügel liegen auf den Nutkanten auf. Ideal, um Regale und Möbel mit Licht nachzuzeichnen.",
+   "fr": "Profilé encastré peu profond, 7 mm seulement, dont les ailettes reposent sur les bords de la rainure. Idéal pour souligner étagères et meubles de lumière."
+  }
+ },
+ {
+  "code": "LE-SK80R",
+  "cat": "skirting",
+  "section": "skirting-recessed",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "h": 80,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-sk80r-1.webp",
+   "product-le-sk80r-2.webp",
+   "product-le-sk80r-3.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-L20",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 8,
+   "h": 17,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l20-1.webp",
+   "product-le-l20-2.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κρεμαστό προφίλ LED 8×17",
+   "en": "Pendant LED profile 8×17",
+   "de": "Pendel-LED-Profil 8×17",
+   "fr": "Profilé LED suspendu 8×17"
+  },
+  "desc": {
+   "el": "Συμπαγής διατομή αλουμινίου 17 × 8,6 mm με επίπεδη βάση, που φέρει ταινία LED σε κρεμαστά και διακοσμητικά φωτιστικά κατά παραγγελία.",
+   "en": "Compact 17 × 8.6 mm flat-based aluminium section carrying an LED strip in custom pendant and decorative luminaires.",
+   "de": "Kompakter Aluquerschnitt 17 × 8,6 mm mit flacher Basis, der den LED-Streifen in individuellen Pendel- und Dekorleuchten trägt.",
+   "fr": "Section aluminium compacte de 17 × 8,6 mm à base plate, qui porte le ruban LED dans les suspensions et luminaires décoratifs sur mesure."
+  }
+ },
+ {
+  "code": "LE-SK60O",
+  "cat": "skirting",
+  "section": "skirting",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod",
+   "black"
+  ],
+  "photos": [
+   "product-le-sk60o-1.webp",
+   "product-le-sk60o-2.webp",
+   "product-le-sk60o-3.webp",
+   "product-le-sk60o-4.webp",
+   "product-le-sk60o-5.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-SG10",
+  "cat": "ceiling",
+  "section": "shadow",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "white"
+  ],
+  "photos": [
+   "product-le-sg10-1.webp",
+   "product-le-sg10-2.webp",
+   "product-le-sg10-3.webp",
+   "product-le-sg10-4.webp",
+   "product-le-sg10-5.webp",
+   "product-le-sg10-6.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-S01",
+  "cat": "skirting",
+  "section": "skirting-plain",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod",
+   "black",
+   "anth"
+  ],
+  "photos": [
+   "product-le-s01-1.webp",
+   "product-le-s01-2.webp",
+   "product-le-s01-3.webp",
+   "product-le-s01-4.webp",
+   "product-le-s01-5.webp",
+   "product-le-s01-6.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Σοβατεπί αλουμινίου 80 με λοξή ακμή",
+   "en": "Chamfered aluminium skirting 80",
+   "de": "Alu-Sockelleiste 80 mit Fase",
+   "fr": "Plinthe aluminium 80 chanfreinée"
+  },
+  "desc": {
+   "el": "Σοβατεπί αλουμινίου 80 mm με λοξοτομημένη πάνω ακμή που μαλακώνει τη μετάβαση στον τοίχο. Τα κανάλια στο πίσω μέρος κρύβουν πλήρως τη στερέωση.",
+   "en": "80 mm aluminium skirting with a chamfered top edge that softens the transition to the wall. Rear channels keep the fixing fully hidden.",
+   "de": "Alu-Sockelleiste 80 mm mit gefaster Oberkante für einen weichen Übergang zur Wand. Rückseitige Nuten verbergen die Befestigung vollständig.",
+   "fr": "Plinthe aluminium de 80 mm à arête supérieure chanfreinée, pour une transition douce avec le mur. Les rainures arrière masquent entièrement la fixation."
+  }
+ },
+ {
+  "code": "LE-SK80",
+  "cat": "skirting",
+  "section": "skirting-plain",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod",
+   "black",
+   "anth",
+   "white"
+  ],
+  "photos": [
+   "product-le-sk80-1.webp",
+   "product-le-sk80-2.webp",
+   "product-le-sk80-3.webp",
+   "product-le-sk80-4.webp",
+   "product-le-sk80-5.webp",
+   "product-le-sk80-6.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-T09",
+  "cat": "stairs",
+  "section": "stair",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t09-1.webp",
+   "product-le-t09-2.webp",
+   "product-le-t09-3.webp",
+   "product-le-t09-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη πλακιδίου με LED ρίχτη",
+   "en": "Tile nosing with riser LED",
+   "de": "Fliesen-Treppenkante mit LED zur Setzstufe",
+   "fr": "Nez de marche carrelage avec LED en contremarche"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού για πλακάκι με κανάλι LED στο κάτω μέρος. Η ταινία LED τοποθετείται στη γραμμή όπου το πάτημα συναντά τον ρίχτη, ενώ το διάτρητο πτερύγιο μπαίνει κάτω από την επένδυση.",
+   "en": "Tile stair nosing with an LED channel underneath. The LED strip sits on the line where tread meets riser, while the perforated leg goes under the tiles.",
+   "de": "Fliesen-Treppenkante mit LED-Kanal an der Unterseite. Das LED-Band liegt in der Linie zwischen Tritt- und Setzstufe; der gelochte Schenkel wird unter dem Belag verlegt.",
+   "fr": "Nez de marche pour carrelage avec canal LED en sous-face. Le ruban LED se loge à la jonction marche-contremarche ; l’aile perforée se pose sous le carrelage."
+  }
+ },
+ {
+  "code": "LE-S02",
+  "cat": "skirting",
+  "section": "skirting-plain",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-s02-1.webp",
+   "product-le-s02-2.webp",
+   "product-le-s02-3.webp",
+   "product-le-s02-4.webp",
+   "product-le-s02-5.webp",
+   "product-le-s02-6.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ίσιο σοβατεπί αλουμινίου",
+   "en": "Flat aluminium skirting",
+   "de": "Flache Alu-Sockelleiste",
+   "fr": "Plinthe aluminium droite"
+  },
+  "desc": {
+   "el": "Λιτό σοβατεπί αλουμινίου με επίπεδη πρόσοψη, σε ύψη 60, 80 και 100 mm. Η πάνω αναδίπλωση και η κάτω ποδιά δίνουν καθαρό τελείωμα στη βάση του τοίχου.",
+   "en": "Understated aluminium skirting with a flat face, in 60, 80 and 100 mm heights. The folded top and bottom lip give a clean finish at the foot of the wall.",
+   "de": "Schlichte Alu-Sockelleiste mit flacher Front in 60, 80 und 100 mm Höhe. Obere Abkantung und unterer Fuß sorgen für einen sauberen Wandabschluss.",
+   "fr": "Plinthe aluminium sobre à face plane, en 60, 80 et 100 mm de haut. Le retour supérieur et le pied inférieur offrent une finition nette en bas de mur."
+  }
+ },
+ {
+  "code": "LE-L21",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l21-1.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Εύκαμπτος διαχυτής",
+   "en": "Flexible diffuser",
+   "de": "Flexibler Diffusor",
+   "fr": "Diffuseur flexible"
+  },
+  "desc": {
+   "el": "Εύκαμπτο κάλυμμα σε παγωμένο λευκό για τα αντίστοιχα προφίλ LED, που διαχέει ομοιόμορφα το φως. Ακολουθεί το προφίλ και σε καμπύλες γραμμές.",
+   "en": "Bendable frosted-white cover for compatible LED profiles, diffusing light evenly. It follows the profile along curved lines too.",
+   "de": "Biegsame Abdeckung in Eisweiß für passende LED-Profile, die das Licht gleichmäßig streut. Sie folgt dem Profil auch in geschwungenen Linien.",
+   "fr": "Diffuseur souple blanc givré pour profilés LED compatibles, qui répartit la lumière de façon homogène. Il suit le profilé même sur des lignes courbes."
+  }
+ },
+ {
+  "code": "LE-T11",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t11-1.webp",
+   "product-le-t11-2.webp",
+   "product-le-t11-3.webp",
+   "product-le-t11-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη F με καμπύλο άκρο",
+   "en": "Curved F nosing",
+   "de": "F-Treppenkante, gerundet",
+   "fr": "Nez de marche F arrondi"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου F με καμπύλο, αυλακωτό άκρο και διάτρητο πτερύγιο κάτω από την επένδυση. Δίνει έντονο μεταλλικό τελείωμα στην ακμή του κεραμικού σκαλιού.",
+   "en": "Aluminium F stair nosing with a curved, grooved nose and a perforated leg under the covering. A distinct metal finish to the edge of tiled steps.",
+   "de": "Alu-F-Treppenkante mit gerundeter, gerillter Nase und gelochtem Schenkel unter dem Belag. Ein markanter Metallabschluss für geflieste Stufen.",
+   "fr": "Nez de marche aluminium F à nez arrondi rainuré et aile perforée sous le revêtement. Une finition métal affirmée pour les marches carrelées."
+  }
+ },
+ {
+  "code": "LE-T12",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t12-1.webp",
+   "product-le-t12-2.webp",
+   "product-le-t12-3.webp",
+   "product-le-t12-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη πλακιδίου F 8 / 10 mm",
+   "en": "F tile nosing 8 / 10 mm",
+   "de": "F-Fliesentreppenkante 8 / 10 mm",
+   "fr": "Nez de marche carrelage F 8 / 10 mm"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού για πλακάκι σε σχήμα F, με αυλακωτή πάνω επιφάνεια, μπροστινή αναδίπλωση και πτερύγιο στερέωσης. Διατίθεται για επενδύσεις 8 και 10 mm.",
+   "en": "F-shaped tile stair nosing with a grooved top, front return and fixing leg. Available for 8 and 10 mm coverings.",
+   "de": "F-förmige Fliesen-Treppenkante mit gerillter Oberseite, vorderer Abkantung und Montageschenkel. Erhältlich für 8 und 10 mm Beläge.",
+   "fr": "Nez de marche pour carrelage en forme de F, dessus rainuré, retour avant et aile de fixation. Disponible pour revêtements de 8 et 10 mm."
+  }
+ },
+ {
+  "code": "LE-L22",
+  "cat": "led",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l22-1.webp",
+   "product-le-l22-2.webp",
+   "product-le-l22-3.webp",
+   "product-le-l22-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Εξωτερική γωνία πλακιδίων LED 10",
+   "en": "LED outer tile corner 10",
+   "de": "LED-Fliesen-Außenecke 10",
+   "fr": "Angle sortant carrelage LED 10"
+  },
+  "desc": {
+   "el": "Προφίλ αλουμινίου για εξωτερικές γωνίες με πλακίδια, που δίνει φινίρισμα γωνίας και γραμμή φωτός μαζί. Τοποθετείται με την επένδυση πάχους 10 mm.",
+   "en": "Aluminium profile for tiled outer corners, combining a corner finish with a line of light. Installed together with 10 mm tiling.",
+   "de": "Aluprofil für geflieste Außenecken, das Kantenabschluss und Lichtlinie vereint. Wird zusammen mit 10 mm Fliesenbelag verlegt.",
+   "fr": "Profilé aluminium pour angles sortants carrelés, alliant finition d’angle et ligne lumineuse. Se pose avec un carrelage de 10 mm."
+  }
+ },
+ {
+  "code": "LE-L23",
+  "cat": "led",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l23-1.webp",
+   "product-le-l23-2.webp",
+   "product-le-l23-3.webp",
+   "product-le-l23-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Εσωτερική γωνία πλακιδίων LED",
+   "en": "LED inner tile corner",
+   "de": "LED-Fliesen-Innenecke",
+   "fr": "Angle rentrant carrelage LED"
+  },
+  "desc": {
+   "el": "Φωτεινή λεπτομέρεια στη συνάντηση δύο επιφανειών με πλακίδια, με κανάλι LED σε γωνιακή διατομή. Τα διάτρητα πτερύγια στερεώνονται μαζί με την επένδυση.",
+   "en": "A lit detail where two tiled surfaces meet, with the LED channel in an angled section. Perforated wings are set together with the tiling.",
+   "de": "Leuchtendes Detail an der Innenecke zweier Fliesenflächen, mit LED-Kanal im Winkelprofil. Die gelochten Flügel werden mit dem Belag eingebettet.",
+   "fr": "Un détail lumineux à la jonction de deux surfaces carrelées, avec canal LED en section angulaire. Les ailettes perforées se posent avec le carrelage."
+  }
+ },
+ {
+  "code": "LE-C11",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c11-1.webp",
+   "product-le-c11-2.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Προφίλ κρυφής λωρίδας φωτός",
+   "en": "Concealed light band profile",
+   "de": "Profil für verdecktes Lichtband",
+   "fr": "Profilé de bande lumineuse cachée"
+  },
+  "desc": {
+   "el": "Μπροστινό χείλος αλουμινίου που κρύβει την πηγή φωτός σε εσοχή ψευδοροφής γυψοσανίδας. Τελειώνει καθαρά τη φωτιστική κόγχη, με το φως να πέφτει στην οροφή.",
+   "en": "Aluminium front edge that hides the light source in a plasterboard ceiling recess. Gives the lighting cove a clean finish while light washes the ceiling.",
+   "de": "Vorderkante aus Aluminium, die die Lichtquelle in einer Gipskarton-Deckennische verbirgt. Schließt die Lichtvoute sauber ab, das Licht fällt an die Decke.",
+   "fr": "Rive avant en aluminium qui masque la source lumineuse dans une niche de plafond en plaque. Elle finit proprement la gorge lumineuse, la lumière baignant le plafond."
+  }
+ },
+ {
+  "code": "LE-HC",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-hc-1.webp",
+   "product-le-hc-2.webp",
+   "product-le-hc-3.webp",
+   "product-le-hc-4.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-T13",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t13-1.webp",
+   "product-le-t13-2.webp",
+   "product-le-t13-3.webp",
+   "product-le-t13-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Τετράγωνη μύτη F",
+   "en": "Square F nosing",
+   "de": "Eckige F-Treppenkante",
+   "fr": "Nez de marche F carré"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου F με αυλακωτό πάνω μέρος και βάση στερέωσης. Η ελαφριά καμπύλη στο άκρο ολοκληρώνει την πρόσοψη του σκαλιού.",
+   "en": "Aluminium F stair nosing with a grooved top and fixing base. A slight curve at the tip completes the step face.",
+   "de": "Alu-F-Treppenkante mit gerillter Oberseite und Montagefuß. Eine leichte Rundung an der Spitze vollendet die Stufenfront.",
+   "fr": "Nez de marche aluminium F à dessus rainuré et base de fixation. Un léger arrondi en pointe parachève la face de la marche."
+  }
+ },
+ {
+  "code": "LE-C12",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c12-1.webp",
+   "product-le-c12-2.webp",
+   "product-le-c12-3.webp",
+   "product-le-c12-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κορνίζα LED",
+   "en": "LED cornice",
+   "de": "LED-Stuckleiste",
+   "fr": "Corniche moulurée LED"
+  },
+  "desc": {
+   "el": "Κορνίζα αλουμινίου με καμπύλη μορφή και ξεχωριστό κανάλι LED περιμετρικά της οροφής. Μετατρέπει την κλασική κορνίζα σε φωτισμένη αρχιτεκτονική λεπτομέρεια.",
+   "en": "Aluminium cornice with a curved profile and a separate LED channel around the ceiling perimeter. Turns the classic cornice into an illuminated architectural detail.",
+   "de": "Aluminium-Stuckleiste mit geschwungenem Profil und separatem LED-Kanal entlang des Deckenrands. Macht aus der klassischen Stuckleiste ein beleuchtetes Architekturdetail.",
+   "fr": "Corniche en aluminium au profil galbé avec canal LED séparé, en périphérie du plafond. Elle transforme la moulure classique en détail architectural lumineux."
+  }
+ },
+ {
+  "code": "LE-T14",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t14-1.webp",
+   "product-le-t14-2.webp",
+   "product-le-t14-3.webp",
+   "product-le-t14-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κλασική μύτη πλακιδίου",
+   "en": "Classic tile nosing",
+   "de": "Klassische Fliesen-Treppenkante",
+   "fr": "Nez de marche carrelage classique"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου με γωνιώδες άκρο και αυλακωτή πάνω επιφάνεια για κεραμικά σκαλιά. Το διάτρητο πτερύγιο στερεώνεται κατά την τοποθέτηση των πλακιδίων.",
+   "en": "Aluminium stair nosing with a square-edged nose and grooved top for tiled steps. The perforated leg is set in place as the tiles are laid.",
+   "de": "Alu-Treppenkante mit kantiger Nase und gerillter Oberseite für geflieste Stufen. Der gelochte Schenkel wird beim Fliesenlegen eingebettet.",
+   "fr": "Nez de marche aluminium à nez anguleux et dessus rainuré pour marches carrelées. L’aile perforée se pose en même temps que le carrelage."
+  }
+ },
+ {
+  "code": "LE-L24",
+  "cat": "led",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l24-1.webp",
+   "product-le-l24-2.webp",
+   "product-le-l24-3.webp",
+   "product-le-l24-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Γωνιακό προφίλ LED",
+   "en": "Corner LED profile",
+   "de": "LED-Eckprofil",
+   "fr": "Profilé LED d’angle"
+  },
+  "desc": {
+   "el": "Τριγωνικό προφίλ αλουμινίου για τη γωνία δύο επιφανειών, που κατευθύνει το φως υπό γωνία. Με μπροστινό κάλυμμα, για ράφια, ντουλάπια και εσωτερικές λεπτομέρειες.",
+   "en": "Triangular aluminium profile for the corner between two surfaces, directing light at an angle. With a front cover, for shelves, cabinets and interior details.",
+   "de": "Dreieckiges Aluprofil für die Ecke zwischen zwei Flächen, das das Licht schräg ausrichtet. Mit Frontabdeckung, für Regale, Schränke und Innenausbau.",
+   "fr": "Profilé aluminium triangulaire pour l’angle entre deux surfaces, orientant la lumière en biais. Avec diffuseur frontal, pour étagères, placards et détails intérieurs."
+  }
+ },
+ {
+  "code": "LE-SG10L",
+  "cat": "ceiling",
+  "section": "shadow",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "white",
+   "black"
+  ],
+  "photos": [
+   "product-le-sg10l-1.webp",
+   "product-le-sg10l-2.webp",
+   "product-le-sg10l-3.webp",
+   "product-le-sg10l-4.webp",
+   "product-le-sg10l-5.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-L25",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l25-1.webp",
+   "product-le-l25-2.webp",
+   "product-le-l25-3.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κορνίζα κουρτίνας LED",
+   "en": "LED curtain cornice",
+   "de": "LED-Gardinenblende",
+   "fr": "Corniche de rideau LED"
+  },
+  "desc": {
+   "el": "Ενιαίο σώμα αλουμινίου που συνδυάζει ράγα κουρτίνας και κανάλι φωτισμού στην άκρη της οροφής. Η πολυκάναλη διατομή σχεδιάζει μαζί κουρτίνα και φως.",
+   "en": "One aluminium body combining curtain track and lighting channel at the ceiling edge. The multi-channel section lets curtain and light be planned together.",
+   "de": "Ein Alukörper, der Vorhangschiene und Lichtkanal an der Deckenkante vereint. Der Mehrkammer-Querschnitt plant Vorhang und Licht gemeinsam.",
+   "fr": "Un seul corps aluminium réunissant rail de rideau et canal lumineux en bord de plafond. La section multicanal permet de concevoir rideau et lumière ensemble."
+  }
+ },
+ {
+  "code": "LE-T15",
+  "cat": "stairs",
+  "section": "stair",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t15-1.webp",
+   "product-le-t15-2.webp",
+   "product-le-t15-3.webp",
+   "product-le-t15-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη σκαλοπατιού LED 61×52",
+   "en": "LED stair nosing 61×52",
+   "de": "LED-Treppenkante 61×52",
+   "fr": "Nez de marche LED 61×52"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου 61 × 52 mm με κανάλι LED και έξοδο φωτός στην πρόσοψη. Αυλακωτή ζώνη πατήματος στο πάνω μέρος: τελείωμα και γραμμή φωτός σε ένα προφίλ.",
+   "en": "61 × 52 mm aluminium stair nosing with an LED channel and light outlet on the front. Grooved strip on top: edge finish and light line in one profile.",
+   "de": "Alu-Treppenkante 61 × 52 mm mit LED-Kanal und Lichtaustritt an der Front. Gerillte Trittzone oben: Kantenabschluss und Lichtlinie in einem Profil.",
+   "fr": "Nez de marche aluminium 61 × 52 mm avec canal LED et sortie de lumière en façade. Bande rainurée sur le dessus : finition et ligne lumineuse en un profilé."
+  }
+ },
+ {
+  "code": "LE-ST65",
+  "cat": "stairs",
+  "section": "stair",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 65,
+   "h": 27,
+   "len": 3000
+  },
+  "finishes": [
+   "anod",
+   "ral"
+  ],
+  "photos": [
+   "product-le-st65-1.webp",
+   "product-le-st65-2.webp",
+   "product-le-st65-3.webp",
+   "product-le-st65-4.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-SK100",
+  "cat": "skirting",
+  "section": "skirting",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "black",
+   "anth",
+   "white",
+   "grey"
+  ],
+  "photos": [
+   "product-le-sk100-1.webp",
+   "product-le-sk100-2.webp",
+   "product-le-sk100-3.webp",
+   "product-le-sk100-4.webp",
+   "product-le-sk100-5.webp",
+   "product-le-sk100-6.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-T16",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t16-1.webp",
+   "product-le-t16-2.webp",
+   "product-le-t16-3.webp",
+   "product-le-t16-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη Ç Lux",
+   "en": "Lux Ç nosing",
+   "de": "Ç-Treppenkante Lux",
+   "fr": "Nez de marche Ç Lux"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου Ç με έντονα καμπύλο μπροστινό άκρο που πλαισιώνει την ακμή του κεραμικού σκαλιού. Το διάτρητο πτερύγιο στερεώνεται κάτω από την επένδυση.",
+   "en": "Aluminium Ç stair nosing with a pronounced curved nose that frames the edge of tiled steps. The perforated leg fixes under the covering.",
+   "de": "Alu-Ç-Treppenkante mit ausgeprägt gerundeter Nase, die die Kante gefliester Stufen einfasst. Der gelochte Schenkel wird unter dem Belag befestigt.",
+   "fr": "Nez de marche aluminium Ç à nez très arrondi qui encadre le bord des marches carrelées. L’aile perforée se fixe sous le revêtement."
+  }
+ },
+ {
+  "code": "LE-L26",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l26-1.webp",
+   "product-le-l26-2.webp",
+   "product-le-l26-3.webp",
+   "product-le-l26-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κανάλι για LED neon",
+   "en": "LED neon channel",
+   "de": "LED-Neon-Kanal",
+   "fr": "Profilé pour néon LED"
+  },
+  "desc": {
+   "el": "Κανάλι αλουμινίου που συγκρατεί εύκαμπτο LED neon σε ευθεία γραμμή. Τα υψωμένα πλαϊνά τοιχώματα δημιουργούν υποδοχή στα μέτρα της διατομής του neon.",
+   "en": "Aluminium channel that holds flexible LED neon in a straight line. Raised side walls form a seat sized to the neon’s cross-section.",
+   "de": "Alukanal, der flexibles LED-Neon in gerader Linie führt. Erhöhte Seitenwände bilden eine auf den Neon-Querschnitt abgestimmte Aufnahme.",
+   "fr": "Profilé aluminium qui maintient le néon LED flexible en ligne droite. Ses parois latérales relevées forment un logement adapté à la section du néon."
+  }
+ },
+ {
+  "code": "LE-T17",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t17-1.webp",
+   "product-le-t17-2.webp",
+   "product-le-t17-3.webp",
+   "product-le-t17-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Οβάλ μύτη πλακιδίου",
+   "en": "Oval tile nosing",
+   "de": "Ovale Fliesen-Treppenkante",
+   "fr": "Nez de marche carrelage ovale"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου με στρογγυλεμένο άκρο για κεραμικά σκαλιά. Αυλακωτή πάνω επιφάνεια και διάτρητο πτερύγιο σε μία διατομή.",
+   "en": "Aluminium stair nosing with a rounded nose for tiled steps. Grooved top face and perforated fixing leg in a single section.",
+   "de": "Alu-Treppenkante mit gerundeter Nase für geflieste Stufen. Gerillte Oberseite und gelochter Montageschenkel in einem Querschnitt.",
+   "fr": "Nez de marche aluminium à nez arrondi pour marches carrelées. Dessus rainuré et aile de fixation perforée réunis dans une seule section."
+  }
+ },
+ {
+  "code": "LE-T18",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "steel",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t18-1.webp",
+   "product-le-t18-2.webp",
+   "product-le-t18-3.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανοξείδωτη μύτη 45°",
+   "en": "Stainless steel 45° nosing",
+   "de": "Edelstahl-Treppenkante 45°",
+   "fr": "Nez de marche inox 45°"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού από ανοξείδωτο χάλυβα με γωνία 45° στο μπροστινό άκρο. Σχηματίζει έντονη μεταλλική γραμμή στη μετάβαση από το πάτημα στο μέτωπο του σκαλιού.",
+   "en": "Stainless steel stair nosing with a 45° angled front. It draws a distinct metal line at the transition from tread to step face.",
+   "de": "Edelstahl-Treppenkante mit 45°-Abschrägung an der Front. Sie zeichnet eine markante Metalllinie am Übergang von Trittfläche zu Stufenstirn.",
+   "fr": "Nez de marche en acier inoxydable à face avant inclinée à 45°. Il trace une ligne métal affirmée entre le giron et le nez de la marche."
+  }
+ },
+ {
+  "code": "LE-S03",
+  "cat": "skirting",
+  "section": "skirting-plain",
+  "led": false,
+  "material": "steel",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-s03-1.webp",
+   "product-le-s03-2.webp",
+   "product-le-s03-3.webp",
+   "product-le-s03-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανοξείδωτο σοβατεπί με κανάλι καλωδίων",
+   "en": "Stainless steel skirting with cable channel",
+   "de": "Edelstahl-Sockelleiste mit Kabelkanal",
+   "fr": "Plinthe inox avec passe-câbles"
+  },
+  "desc": {
+   "el": "Σοβατεπί από ανοξείδωτο χάλυβα με κλιμακωτή πρόσοψη και κενό στο πίσω μέρος για τη διέλευση καλωδίων. Λειτουργικό μεταλλικό τελείωμα στη βάση του τοίχου.",
+   "en": "Stainless steel skirting with a stepped face and a rear void for routing cables. A functional metal finish at the foot of the wall.",
+   "de": "Edelstahl-Sockelleiste mit gestufter Front und rückseitigem Hohlraum für die Kabelführung. Ein funktionaler Metallabschluss am Wandfuß.",
+   "fr": "Plinthe en acier inoxydable à face en gradin, avec un espace arrière pour le passage des câbles. Une finition métal fonctionnelle en pied de mur."
+  }
+ },
+ {
+  "code": "LE-T19",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "steel",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t19-1.webp",
+   "product-le-t19-2.webp",
+   "product-le-t19-3.webp",
+   "product-le-t19-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανοξείδωτη αντιολισθητική μύτη",
+   "en": "Stainless steel anti-slip nosing",
+   "de": "Rutschhemmende Edelstahl-Treppenkante",
+   "fr": "Nez de marche inox antidérapant"
+  },
+  "desc": {
+   "el": "Αντιολισθητική μύτη σκαλοπατιού από ανοξείδωτο χάλυβα με διαμήκεις ανάγλυφες νευρώσεις στο πάτημα. Το διάτρητο πτερύγιο στερεώνεται κάτω από την επένδυση.",
+   "en": "Anti-slip stainless steel stair nosing with raised longitudinal ribs on the tread. The perforated leg fixes under the covering.",
+   "de": "Rutschhemmende Edelstahl-Treppenkante mit erhabenen Längsrippen auf der Trittfläche. Der gelochte Schenkel wird unter dem Belag befestigt.",
+   "fr": "Nez de marche antidérapant en acier inoxydable, à nervures longitudinales en relief. L’aile perforée se fixe sous le revêtement."
+  }
+ },
+ {
+  "code": "LE-T20",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "steel",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t20-1.webp",
+   "product-le-t20-2.webp",
+   "product-le-t20-3.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανοξείδωτη αντιολισθητική μύτη L",
+   "en": "Stainless steel anti-slip L nosing",
+   "de": "Rutschhemmende Edelstahl-L-Treppenkante",
+   "fr": "Nez de marche L inox antidérapant"
+  },
+  "desc": {
+   "el": "Αντιολισθητικό προφίλ L από ανοξείδωτο χάλυβα που ακολουθεί το πάτημα και την ακμή του σκαλιού. Οι ανάγλυφες νευρώσεις δημιουργούν ανάγλυφη μεταλλική ζώνη πατήματος.",
+   "en": "Anti-slip stainless steel L profile following the tread and step edge. Raised ribs create a textured metal strip underfoot.",
+   "de": "Rutschhemmendes Edelstahl-L-Profil entlang Trittfläche und Stufenkante. Erhabene Rippen bilden eine strukturierte Metall-Trittzone.",
+   "fr": "Profilé L antidérapant en acier inoxydable qui suit le giron et l’arête de la marche. Les nervures en relief forment une bande métal texturée."
+  }
+ },
+ {
+  "code": "LE-T21",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "steel",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t21-1.webp",
+   "product-le-t21-2.webp",
+   "product-le-t21-3.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανοξείδωτη μύτη Eco",
+   "en": "Stainless steel nosing Eco",
+   "de": "Edelstahl-Treppenkante Eco",
+   "fr": "Nez de marche inox Eco"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού από ανοξείδωτο χάλυβα με επίπεδη πάνω επιφάνεια που περικλείει το άκρο της επένδυσης. Το διάτρητο πτερύγιο τοποθετείται μαζί με την επένδυση.",
+   "en": "Stainless steel stair nosing with a flat top that wraps the edge of the covering. The perforated leg is installed together with the covering.",
+   "de": "Edelstahl-Treppenkante mit flacher Oberseite, die die Belagkante umfasst. Der gelochte Schenkel wird zusammen mit dem Belag verlegt.",
+   "fr": "Nez de marche en acier inoxydable à dessus plat qui enveloppe le bord du revêtement. L’aile perforée se pose avec le revêtement."
+  }
+ },
+ {
+  "code": "LE-T22",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "steel",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t22-1.webp",
+   "product-le-t22-2.webp",
+   "product-le-t22-3.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανοξείδωτο προφίλ T σκαλοπατιού",
+   "en": "Stainless steel stair T profile",
+   "de": "Edelstahl-T-Profil für Treppen",
+   "fr": "Profilé T inox pour escalier"
+  },
+  "desc": {
+   "el": "Προφίλ T από ανοξείδωτο χάλυβα για τη συνάντηση επένδυσης και μετώπου του σκαλιού. Το οριζόντιο πτερύγιο μπαίνει κάτω από την επένδυση και τα αναδιπλωμένα άκρα σχηματίζουν την ακμή.",
+   "en": "Stainless steel T profile for the junction of tread covering and step face. The horizontal leg runs under the covering and folded ends form the edge.",
+   "de": "Edelstahl-T-Profil für den Übergang von Trittbelag zur Stufenstirn. Der waagerechte Schenkel liegt unter dem Belag, die gefalzten Enden bilden die Kante.",
+   "fr": "Profilé T en acier inoxydable pour la jonction revêtement–nez de marche. L’aile horizontale passe sous le revêtement, les bords repliés forment l’arête."
+  }
+ },
+ {
+  "code": "LE-S04",
+  "cat": "skirting",
+  "section": "skirting-plain",
+  "led": false,
+  "material": "steel",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-s04-1.webp",
+   "product-le-s04-2.webp",
+   "product-le-s04-3.webp",
+   "product-le-s04-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανοξείδωτο σοβατεπί",
+   "en": "Stainless steel skirting",
+   "de": "Edelstahl-Sockelleiste",
+   "fr": "Plinthe inox"
+  },
+  "desc": {
+   "el": "Σοβατεπί από ανοξείδωτο χάλυβα με επίπεδη μεταλλική επιφάνεια που καλύπτει την κάτω ακμή του τοίχου. Οι αναδιπλώσεις πάνω και κάτω σχηματίζουν μια καθαρή, συνεχή γραμμή.",
+   "en": "Stainless steel skirting with a flat metal face covering the bottom edge of the wall. Top and bottom returns form a clean, continuous line.",
+   "de": "Edelstahl-Sockelleiste mit flacher Metallfront, die die Wandunterkante abdeckt. Obere und untere Abkantungen bilden eine saubere, durchgehende Linie.",
+   "fr": "Plinthe en acier inoxydable à face métallique plane qui couvre le bas du mur. Les retours haut et bas dessinent une ligne nette et continue."
+  }
+ },
+ {
+  "code": "LE-L27",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-l27-1.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Διαχυτής πολυκαρβονικού",
+   "en": "Polycarbonate diffuser",
+   "de": "Polycarbonat-Diffusor",
+   "fr": "Diffuseur polycarbonate"
+  },
+  "desc": {
+   "el": "Κάλυμμα πολυκαρβονικού σε παγωμένο λευκό για την πρόσοψη των προφίλ LED, για ομοιόμορφη επιφάνεια φωτός. Σε διάφορα μεγέθη, από στενά κανάλια έως φαρδιά προφίλ.",
+   "en": "Frosted-white polycarbonate cover for the face of LED profiles, giving an even light surface. In several sizes, from narrow channels to wide profiles.",
+   "de": "Polycarbonat-Abdeckung in Eisweiß für die Front von LED-Profilen, für eine gleichmäßige Lichtfläche. In mehreren Größen, vom schmalen Kanal bis zum breiten Profil.",
+   "fr": "Diffuseur polycarbonate blanc givré pour la face des profilés LED, pour une surface lumineuse homogène. En plusieurs tailles, des canaux étroits aux profilés larges."
+  }
+ },
+ {
+  "code": "LE-S05",
+  "cat": "skirting",
+  "section": "skirting-plain",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "black",
+   "anod"
+  ],
+  "photos": [
+   "product-le-s05-1.webp",
+   "product-le-s05-2.webp",
+   "product-le-s05-3.webp",
+   "product-le-s05-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Τερματικό σοβατεπί",
+   "en": "Skirting end cap",
+   "de": "Sockelleisten-Endkappe",
+   "fr": "Embout de plinthe"
+  },
+  "desc": {
+   "el": "Τάπα που κλείνει το άκρο του σοβατεπί σε πόρτα, ντουλάπι ή ελεύθερο τοίχο. Κρύβει τη διατομή του προφίλ για ολοκληρωμένο τελείωμα.",
+   "en": "Cap that closes the end of the skirting at a door, cabinet or open wall end. It hides the profile section for a finished look.",
+   "de": "Kappe für das Ende der Sockelleiste an Türen, Schränken oder freien Wandenden. Verdeckt den Profilquerschnitt für einen sauberen Abschluss.",
+   "fr": "Embout qui ferme l’extrémité de la plinthe au droit d’une porte, d’un meuble ou d’un mur libre. Il masque la section du profilé pour une finition soignée."
+  }
+ },
+ {
+  "code": "LE-S06",
+  "cat": "skirting",
+  "section": "skirting-plain",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "black",
+   "grey"
+  ],
+  "photos": [
+   "product-le-s06-1.webp",
+   "product-le-s06-2.webp",
+   "product-le-s06-3.webp",
+   "product-le-s06-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Εξωτερική γωνία σοβατεπί",
+   "en": "Skirting outer corner",
+   "de": "Sockelleisten-Außenecke",
+   "fr": "Angle extérieur de plinthe"
+  },
+  "desc": {
+   "el": "Εξάρτημα για εξωτερικές γωνίες τοίχου που ενώνει δύο τμήματα σοβατεπί αλουμινίου. Τακτοποιεί την κοπή και τον αρμό στην ακμή.",
+   "en": "Fitting for outside wall corners that joins two lengths of aluminium skirting. It tidies the cut and joint at the corner.",
+   "de": "Formteil für Wand-Außenecken, das zwei Alu-Sockelleisten verbindet. Sorgt für einen sauberen Schnitt und Stoß an der Ecke.",
+   "fr": "Pièce pour angles saillants qui relie deux longueurs de plinthe aluminium. Elle soigne la coupe et la jonction à l’angle."
+  }
+ },
+ {
+  "code": "LE-S07",
+  "cat": "skirting",
+  "section": "skirting-plain",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "black",
+   "grey"
+  ],
+  "photos": [
+   "product-le-s07-1.webp",
+   "product-le-s07-2.webp",
+   "product-le-s07-3.webp",
+   "product-le-s07-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Εσωτερική γωνία σοβατεπί",
+   "en": "Skirting inner corner",
+   "de": "Sockelleisten-Innenecke",
+   "fr": "Angle intérieur de plinthe"
+  },
+  "desc": {
+   "el": "Εξάρτημα για εσωτερικές γωνίες που ενώνει τα άκρα των σοβατεπί στη συνάντηση δύο τοίχων. Δίνει τακτικό τελείωμα σε όλη την περίμετρο του χώρου.",
+   "en": "Fitting for inside corners that joins skirting ends where two walls meet. Gives a tidy finish around the whole room.",
+   "de": "Formteil für Innenecken, das die Sockelleisten am Zusammentreffen zweier Wände verbindet. Für einen sauberen Abschluss rund um den Raum.",
+   "fr": "Pièce pour angles rentrants qui relie les plinthes à la rencontre de deux murs. Pour une finition régulière sur tout le pourtour de la pièce."
+  }
+ },
+ {
+  "code": "LE-S08",
+  "cat": "skirting",
+  "section": "skirting-recessed",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-s08-1.webp",
+   "product-le-s08-2.webp",
+   "product-le-s08-3.webp",
+   "product-le-s08-4.webp",
+   "product-le-s08-5.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Σοβατεπί LED χωνευτό στον σοβά",
+   "en": "Plaster-in LED skirting",
+   "de": "LED-Sockelleiste zum Einputzen",
+   "fr": "Plinthe LED à enduire"
+  },
+  "desc": {
+   "el": "Σοβατεπί αλουμινίου με φαρδιά πτερύγια που ενσωματώνεται μαζί με τον σοβά. Το κανάλι LED βρίσκεται κοντά στο δάπεδο, για χωνευτή γραμμή φωτός στη βάση του τοίχου.",
+   "en": "Wide-flanged aluminium skirting set into the plaster layer. The LED channel sits close to the floor for a flush line of light at the foot of the wall.",
+   "de": "Alu-Sockelleiste mit breiten Flanschen, die mit der Putzschicht eingebaut wird. Der LED-Kanal liegt bodennah für eine bündige Lichtlinie am Wandfuß.",
+   "fr": "Plinthe aluminium à larges ailes, noyée dans l’enduit. Le canal LED est placé près du sol pour une ligne lumineuse affleurante en pied de mur."
+  }
+ },
+ {
+  "code": "LE-L28",
+  "cat": "led",
+  "section": "channel",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 40,
+   "h": 18,
+   "len": 3000
+  },
+  "finishes": [
+   "black",
+   "white",
+   "bronze",
+   "anth"
+  ],
+  "photos": [
+   "product-le-l28-1.webp",
+   "product-le-l28-2.webp",
+   "product-le-l28-3.webp",
+   "product-le-l28-4.webp",
+   "product-le-l28-5.webp",
+   "product-le-l28-6.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Επιφανειακό προφίλ LED οροφής 40×18",
+   "en": "Surface ceiling LED profile 40×18",
+   "de": "Aufbau-Deckenprofil LED 40×18",
+   "fr": "Profilé LED plafond en applique 40×18"
+  },
+  "desc": {
+   "el": "Προφίλ αλουμινίου 40 × 18 mm που τοποθετείται απευθείας στην οροφή για γραμμικό φωτισμό. Χωρίς χωνευτή εγκατάσταση ή σκάψιμο.",
+   "en": "40 × 18 mm aluminium profile mounted directly onto the ceiling for linear lighting. No recessing or chasing needed.",
+   "de": "Aluprofil 40 × 18 mm, direkt auf die Decke montiert, für Linienlicht. Kein Einbau und kein Stemmen nötig.",
+   "fr": "Profilé aluminium de 40 × 18 mm posé directement au plafond pour un éclairage linéaire. Sans encastrement ni saignée."
+  }
+ },
+ {
+  "code": "LE-CC",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "white",
+   "black"
+  ],
+  "photos": [
+   "product-le-cc-1.webp",
+   "product-le-cc-2.webp",
+   "product-le-cc-3.webp",
+   "product-le-cc-4.webp"
+  ],
+  "existing": true
+ },
+ {
+  "code": "LE-C13",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c13-1.webp",
+   "product-le-c13-2.webp",
+   "product-le-c13-3.webp",
+   "product-le-c13-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Ανεστραμμένο trimless μονό πτερύγιο",
+   "en": "Inverted trimless single flange",
+   "de": "Invertiertes Trimless einseitig",
+   "fr": "Trimless inversé à aile unique"
+  },
+  "desc": {
+   "el": "Ανεστραμμένο trimless με πτερύγιο μόνο στη μία πλευρά του καναλιού LED. Για άκρες και τελειώματα όπου δεν χωρούν πτερύγια και στις δύο πλευρές.",
+   "en": "Inverted trimless with a mounting flange on one side of the LED channel only. For edges and terminations where flanges cannot extend on both sides.",
+   "de": "Invertiertes Trimless mit Montageflügel nur auf einer Seite des LED-Kanals. Für Kanten und Abschlüsse, an denen keine beidseitigen Flügel möglich sind.",
+   "fr": "Trimless inversé avec une aile de fixation d’un seul côté du canal LED. Pour les rives et finitions où les ailes ne peuvent pas s’étendre des deux côtés."
+  }
+ },
+ {
+  "code": "LE-C14",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c14-1.webp",
+   "product-le-c14-2.webp",
+   "product-le-c14-3.webp",
+   "product-le-c14-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Trimless εξωτερική γωνία",
+   "en": "Trimless outside corner",
+   "de": "Trimless Außenecke",
+   "fr": "Trimless angle sortant"
+  },
+  "desc": {
+   "el": "Trimless για εξωτερικές γωνίες γυψοσανίδας, με γωνιακά διάτρητα πτερύγια στις δύο επιφάνειες. Η ακμή της γωνίας τονίζεται με μια γραμμή φωτός.",
+   "en": "Trimless for outside plasterboard corners, with angled perforated flanges on both faces. The corner edge is drawn by a line of light.",
+   "de": "Trimless für Gipskarton-Außenecken, mit abgewinkelten gelochten Flügeln auf beiden Flächen. Die Eckkante wird durch eine Lichtlinie betont.",
+   "fr": "Trimless pour angles sortants en plaque de plâtre, ailes perforées en angle sur les deux faces. L’arête est soulignée par une ligne de lumière."
+  }
+ },
+ {
+  "code": "LE-C15",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c15-1.webp",
+   "product-le-c15-2.webp",
+   "product-le-c15-3.webp",
+   "product-le-c15-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Trimless εσωτερική γωνία",
+   "en": "Trimless inside corner",
+   "de": "Trimless Innenecke",
+   "fr": "Trimless angle rentrant"
+  },
+  "desc": {
+   "el": "Trimless για εσωτερικές γωνίες, με το κανάλι LED ανάμεσα σε γωνιακά πτερύγια. Τα διάτρητα άκρα σπατουλάρονται και η γωνία ορίζεται από το φως.",
+   "en": "Trimless for inside corners, with the LED channel between angled flanges. Perforated edges are plastered in and the corner is defined by light.",
+   "de": "Trimless für Innenecken, mit LED-Kanal zwischen abgewinkelten Flügeln. Die gelochten Ränder werden eingespachtelt, die Ecke wird durch Licht definiert.",
+   "fr": "Trimless pour angles rentrants, canal LED entre deux ailes en angle. Les bords perforés s’enduisent et l’angle se dessine par la lumière."
+  }
+ },
+ {
+  "code": "LE-C16",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 45,
+   "h": 20,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c16-1.webp",
+   "product-le-c16-2.webp",
+   "product-le-c16-3.webp",
+   "product-le-c16-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κρυφή γωνία LED 45×20",
+   "en": "Hidden corner LED 45×20",
+   "de": "Verdeckte Ecke LED 45×20",
+   "fr": "Angle LED caché 45×20"
+  },
+  "desc": {
+   "el": "Κρυφή γωνία LED γυψοσανίδας ύψους 45 mm, με κάθετο σώμα και διάτρητο κάτω πτερύγιο. Το πλευρικό κανάλι LED ορίζει την ακμή με φως.",
+   "en": "45 mm high hidden plasterboard corner LED with a vertical body and perforated lower flange. The side LED channel defines the edge with light.",
+   "de": "Verdeckte Trockenbau-Ecke LED, 45 mm hoch, mit senkrechtem Körper und gelochtem unterem Flügel. Der seitliche LED-Kanal zeichnet die Kante mit Licht.",
+   "fr": "Angle LED caché pour plaque, haut de 45 mm, corps vertical et aile inférieure perforée. Le canal LED latéral dessine l’arête en lumière."
+  }
+ },
+ {
+  "code": "LE-C17",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c17-1.webp",
+   "product-le-c17-2.webp",
+   "product-le-c17-3.webp",
+   "product-le-c17-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κρυφή γωνία LED με φαρδύ πτερύγιο",
+   "en": "Hidden corner LED wide flange",
+   "de": "Verdeckte Ecke LED mit breitem Flügel",
+   "fr": "Angle LED caché à aile large"
+  },
+  "desc": {
+   "el": "Κρυφή γωνία LED με φαρδύ επίπεδο πτερύγιο και πλευρικό κανάλι, πλάτους περίπου 46 mm. Οργανώνει το όριο της γυψοσανίδας και το τονίζει με φως.",
+   "en": "Hidden corner LED with a wide flat flange and side-opening channel, about 46 mm wide. Organises the plasterboard edge and highlights it with light.",
+   "de": "Verdeckte Ecke LED mit breitem flachem Flügel und seitlichem Kanal, ca. 46 mm breit. Ordnet den Gipskartonrand und betont ihn mit Licht.",
+   "fr": "Angle LED caché à large aile plate et canal latéral, environ 46 mm de large. Il structure la rive de la plaque et la souligne de lumière."
+  }
+ },
+ {
+  "code": "LE-C18",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "w": 17,
+   "h": 10,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c18-1.webp",
+   "product-le-c18-2.webp",
+   "product-le-c18-3.webp",
+   "product-le-c18-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κρυφή γωνία LED 17×10",
+   "en": "Hidden corner LED 17×10",
+   "de": "Verdeckte Ecke LED 17×10",
+   "fr": "Angle LED caché 17×10"
+  },
+  "desc": {
+   "el": "Συμπαγής κρυφή γωνία LED 17×10 mm με διάτρητο κάθετο πτερύγιο και κλιμακωτή διατομή. Λύνει το τελείωμα της ακμής μαζί με το κανάλι φωτός.",
+   "en": "Compact 17×10 mm hidden corner LED with a perforated vertical flange and stepped section. Resolves the edge finish together with the light channel.",
+   "de": "Kompakte verdeckte Ecke LED 17×10 mm mit gelochtem senkrechtem Flügel und gestuftem Querschnitt. Löst den Kantenabschluss gemeinsam mit dem Lichtkanal.",
+   "fr": "Angle LED caché compact de 17×10 mm, aile verticale perforée et section en gradins. Il règle la finition de rive en même temps que le canal lumineux."
+  }
+ },
+ {
+  "code": "LE-C19",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c19-1.webp",
+   "product-le-c19-2.webp",
+   "product-le-c19-3.webp",
+   "product-le-c19-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κρυφή γωνία LED λοξή",
+   "en": "Hidden corner LED angled",
+   "de": "Verdeckte Ecke LED schräg",
+   "fr": "Angle LED caché incliné"
+  },
+  "desc": {
+   "el": "Κρυφή γωνία LED με λοξό κανάλι και πτερύγια προς δύο κατευθύνσεις. Το άνοιγμα φωτός ακολουθεί τη διαγώνιο της γωνίας και όχι την επίπεδη επιφάνεια.",
+   "en": "Hidden corner LED with an angled channel and flanges in two directions. The light opening follows the corner diagonal rather than a flat face.",
+   "de": "Verdeckte Ecke LED mit schrägem Kanal und Flügeln in zwei Richtungen. Die Lichtöffnung folgt der Eckdiagonale statt einer ebenen Fläche.",
+   "fr": "Angle LED caché à canal incliné et ailes dans deux directions. L’ouverture lumineuse suit la diagonale de l’angle plutôt qu’une face plane."
+  }
+ },
+ {
+  "code": "LE-C20",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "black",
+   "white"
+  ],
+  "photos": [
+   "product-le-c20-1.webp",
+   "product-le-c20-2.webp",
+   "product-le-c20-3.webp",
+   "product-le-c20-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κρυφή γωνία LED κλιμακωτή",
+   "en": "Hidden corner LED stepped",
+   "de": "Verdeckte Ecke LED gestuft",
+   "fr": "Angle LED caché à gradins"
+  },
+  "desc": {
+   "el": "Κρυφή γωνία LED με κλιμακωτό σώμα και πλευρικό κανάλι, συνολικής διατομής 61,6 mm. Δημιουργεί φωτεινή μετάβαση στην ακμή της γυψοσανίδας.",
+   "en": "Hidden corner LED with a stepped body and side channel, 61.6 mm overall section. Creates a luminous transition at the plasterboard edge.",
+   "de": "Verdeckte Ecke LED mit gestuftem Körper und seitlichem Kanal, 61,6 mm Gesamtquerschnitt. Schafft einen leuchtenden Übergang an der Gipskartonkante.",
+   "fr": "Angle LED caché à corps en gradins et canal latéral, section totale de 61,6 mm. Il crée une transition lumineuse en rive de plaque."
+  }
+ },
+ {
+  "code": "LE-C21",
+  "cat": "ceiling",
+  "section": "corner",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "black",
+   "white"
+  ],
+  "photos": [
+   "product-le-c21-1.webp",
+   "product-le-c21-2.webp",
+   "product-le-c21-3.webp",
+   "product-le-c21-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Κρυφή γωνία LED Oval",
+   "en": "Hidden corner LED Oval",
+   "de": "Verdeckte Ecke LED Oval",
+   "fr": "Angle LED caché Ovale"
+  },
+  "desc": {
+   "el": "Κρυφή γωνία LED με καμπύλη διατομή και πλευρικό άνοιγμα φωτός. Μαλακή μετάβαση στην ακμή της γυψοσανίδας, εναλλακτική στις κλιμακωτές μορφές.",
+   "en": "Hidden corner LED with a curved section and side light opening. A soft transition at the plasterboard edge, an alternative to stepped forms.",
+   "de": "Verdeckte Ecke LED mit gerundetem Querschnitt und seitlicher Lichtöffnung. Ein weicher Übergang an der Gipskartonkante, als Alternative zu gestuften Formen.",
+   "fr": "Angle LED caché à section galbée et ouverture lumineuse latérale. Une transition douce en rive de plaque, alternative aux formes à gradins."
+  }
+ },
+ {
+  "code": "LE-T23",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t23-1.webp",
+   "product-le-t23-2.webp",
+   "product-le-t23-3.webp",
+   "product-le-t23-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη Ç για πλακάκι",
+   "en": "Ç tile nosing",
+   "de": "Ç-Fliesentreppenkante",
+   "fr": "Nez de marche carrelage Ç"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου Ç με καμπύλο άκρο και κοντό πάνω χείλος. Δίνει καθαρή αναδίπλωση στην ακμή του κεραμικού σκαλιού, με διάτρητο πτερύγιο κάτω από την επένδυση.",
+   "en": "Aluminium Ç stair nosing with a curved nose and short top lip. Gives tiled steps a clean return at the edge, with a perforated leg under the tiles.",
+   "de": "Alu-Ç-Treppenkante mit gerundeter Nase und kurzer Oberlippe. Für einen sauberen Kantenabschluss gefliester Stufen, gelochter Schenkel unter dem Belag.",
+   "fr": "Nez de marche aluminium Ç à nez arrondi et courte lèvre supérieure. Un retour net en bord de marche carrelée, aile perforée sous le revêtement."
+  }
+ },
+ {
+  "code": "LE-T24",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t24-1.webp",
+   "product-le-t24-2.webp",
+   "product-le-t24-3.webp",
+   "product-le-t24-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη σκαλοπατιού διπλής όψης",
+   "en": "Double-sided stair nosing",
+   "de": "Doppelseitige Treppenkante",
+   "fr": "Nez de marche double face"
+  },
+  "desc": {
+   "el": "Μύτη σκαλοπατιού αλουμινίου διπλής όψης με αυλακωτό πάνω άκρο και κατεβασμένη πρόσοψη. Το φαρδύ διάτρητο πτερύγιο εξασφαλίζει σωστή θέση μέσα στην κεραμική επένδυση.",
+   "en": "Double-sided aluminium stair nosing with a grooved top and downturned front. The wide perforated leg locates it precisely within the tiling.",
+   "de": "Doppelseitige Alu-Treppenkante mit gerillter Oberseite und nach unten geführter Front. Der breite gelochte Schenkel sichert die exakte Lage im Fliesenbelag.",
+   "fr": "Nez de marche aluminium double face, dessus rainuré et face avant retombante. La large aile perforée assure un positionnement précis dans le carrelage."
+  }
+ },
+ {
+  "code": "LE-T25",
+  "cat": "stairs",
+  "section": "stair-antislip",
+  "led": false,
+  "material": "alu",
+  "specs": {
+   "w": 30,
+   "h": 30,
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-t25-1.webp",
+   "product-le-t25-2.webp",
+   "product-le-t25-3.webp",
+   "product-le-t25-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Μύτη L 20×20 / 30×30 με διπλές αυλακώσεις",
+   "en": "L nosing 20×20 / 30×30, grooved both legs",
+   "de": "L-Treppenkante 20×20 / 30×30, beidseitig gerillt",
+   "fr": "Nez de marche L 20×20 / 30×30, double rainurage"
+  },
+  "desc": {
+   "el": "Γωνία σκαλοπατιού αλουμινίου L με διαμήκεις αυλακώσεις και στα δύο σκέλη. Σε διαστάσεις 20 × 20 και 30 × 30 mm για διαφορετικό πλάτος κάλυψης της ακμής.",
+   "en": "Aluminium L stair edge with longitudinal grooves on both legs. In 20 × 20 and 30 × 30 mm for different edge coverage widths.",
+   "de": "Alu-L-Treppenkante mit Längsrillen auf beiden Schenkeln. In 20 × 20 und 30 × 30 mm für unterschiedliche Abdeckbreiten an der Stufenkante.",
+   "fr": "Cornière de marche aluminium L rainurée sur les deux ailes. En 20 × 20 et 30 × 30 mm pour différentes largeurs de recouvrement de l’arête."
+  }
+ },
+ {
+  "code": "LE-C22",
+  "cat": "ceiling",
+  "section": "trimless",
+  "led": true,
+  "material": "alu",
+  "specs": {
+   "len": 3000
+  },
+  "finishes": [
+   "anod"
+  ],
+  "photos": [
+   "product-le-c22-1.webp",
+   "product-le-c22-2.webp",
+   "product-le-c22-3.webp",
+   "product-le-c22-4.webp"
+  ],
+  "existing": false,
+  "name": {
+   "el": "Έμμεσο trimless",
+   "en": "Indirect trimless",
+   "de": "Indirektes Trimless",
+   "fr": "Trimless indirect"
+  },
+  "desc": {
+   "el": "Trimless έμμεσου φωτισμού με καμπύλη επιφάνεια και λοξό κανάλι LED που στρέφει το φως στη γύρω επιφάνεια. Τα διάτρητα πτερύγια ενσωματώνονται στο σπατουλάρισμα.",
+   "en": "Indirect-light trimless with a curved surface and angled LED channel that directs light onto the surrounding surface. Perforated flanges blend into the plaster.",
+   "de": "Trimless für indirektes Licht mit gewölbter Fläche und schrägem LED-Kanal, der das Licht auf die umgebende Fläche lenkt. Gelochte Flügel verbinden sich mit der Spachtelung.",
+   "fr": "Trimless à lumière indirecte, surface galbée et canal LED incliné qui renvoie la lumière sur la surface voisine. Ses ailes perforées se fondent dans l’enduit."
+  }
+ }
+]

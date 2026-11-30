@@ -1,0 +1,200 @@
+{
+  "LE-C01": {
+    "name": {"el": "Trimless 15 εύκαμπτο", "en": "Trimless 15 flexible", "de": "Trimless 15 flexibel", "fr": "Trimless 15 flexible"},
+    "desc": {
+      "el": "Εύκαμπτο trimless 15 mm για καμπύλες γραμμές φωτός σε οροφές και τοίχους γυψοσανίδας. Τα τμηματικά πτερύγια ακολουθούν την καμπύλη και χάνονται στο σπατουλάρισμα.",
+      "en": "Flexible 15 mm trimless for curved lines of light in plasterboard ceilings and walls. Segmented flanges follow the curve and disappear under the plaster.",
+      "de": "Flexibles 15 mm Trimless-Profil für geschwungene Lichtlinien in Gipskartondecken und -wänden. Segmentierte Flügel folgen der Kurve und verschwinden unter der Spachtelung.",
+      "fr": "Trimless flexible de 15 mm pour des lignes de lumière courbes dans les plafonds et murs en plaque de plâtre. Ses ailes segmentées épousent la courbe et disparaissent sous l’enduit."
+    }
+  },
+  "LE-C02": {
+    "name": {"el": "Trimless 15", "en": "Trimless 15", "de": "Trimless 15", "fr": "Trimless 15"},
+    "desc": {
+      "el": "Trimless 15 mm για λεπτή γραμμή φωτός χωρίς πλαίσιο σε οροφές και τοίχους γυψοσανίδας. Τα διάτρητα πτερύγια σπατουλάρονται και το φως γίνεται μέρος της επιφάνειας.",
+      "en": "15 mm trimless for a fine, frameless line of light in plasterboard ceilings and walls. Perforated flanges are plastered in, making the light part of the surface.",
+      "de": "15 mm Trimless für eine feine, rahmenlose Lichtlinie in Gipskartondecken und -wänden. Die gelochten Flügel werden eingespachtelt, das Licht wird Teil der Fläche.",
+      "fr": "Trimless de 15 mm pour une fine ligne de lumière sans cadre dans les plafonds et murs en plaque de plâtre. Ses ailes perforées s’enduisent, la lumière fait corps avec la surface."
+    }
+  },
+  "LE-C03": {
+    "name": {"el": "Slim 15 με ελατήρια", "en": "Slim 15 with spring clips", "de": "Slim 15 mit Federklemmen", "fr": "Slim 15 à ressorts"},
+    "desc": {
+      "el": "Slim 15 mm που στερεώνεται με ελατήρια στο άνοιγμα της γυψοσανίδας, με ορατό λεπτό πλαίσιο. Απαιτεί διαφορετικό σχεδιασμό τοποθέτησης από το απλό Slim.",
+      "en": "15 mm slim profile held by spring clips in the plasterboard cut-out, with a thin visible frame. Requires different installation planning from the standard Slim.",
+      "de": "15 mm Slim-Profil, das mit Federklemmen im Gipskartonausschnitt gehalten wird, mit schmalem sichtbarem Rahmen. Erfordert eine andere Montageplanung als das Standard-Slim.",
+      "fr": "Profilé slim de 15 mm maintenu par ressorts dans la découpe de la plaque, avec un fin cadre visible. Sa pose se prévoit différemment du Slim standard."
+    }
+  },
+  "LE-C04": {
+    "name": {"el": "Ανεστραμμένο trimless 18", "en": "Inverted trimless 18", "de": "Invertiertes Trimless 18", "fr": "Trimless inversé 18"},
+    "desc": {
+      "el": "Ανεστραμμένο trimless 18 mm με τα πτερύγια στο ύψος της βάσης του καναλιού. Για λεπτομέρειες γυψοσανίδας όπου το άνοιγμα φωτός τοποθετείται ανάλογα με τις στρώσεις.",
+      "en": "18 mm inverted trimless with flanges at the level of the channel base. For plasterboard details where the light opening is set according to the build-up layers.",
+      "de": "Invertiertes 18 mm Trimless mit Flügeln auf Höhe des Kanalbodens. Für Trockenbaudetails, bei denen die Lichtöffnung nach dem Schichtaufbau positioniert wird.",
+      "fr": "Trimless inversé de 18 mm, ailes au niveau du fond du canal. Pour les détails en plaque de plâtre où l’ouverture lumineuse se cale selon les couches de finition."
+    }
+  },
+  "LE-C05": {
+    "name": {"el": "Slim 22", "en": "Slim 22", "de": "Slim 22", "fr": "Slim 22"},
+    "desc": {
+      "el": "Slim 22 mm με ορατά επίπεδα πτερύγια που πλαισιώνουν τη γραμμή φωτός. Για οροφές γυψοσανίδας όπου η λεπτή γραμμή θέλει λίγο περισσότερη παρουσία.",
+      "en": "22 mm slim profile with visible flat flanges framing the line of light. For plasterboard ceilings where a fine line needs a little more presence.",
+      "de": "22 mm Slim-Profil mit sichtbaren flachen Flügeln, die die Lichtlinie rahmen. Für Gipskartondecken, in denen die feine Linie etwas präsenter sein soll.",
+      "fr": "Profilé slim de 22 mm aux ailes plates visibles qui encadrent la ligne de lumière. Pour les plafonds en plaque où la ligne fine doit s’affirmer un peu plus."
+    }
+  },
+  "LE-C06": {
+    "name": {"el": "Slim 25", "en": "Slim 25", "de": "Slim 25", "fr": "Slim 25"},
+    "desc": {
+      "el": "Slim 25 mm για γραμμή φωτός με ορατό πλαίσιο σε οροφές και τοίχους γυψοσανίδας. Τα επίπεδα πτερύγια δίνουν καθαρό τελείωμα γύρω από το φως.",
+      "en": "25 mm slim profile for a framed line of light in plasterboard ceilings and walls. Flat flanges give a clean finish around the light.",
+      "de": "25 mm Slim-Profil für eine gerahmte Lichtlinie in Gipskartondecken und -wänden. Flache Flügel sorgen für einen sauberen Abschluss rund um das Licht.",
+      "fr": "Profilé slim de 25 mm pour une ligne de lumière encadrée au plafond et au mur en plaque. Les ailes plates offrent une finition nette autour de la lumière."
+    }
+  },
+  "LE-C07": {
+    "name": {"el": "Trimless 25", "en": "Trimless 25", "de": "Trimless 25", "fr": "Trimless 25"},
+    "desc": {
+      "el": "Trimless 25 mm, η ενδιάμεση επιλογή ανάμεσα στα στενά και τα φαρδιά προφίλ. Τα διάτρητα πτερύγια κρύβονται στο σπατουλάρισμα της γυψοσανίδας.",
+      "en": "25 mm trimless, the middle option between narrow and wide profiles. Perforated flanges disappear under the plasterboard finish.",
+      "de": "25 mm Trimless, die Mitte zwischen schmalen und breiten Profilen. Die gelochten Flügel verschwinden in der Spachtelung des Gipskartons.",
+      "fr": "Trimless de 25 mm, l’entre-deux entre profilés étroits et larges. Ses ailes perforées disparaissent sous l’enduit de la plaque."
+    }
+  },
+  "LE-C08": {
+    "name": {"el": "Ανεστραμμένο trimless 20", "en": "Inverted trimless 20", "de": "Invertiertes Trimless 20", "fr": "Trimless inversé 20"},
+    "desc": {
+      "el": "Ανεστραμμένο trimless 20 mm, ύψους 14 mm, με διάτρητα πτερύγια που ξεκινούν από τη βάση του καναλιού. Για λεπτομέρειες γυψοσανίδας που χρειάζονται ανεστραμμένη τοποθέτηση.",
+      "en": "20 mm inverted trimless, 14 mm high, with perforated flanges extending from the channel base. For plasterboard details that call for an inverted fit.",
+      "de": "Invertiertes 20 mm Trimless, 14 mm hoch, mit gelochten Flügeln ab dem Kanalboden. Für Trockenbaudetails, die eine invertierte Einbaulage verlangen.",
+      "fr": "Trimless inversé de 20 mm, haut de 14 mm, aux ailes perforées partant du fond du canal. Pour les détails en plaque qui demandent une pose inversée."
+    }
+  },
+  "LE-C09": {
+    "name": {"el": "Slim 32", "en": "Slim 32", "de": "Slim 32", "fr": "Slim 32"},
+    "desc": {
+      "el": "Slim 32 mm για φαρδύτερη επιφάνεια φωτός με ορατό πλαίσιο. Δίνει έντονη γραμμική λάμψη σε οροφές γυψοσανίδας, και σε μαύρο ή ειδική βαφή.",
+      "en": "32 mm slim profile for a wider, framed light surface. Delivers a pronounced linear glow in plasterboard ceilings, also in black or custom paint.",
+      "de": "32 mm Slim-Profil für eine breitere, gerahmte Lichtfläche. Für markantes Linienlicht in Gipskartondecken, auch in Schwarz oder Sonderlackierung.",
+      "fr": "Profilé slim de 32 mm pour une surface lumineuse plus large et encadrée. Une ligne affirmée dans les plafonds en plaque, aussi en noir ou peinture spéciale."
+    }
+  },
+  "LE-C10": {
+    "name": {"el": "Slim 50", "en": "Slim 50", "de": "Slim 50", "fr": "Slim 50"},
+    "desc": {
+      "el": "Slim 50 mm, συνολικού πλάτους 86 mm, για φαρδιά λωρίδα φωτός με ορατό πλαίσιο. Όταν ο φωτισμός πρέπει να γίνει κεντρικό στοιχείο της οροφής γυψοσανίδας.",
+      "en": "50 mm slim profile, 86 mm overall, for a wide framed light band. When lighting should become the defining element of a plasterboard ceiling.",
+      "de": "50 mm Slim-Profil, 86 mm Gesamtbreite, für ein breites, gerahmtes Lichtband. Wenn das Licht zum prägenden Element der Gipskartondecke werden soll.",
+      "fr": "Profilé slim de 50 mm, 86 mm hors tout, pour une large bande lumineuse encadrée. Quand l’éclairage devient l’élément fort du plafond en plaque."
+    }
+  },
+  "LE-C11": {
+    "name": {"el": "Προφίλ κρυφής λωρίδας φωτός", "en": "Concealed light band profile", "de": "Profil für verdecktes Lichtband", "fr": "Profilé de bande lumineuse cachée"},
+    "desc": {
+      "el": "Μπροστινό χείλος αλουμινίου που κρύβει την πηγή φωτός σε εσοχή ψευδοροφής γυψοσανίδας. Τελειώνει καθαρά τη φωτιστική κόγχη, με το φως να πέφτει στην οροφή.",
+      "en": "Aluminium front edge that hides the light source in a plasterboard ceiling recess. Gives the lighting cove a clean finish while light washes the ceiling.",
+      "de": "Vorderkante aus Aluminium, die die Lichtquelle in einer Gipskarton-Deckennische verbirgt. Schließt die Lichtvoute sauber ab, das Licht fällt an die Decke.",
+      "fr": "Rive avant en aluminium qui masque la source lumineuse dans une niche de plafond en plaque. Elle finit proprement la gorge lumineuse, la lumière baignant le plafond."
+    }
+  },
+  "LE-C12": {
+    "name": {"el": "Κορνίζα LED", "en": "LED cornice", "de": "LED-Stuckleiste", "fr": "Corniche moulurée LED"},
+    "desc": {
+      "el": "Κορνίζα αλουμινίου με καμπύλη μορφή και ξεχωριστό κανάλι LED περιμετρικά της οροφής. Μετατρέπει την κλασική κορνίζα σε φωτισμένη αρχιτεκτονική λεπτομέρεια.",
+      "en": "Aluminium cornice with a curved profile and a separate LED channel around the ceiling perimeter. Turns the classic cornice into an illuminated architectural detail.",
+      "de": "Aluminium-Stuckleiste mit geschwungenem Profil und separatem LED-Kanal entlang des Deckenrands. Macht aus der klassischen Stuckleiste ein beleuchtetes Architekturdetail.",
+      "fr": "Corniche en aluminium au profil galbé avec canal LED séparé, en périphérie du plafond. Elle transforme la moulure classique en détail architectural lumineux."
+    }
+  },
+  "LE-C13": {
+    "name": {"el": "Ανεστραμμένο trimless μονό πτερύγιο", "en": "Inverted trimless single flange", "de": "Invertiertes Trimless einseitig", "fr": "Trimless inversé à aile unique"},
+    "desc": {
+      "el": "Ανεστραμμένο trimless με πτερύγιο μόνο στη μία πλευρά του καναλιού LED. Για άκρες και τελειώματα όπου δεν χωρούν πτερύγια και στις δύο πλευρές.",
+      "en": "Inverted trimless with a mounting flange on one side of the LED channel only. For edges and terminations where flanges cannot extend on both sides.",
+      "de": "Invertiertes Trimless mit Montageflügel nur auf einer Seite des LED-Kanals. Für Kanten und Abschlüsse, an denen keine beidseitigen Flügel möglich sind.",
+      "fr": "Trimless inversé avec une aile de fixation d’un seul côté du canal LED. Pour les rives et finitions où les ailes ne peuvent pas s’étendre des deux côtés."
+    }
+  },
+  "LE-C14": {
+    "name": {"el": "Trimless εξωτερική γωνία", "en": "Trimless outside corner", "de": "Trimless Außenecke", "fr": "Trimless angle sortant"},
+    "desc": {
+      "el": "Trimless για εξωτερικές γωνίες γυψοσανίδας, με γωνιακά διάτρητα πτερύγια στις δύο επιφάνειες. Η ακμή της γωνίας τονίζεται με μια γραμμή φωτός.",
+      "en": "Trimless for outside plasterboard corners, with angled perforated flanges on both faces. The corner edge is drawn by a line of light.",
+      "de": "Trimless für Gipskarton-Außenecken, mit abgewinkelten gelochten Flügeln auf beiden Flächen. Die Eckkante wird durch eine Lichtlinie betont.",
+      "fr": "Trimless pour angles sortants en plaque de plâtre, ailes perforées en angle sur les deux faces. L’arête est soulignée par une ligne de lumière."
+    }
+  },
+  "LE-C15": {
+    "name": {"el": "Trimless εσωτερική γωνία", "en": "Trimless inside corner", "de": "Trimless Innenecke", "fr": "Trimless angle rentrant"},
+    "desc": {
+      "el": "Trimless για εσωτερικές γωνίες, με το κανάλι LED ανάμεσα σε γωνιακά πτερύγια. Τα διάτρητα άκρα σπατουλάρονται και η γωνία ορίζεται από το φως.",
+      "en": "Trimless for inside corners, with the LED channel between angled flanges. Perforated edges are plastered in and the corner is defined by light.",
+      "de": "Trimless für Innenecken, mit LED-Kanal zwischen abgewinkelten Flügeln. Die gelochten Ränder werden eingespachtelt, die Ecke wird durch Licht definiert.",
+      "fr": "Trimless pour angles rentrants, canal LED entre deux ailes en angle. Les bords perforés s’enduisent et l’angle se dessine par la lumière."
+    }
+  },
+  "LE-C16": {
+    "name": {"el": "Κρυφή γωνία LED 45×20", "en": "Hidden corner LED 45×20", "de": "Verdeckte Ecke LED 45×20", "fr": "Angle LED caché 45×20"},
+    "desc": {
+      "el": "Κρυφή γωνία LED γυψοσανίδας ύψους 45 mm, με κάθετο σώμα και διάτρητο κάτω πτερύγιο. Το πλευρικό κανάλι LED ορίζει την ακμή με φως.",
+      "en": "45 mm high hidden plasterboard corner LED with a vertical body and perforated lower flange. The side LED channel defines the edge with light.",
+      "de": "Verdeckte Trockenbau-Ecke LED, 45 mm hoch, mit senkrechtem Körper und gelochtem unterem Flügel. Der seitliche LED-Kanal zeichnet die Kante mit Licht.",
+      "fr": "Angle LED caché pour plaque, haut de 45 mm, corps vertical et aile inférieure perforée. Le canal LED latéral dessine l’arête en lumière."
+    }
+  },
+  "LE-C17": {
+    "name": {"el": "Κρυφή γωνία LED με φαρδύ πτερύγιο", "en": "Hidden corner LED wide flange", "de": "Verdeckte Ecke LED mit breitem Flügel", "fr": "Angle LED caché à aile large"},
+    "desc": {
+      "el": "Κρυφή γωνία LED με φαρδύ επίπεδο πτερύγιο και πλευρικό κανάλι, πλάτους περίπου 46 mm. Οργανώνει το όριο της γυψοσανίδας και το τονίζει με φως.",
+      "en": "Hidden corner LED with a wide flat flange and side-opening channel, about 46 mm wide. Organises the plasterboard edge and highlights it with light.",
+      "de": "Verdeckte Ecke LED mit breitem flachem Flügel und seitlichem Kanal, ca. 46 mm breit. Ordnet den Gipskartonrand und betont ihn mit Licht.",
+      "fr": "Angle LED caché à large aile plate et canal latéral, environ 46 mm de large. Il structure la rive de la plaque et la souligne de lumière."
+    }
+  },
+  "LE-C18": {
+    "name": {"el": "Κρυφή γωνία LED 17×10", "en": "Hidden corner LED 17×10", "de": "Verdeckte Ecke LED 17×10", "fr": "Angle LED caché 17×10"},
+    "desc": {
+      "el": "Συμπαγής κρυφή γωνία LED 17×10 mm με διάτρητο κάθετο πτερύγιο και κλιμακωτή διατομή. Λύνει το τελείωμα της ακμής μαζί με το κανάλι φωτός.",
+      "en": "Compact 17×10 mm hidden corner LED with a perforated vertical flange and stepped section. Resolves the edge finish together with the light channel.",
+      "de": "Kompakte verdeckte Ecke LED 17×10 mm mit gelochtem senkrechtem Flügel und gestuftem Querschnitt. Löst den Kantenabschluss gemeinsam mit dem Lichtkanal.",
+      "fr": "Angle LED caché compact de 17×10 mm, aile verticale perforée et section en gradins. Il règle la finition de rive en même temps que le canal lumineux."
+    }
+  },
+  "LE-C19": {
+    "name": {"el": "Κρυφή γωνία LED λοξή", "en": "Hidden corner LED angled", "de": "Verdeckte Ecke LED schräg", "fr": "Angle LED caché incliné"},
+    "desc": {
+      "el": "Κρυφή γωνία LED με λοξό κανάλι και πτερύγια προς δύο κατευθύνσεις. Το άνοιγμα φωτός ακολουθεί τη διαγώνιο της γωνίας και όχι την επίπεδη επιφάνεια.",
+      "en": "Hidden corner LED with an angled channel and flanges in two directions. The light opening follows the corner diagonal rather than a flat face.",
+      "de": "Verdeckte Ecke LED mit schrägem Kanal und Flügeln in zwei Richtungen. Die Lichtöffnung folgt der Eckdiagonale statt einer ebenen Fläche.",
+      "fr": "Angle LED caché à canal incliné et ailes dans deux directions. L’ouverture lumineuse suit la diagonale de l’angle plutôt qu’une face plane."
+    }
+  },
+  "LE-C20": {
+    "name": {"el": "Κρυφή γωνία LED κλιμακωτή", "en": "Hidden corner LED stepped", "de": "Verdeckte Ecke LED gestuft", "fr": "Angle LED caché à gradins"},
+    "desc": {
+      "el": "Κρυφή γωνία LED με κλιμακωτό σώμα και πλευρικό κανάλι, συνολικής διατομής 61,6 mm. Δημιουργεί φωτεινή μετάβαση στην ακμή της γυψοσανίδας.",
+      "en": "Hidden corner LED with a stepped body and side channel, 61.6 mm overall section. Creates a luminous transition at the plasterboard edge.",
+      "de": "Verdeckte Ecke LED mit gestuftem Körper und seitlichem Kanal, 61,6 mm Gesamtquerschnitt. Schafft einen leuchtenden Übergang an der Gipskartonkante.",
+      "fr": "Angle LED caché à corps en gradins et canal latéral, section totale de 61,6 mm. Il crée une transition lumineuse en rive de plaque."
+    }
+  },
+  "LE-C21": {
+    "name": {"el": "Κρυφή γωνία LED Oval", "en": "Hidden corner LED Oval", "de": "Verdeckte Ecke LED Oval", "fr": "Angle LED caché Ovale"},
+    "desc": {
+      "el": "Κρυφή γωνία LED με καμπύλη διατομή και πλευρικό άνοιγμα φωτός. Μαλακή μετάβαση στην ακμή της γυψοσανίδας, εναλλακτική στις κλιμακωτές μορφές.",
+      "en": "Hidden corner LED with a curved section and side light opening. A soft transition at the plasterboard edge, an alternative to stepped forms.",
+      "de": "Verdeckte Ecke LED mit gerundetem Querschnitt und seitlicher Lichtöffnung. Ein weicher Übergang an der Gipskartonkante, als Alternative zu gestuften Formen.",
+      "fr": "Angle LED caché à section galbée et ouverture lumineuse latérale. Une transition douce en rive de plaque, alternative aux formes à gradins."
+    }
+  },
+  "LE-C22": {
+    "name": {"el": "Έμμεσο trimless", "en": "Indirect trimless", "de": "Indirektes Trimless", "fr": "Trimless indirect"},
+    "desc": {
+      "el": "Trimless έμμεσου φωτισμού με καμπύλη επιφάνεια και λοξό κανάλι LED που στρέφει το φως στη γύρω επιφάνεια. Τα διάτρητα πτερύγια ενσωματώνονται στο σπατουλάρισμα.",
+      "en": "Indirect-light trimless with a curved surface and angled LED channel that directs light onto the surrounding surface. Perforated flanges blend into the plaster.",
+      "de": "Trimless für indirektes Licht mit gewölbter Fläche und schrägem LED-Kanal, der das Licht auf die umgebende Fläche lenkt. Gelochte Flügel verbinden sich mit der Spachtelung.",
+      "fr": "Trimless à lumière indirecte, surface galbée et canal LED incliné qui renvoie la lumière sur la surface voisine. Ses ailes perforées se fondent dans l’enduit."
+    }
+  }
+}
